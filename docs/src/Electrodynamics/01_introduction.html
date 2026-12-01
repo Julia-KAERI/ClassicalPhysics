@@ -463,6 +463,7 @@ window.Quarto = {
   <li><a href="#sec-ED_vector_and_scalar_potential" id="toc-sec-ED_vector_and_scalar_potential" class="nav-link" data-scroll-target="#sec-ED_vector_and_scalar_potential"><span class="header-section-number">13.4.1</span> 벡터 포텐셜과 스칼라 포텐셜</a></li>
   <li><a href="#sec-ED_gauge_transformation" id="toc-sec-ED_gauge_transformation" class="nav-link" data-scroll-target="#sec-ED_gauge_transformation"><span class="header-section-number">13.4.2</span> 게이지 변환</a></li>
   </ul></li>
+  <li><a href="#멕스웰-방정식의-대칭" id="toc-멕스웰-방정식의-대칭" class="nav-link" data-scroll-target="#멕스웰-방정식의-대칭"><span class="header-section-number">13.5</span> 멕스웰 방정식의 대칭</a></li>
   <li><a href="#연습문제" id="toc-연습문제" class="nav-link" data-scroll-target="#연습문제">연습문제</a></li>
   </ul>
 </nav>
@@ -936,9 +937,37 @@ M_{ij} := \varepsilon_{ikl}x_k T_{lj}
 \boxed{\Box \boldsymbol{A} = -\mu_0 \boldsymbol{j}.}
 \tag{13.49}</span></span></p>
 <p>을 만족한다.</p>
+</section>
+<section id="쿨롱-게이지" class="level4">
+<h4 class="anchored" data-anchor-id="쿨롱-게이지"><strong>쿨롱 게이지</strong></h4>
+<p>다음 조건을 만족하는 게이지를 <strong>쿨롱 게이지 (Coulomb gauge)</strong> 라고 한다.</p>
+<p><span id="eq-ED_coulomb_gauge_1"><span class="math display">
+\boxed{\nabla \boldsymbol{\cdot A} = 0.}
+\tag{13.50}</span></span></p>
+<p>게이지 변환에서 <span class="math inline">\nabla \boldsymbol{\cdot A}'= \nabla \boldsymbol{\cdot A}- \nabla^2 \theta = 0</span> 으로부터 <span class="math inline">\nabla^2\theta = - \nabla \boldsymbol{\cdot A}</span> 라는 라플라스 방정식을 얻게 된다. 라플라스 방정식 역시 적당한 경계조건에서 항상 해가 존재하므로 쿨롱 게이지를 만족하는 게이지 포텐셜을 보장받는다. 쿨롱 게이지를 선택하면 <a href="#eq-ED_maxwell_eq_potential_view_1" class="quarto-xref">식&nbsp;<span>13.42</span></a> 와 <a href="#eq-ED_maxwell_eq_potential_view_2" class="quarto-xref">식&nbsp;<span>13.43</span></a> 은</p>
+<p><span id="eq-ED_scalar_potential_under_coulomb_gauge"><span class="math display">
+\boxed{\nabla^2 \phi = - \dfrac{\rho}{\epsilon_0},}
+\tag{13.51}</span></span></p>
+<p>와</p>
+<p><span id="eq-ED_vector_potential_under_coulomb_gauge"><span class="math display">
+\boxed { \Box\boldsymbol{A} = - \mu_0 \boldsymbol{j} + \dfrac{1}{c^2}\dfrac{\partial \phi}{\partial t}.}
+\tag{13.52}</span></span></p>
 <p><br></p>
 </section>
 </section>
+</section>
+<section id="멕스웰-방정식의-대칭" class="level2" data-number="13.5">
+<h2 data-number="13.5" class="anchored" data-anchor-id="멕스웰-방정식의-대칭"><span class="header-section-number">13.5</span> 멕스웰 방정식의 대칭</h2>
+<p>이제 맥스웰 방정식의 대칭성 중 일부를 살펴보자. 우선, 맥스웰 방정식은 공간적 또는 시간적 변환에 대해 명백히 불변이다. 방정식에서는 시간이나 공간의 선호되는 원점이 없으며, 시간 및 공간 미분은 평행 이동에 대해 불변이다. 예를 들어, 모든 <span class="math inline">t_0</span> 에 대해 <span class="math inline">\partial/[\partial (t+ t_0)] = \partial/\partial t</span> 이다. 고전역학에서 이미 나왔듯이, 역학계에서 시간 변환에 따른 불변성은 에너지 보존을 의미하고, 공간 변환에 대한 불변성은 운동량 보존을 의미한다. 앞으로 장 이론적 접근법을 공부할 때 에너지와 운동량에 대한 보존 방정식에 어떻게 적용되는지 보게 될 것이다. 맥스웰 방정식은 또한 공간 회전 하에서 명백히 불변이다: 방정식에서. <a href="#eq-ED_maxwell_eq_1" class="quarto-xref">식&nbsp;<span>13.5</span></a> 와 <a href="#eq-ED_maxwell_eq_2" class="quarto-xref">식&nbsp;<span>13.6</span></a> 의 좌변과 우변이 모두 스칼라이므로, 방정식이 기준 좌표계에서 성립하면 회전된 좌표계에서도 성립한다. 마찬가지로, <a href="#eq-ED_maxwell_eq_3" class="quarto-xref">식&nbsp;<span>13.7</span></a>, <a href="#eq-ED_maxwell_eq_4" class="quarto-xref">식&nbsp;<span>13.8</span></a> 에서 좌변과 우변 모두 회전에 대해 벡터이므로, 회전 시 동일한 방식으로 변환된다. 한 관성 기준틀에서 유효하다면 회전된 기준틀에서도 유효하다. 고전 역학에서와 마찬가지로, 이것은 각운동량 보존으로 해석된다.</p>
+<p>맥스웰 방정식의 또 다른 중요한 대칭은 패리티이다. <span class="math inline">\boldsymbol{r}\mapsto -\boldsymbol{r}</span> 변환에 대해</p>
+<p><span id="eq-ED-transform_of_fields_under_spartial_inversion"><span class="math display">
+\boldsymbol{E}(t,\,\boldsymbol{r}) \mapsto - \boldsymbol{E}(t,\,-\boldsymbol{r}),\qquad \boldsymbol{B}(t,\,\boldsymbol{r})\mapsto \boldsymbol{B}(t,\, -\boldsymbol{r})
+\tag{13.53}</span></span></p>
+<p>이며,</p>
+<p><span class="math display">
+\rho(t,\,\boldsymbol{r}) \mapsto \rho(t,\,-\boldsymbol{r}), \qquad \boldsymbol{j}(t,\,\boldsymbol{r}) = -\boldsymbol{j}(t,\,-\boldsymbol{r}).
+</span></p>
+<p><br></p>
 </section>
 <section id="연습문제" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="연습문제">연습문제</h2>
