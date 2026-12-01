@@ -481,11 +481,19 @@ $${#eq-ED_maxwell_eq_potential_view_2}
 
 ### 게이지 변환 {#sec-ED_gauge_transformation}
 
-무한번 미분가능한 함수 $\theta = \theta(t,\,\bf{r})$ 에 대해 다음과 같은 변환을 생각하자.
+#### **게이지 변환**
+
+::: {.callout-note icon="false"}
+
+#### **게이지 변환**
+
+무한번 미분 가능한 $\theta(t,\,\bf{r})$ 에 대해 아래의 $(\phi,\,\bf{A})\mapsto (\phi',\,\bf{A}')$ 변환을 **게이지 변환 (gauge transformation)** 이라고 한다. 
 
 $$
-\phi \mapsto \phi'=\phi + \dfrac{\partial \theta}{\partial t},\qquad \bf{A} \mapsto \bf{A}'=\bf{A}-\nabla \theta.
+\boxed{\phi'=\phi + \dfrac{\partial \theta}{\partial t},\qquad \bf{A}'=\bf{A}-\nabla \theta.}
 $$ {#eq-ED_introduction_to_gauge_transformation}
+
+:::
 
 $\nabla \times (\bf{A}-\nabla \theta)=\nabla \times \bf{A}$ 이므로 $\bf{B}$ 는 유지된다. 또한
 
@@ -493,15 +501,43 @@ $$
 -\nabla \left(\phi + \dfrac{\partial \theta}{\partial t} \right) - \dfrac{\partial}{\partial t}\left(\bf{A}-\nabla \theta \right) = -\nabla \phi - \dfrac{\partial \bf{A}}{\partial t}
 $$
 
-이므로 $\bf{E}$ 도 유지된다. 즉 @eq-ED_introduction_to_gauge_transformation 변환에 대해 전기장과 자기장이 동일하며, 따라서 멕스웰 방정식을 포함한 물리도 동일하다. 
+이므로 $\bf{E}$ 도 유지된다. 즉 @eq-ED_introduction_to_gauge_transformation 의 **게이지 변환에 대해 전기장과 자기장이 동일하며, 따라서 멕스웰 방정식을 포함한 물리도 동일하다.** $\theta$ 선택이 자유로운데 가장 널리 쓰이는 $\theta$ 는 앞으로 설명할 로렌츠 게이지와 쿨롱 게이지이다.
 
-::: {.callout-note icon="false"}
+#### **로렌츠 게이지**
 
-#### **게이지 변환**
+@eq-ED_introduction_to_gauge_transformation 의 게이지 변환에 대해
 
-무한번 미분 가능한 $\theta(t,\,\bf{r})$ 에 대한 @eq-ED_introduction_to_gauge_transformation 변환을 **게이지 변환 (gauge transformation)** 이라고 한다. 
+$$
+\nabla \bf{\cdot A}' + \dfrac{1}{c^2}\dfrac{\partial \phi'}{\partial t} = \nabla \times \bf{A} + \dfrac{1}{c^2}\dfrac{\partial \phi}{\partial t} - \square \theta
+$$ {#eq-ED_lorentz_guage_0}
 
-:::
+이다. 여기서 $\square$ 는 아래와 같이 정의된 **달랑베르 연산자 (d’Alembertian operator)** 이다.
+
+$$
+\square := - \dfrac{1}{c^2}{\partial^2}{\partial t^2} + \nabla^2.
+$$ {#eq-ED_definition_of_dalembertian}
+
+달랑베르 연산자는 뒤에 보이겠지만 가역 연산자이다. 즉 $\square \theta = f$ 에 대해 $f(t,\,\bf{r})$ 에 대한 $r\to \infty$ 에서의 적당한 경계조건이 주어진다면 항상 $\theta$ 를 구할 수 있다. 그렇다면 @eq-ED_lorentz_guage_0 의 오른쪽 항이 항상 $0$ 이 되도록 $\theta$ 를 정할 수 있으며 이 경우 (표기의 깔끔함을 위헤 ${}'$ 를 제거한다)
+
+$$
+\nabla  \bf{\cdot A} + \dfrac{1}{c^2}\dfrac{\partial \phi}{\partial t} = 0
+$$ {#eq-ED-lorentz_guage_1}
+
+이 성립한다. 즉 @eq-ED-lorentz_guage_1 가 성립하도록 게이지 포텐셜을 선택 할 수 있다. 이 게이지를 **로렌츠 게이지 (Lorenz gauge)** 라고 한다.
+
+이 로렌츠 게이지를 적용하면 @eq-ED_maxwell_eq_potential_view_1 와 @eq-ED_maxwell_eq_potential_view_2 은
+
+$$
+\boxed{\Box \phi = - \dfrac{\rho}{\epsilon_0},}
+$$ {#eq-ED_scalar_potential_under_lorentz_gauge}
+
+와
+$$
+\boxed{\Box \bf{A} = -\mu_0 \bf{j}.}
+$$ {#eq-ED_vector_potential_under_lorentz_gauge}
+
+을 만족한다.
+
 
 </br>
 
