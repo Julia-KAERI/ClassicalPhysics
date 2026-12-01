@@ -457,6 +457,12 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#sec-ED_energy_density_and_poynting_vector" id="toc-sec-ED_energy_density_and_poynting_vector" class="nav-link" data-scroll-target="#sec-ED_energy_density_and_poynting_vector"><span class="header-section-number">13.3.1</span> 에너지 밀도와 포인팅 벡터</a></li>
   <li><a href="#sec-ED_momentum_and_momentum_flux" id="toc-sec-ED_momentum_and_momentum_flux" class="nav-link" data-scroll-target="#sec-ED_momentum_and_momentum_flux"><span class="header-section-number">13.3.2</span> 운동량과 운동량 플럭스</a></li>
+  <li><a href="#sec-ED_angular_momentum_of_electromagnetic_field" id="toc-sec-ED_angular_momentum_of_electromagnetic_field" class="nav-link" data-scroll-target="#sec-ED_angular_momentum_of_electromagnetic_field"><span class="header-section-number">13.3.3</span> 각운동량과 각운동량 플럭스</a></li>
+  </ul></li>
+  <li><a href="#sec-ED_gauge_potentail_and_gauge_invariance" id="toc-sec-ED_gauge_potentail_and_gauge_invariance" class="nav-link" data-scroll-target="#sec-ED_gauge_potentail_and_gauge_invariance"><span class="header-section-number">13.4</span> 게이지 포텐셜과 게이지 불변</a>
+  <ul class="collapse">
+  <li><a href="#sec-ED_vector_and_scalar_potential" id="toc-sec-ED_vector_and_scalar_potential" class="nav-link" data-scroll-target="#sec-ED_vector_and_scalar_potential"><span class="header-section-number">13.4.1</span> 벡터 포텐셜과 스칼라 포텐셜</a></li>
+  <li><a href="#sec-ED_gauge_transformation" id="toc-sec-ED_gauge_transformation" class="nav-link" data-scroll-target="#sec-ED_gauge_transformation"><span class="header-section-number">13.4.2</span> 게이지 변환</a></li>
   </ul></li>
   <li><a href="#연습문제" id="toc-연습문제" class="nav-link" data-scroll-target="#연습문제">연습문제</a></li>
   </ul>
@@ -599,7 +605,7 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 \tag{13.14}</span></span></p>
 <p>이것을 적분하면</p>
 <p><span class="math display">
-\dfrac{dQ_\text{in}}{dt} = - \int_S \boldsymbol{j\cdot}d\boldsymbol{a}
+\dfrac{dQ_\text{in}}{dt} = - \oint_S \boldsymbol{j\cdot}d\boldsymbol{a}
 </span></p>
 <p>이며 어떤 부피 <span class="math inline">V</span> 안의 총 전하의 시간에 대한 변화량은 <span class="math inline">S</span> 의 표면 <span class="math inline">\mathcal{S}=\partial V</span> 을 빠져나가는 전류의 선속과 같다는 것을 알 수 있다.</p>
 <p><br></p>
@@ -642,7 +648,7 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 \tag{13.18}</span></span></p>
 <p>이 식을 닫힌 곡면 <span class="math inline">\mathcal{S}</span> 의 내부 부피 <span class="math inline">\mathcal{V}</span> 에서 적분하면</p>
 <p><span id="eq-ED_energy_density_and_poynting_vector_4"><span class="math display">
-\dfrac{d}{dt}\int_V \left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right]\,d\mathcal{V} + \int_V \boldsymbol{E\cdot j}\,d\mathcal{V} = -\int_S \boldsymbol{S\cdot}\,d\boldsymbol{a}.
+\dfrac{d}{dt}\int_V \left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right]\,d\mathcal{V} + \int_V \boldsymbol{E\cdot j}\,d\mathcal{V} = -\oint_S \boldsymbol{S\cdot}\,d\boldsymbol{a}.
 \tag{13.19}</span></span></p>
 <p>전하 보존 법칙과 비교해 보면 위 식은 일종의 보존법칙처럼 보인다. 우선 <span class="math inline">\boldsymbol{j}</span> 가 포함된 적분을 비 상대론적인 상황에서 살펴보자. 유한개의 전하가 부피 <span class="math inline">V</span> 에 있을 때 <span class="math inline">\boldsymbol{j}= \sum_a q_a\boldsymbol{v}_a\delta (\boldsymbol{r}-\boldsymbol{r}_a(t))</span> 이며</p>
 <p><span class="math display">
@@ -661,7 +667,7 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 \tag{13.22}</span></span></p>
 <p>그렇다면 <a href="#eq-ED_energy_density_and_poynting_vector_4" class="quarto-xref">식&nbsp;<span>13.19</span></a> 는 다음과 같이 쓸 수 있다.</p>
 <p><span id="eq-ED_gloval_energy_conservation_in_electromagnetic_field"><span class="math display">
-\dfrac{d\mathcal{E}_\text{em}}{dt} + \dfrac{d\mathcal{E}_\text{kin}}{dt} = -\int_S \boldsymbol{S\cdot }d\boldsymbol{a}.
+\dfrac{d\mathcal{E}_\text{em}}{dt} + \dfrac{d\mathcal{E}_\text{kin}}{dt} = -\oint_S \boldsymbol{S\cdot }d\boldsymbol{a}.
 \tag{13.23}</span></span></p>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -701,16 +707,28 @@ q_a\boldsymbol{v}_a \boldsymbol{\cdot E}(t,\,\boldsymbol{r}_a(t)) &amp;= \boldsy
 </span></p>
 <p>이제 부피 <span class="math inline">V</span> 안의 하전입자의 상대론적 총 에너지를 <span class="math inline">\mathcal{E}_\text{rel} = \sum_a \mathcal{E}_a</span> 라고 하자. 그렇다면,</p>
 <p><span id="eq-ED_gloval_energy_conservation_in_electromagnetic_field_in_relativity"><span class="math display">
-\dfrac{d}{dt}(\mathcal{E}_\text{em}+ \mathcal{E}_\text{rel}) = - \int_{\partial V} \boldsymbol{S\cdot}d\boldsymbol{a}.
+\dfrac{d}{dt}(\mathcal{E}_\text{em}+ \mathcal{E}_\text{rel}) = - \oint_{\partial V} \boldsymbol{S\cdot}d\boldsymbol{a}.
 \tag{13.25}</span></span></p>
 </section>
 </section>
 <section id="sec-ED_momentum_and_momentum_flux" class="level3 page-columns page-full" data-number="13.3.2">
 <h3 data-number="13.3.2" class="anchored" data-anchor-id="sec-ED_momentum_and_momentum_flux"><span class="header-section-number">13.3.2</span> 운동량과 운동량 플럭스</h3>
-<p>다음의 양을 생각하자.</p>
-<p><span class="math display">
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span><strong>전자기적 운동량 밀도</strong>
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>아래와 같이 정의되는 <span class="math inline">\boldsymbol{g}</span> 를 <strong>전자기적 운동량 밀도 (electromagnetic momentum density)</strong> 라고 한다.</p>
+<p><span id="eq-ED_definition_of_electromagnetic_momentum_density"><span class="math display">
 \boldsymbol{g}(t,\,\boldsymbol{r}) : =\dfrac{\boldsymbol{S}(t,\,\boldsymbol{r})}{c^2}= \epsilon_0 \boldsymbol{E}(t,\,\boldsymbol{r})\times \boldsymbol{B}(t,\,\boldsymbol{r})
-</span></p>
+\tag{13.26}</span></span></p>
+</div>
+</div>
 <p><span class="math inline">\boldsymbol{g}</span> 의 시간에 대한 편미분을 구하면</p>
 <p><span class="math display">
 \begin{aligned}
@@ -723,11 +741,11 @@ q_a\boldsymbol{v}_a \boldsymbol{\cdot E}(t,\,\boldsymbol{r}_a(t)) &amp;= \boldsy
 <p>임의의 벡터장 <span class="math inline">\boldsymbol{X}</span> 에 대해</p>
 <p><span id="eq-ED_momentum_and_momentum_flux_1"><span class="math display">
 X_j(\partial_jX_i - \partial_i X_j) = - \partial_j \left(\dfrac{1}{2}X^2\delta_{ij}- X_iX_j\right) - X_i \nabla \boldsymbol{\cdot X}
-\tag{13.26}</span></span></p>
+\tag{13.27}</span></span></p>
 <p>임을 보일 수 있다(<a href="#exr-ED_2" class="quarto-xref">연습문제&nbsp;<span>13.2</span></a>). <span class="math inline">E_i (\nabla \boldsymbol{\cdot E})= \dfrac{\rho}{\epsilon_0 }E_i</span> 이고 <span class="math inline">\nabla \boldsymbol{\cdot B}=0</span> 이므로</p>
 <p><span id="eq-ED_momentum_and_momentum_flux_2"><span class="math display">
 \dfrac{\partial g_i}{\partial t} = -\dfrac{\partial}{\partial x_j}\left[\epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{\mu_0}\left(\dfrac{1}{2}B^2\delta_{ij} - B_iB_j\right)\right] - (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})_i
-\tag{13.27}</span></span></p>
+\tag{13.28}</span></span></p>
 <p>이다.</p>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -741,14 +759,159 @@ X_j(\partial_jX_i - \partial_i X_j) = - \partial_j \left(\dfrac{1}{2}X^2\delta_{
 <div class="callout-body-container callout-body">
 <p><strong>멕스웰 스트레스 텐서 (Maxwell stress tensor)</strong> <span class="math inline">\boldsymbol{T}</span> 는 다음과 같이 정의된다<span class="math inline">^1</span>.</p>
 <p><span id="eq-ED_definitino_of_maxwell_stress_tensor"><span class="math display">
-T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{\mu_0}\left(\dfrac{1}{2}B^2\delta_{ij} - B_iB_j\right)
-\tag{13.28}</span></span></p>
-</div>
-</div>
-<div class="no-row-height column-margin column-container"><span class="margin-aside callout-margin-content"><span class="math inline">1</span> <span class="citation" data-cites="Landau1975classical">Landau et al. (<a href="../../references.html#ref-Landau1975classical" role="doc-biblioref">1975</a>)</span> 의 정의와 부호가 같지만, <span class="citation" data-cites="Jackson1999Classical">Jackson (<a href="../../references.html#ref-Jackson1999Classical" role="doc-biblioref">1999</a>)</span>, <span class="citation" data-cites="Grifitths2013Introduction">Griffiths (<a href="../../references.html#ref-Grifitths2013Introduction" role="doc-biblioref">2013</a>)</span>, <span class="citation" data-cites="Zangwill2013Modern">Zangwill (<a href="../../references.html#ref-Zangwill2013Modern" role="doc-biblioref">2013</a>)</span> 의 경우 이 정의에 <span class="math inline">-</span> 부호를 붙인것으로 정의한다.</span></div><p>멕스웰 스트레스 텐서를 이용하면 <a href="#eq-ED_momentum_and_momentum_flux_2" class="quarto-xref">식&nbsp;<span>13.27</span></a> 를 다음과 같이 쓸 수 있다.</p>
-<p><span id="eq-ED_momentum_and_momentum_flux_3"><span class="math display">
-\dfrac{\partial g_i}{\partial t} = - \dfrac{\partial }{\partial x_j}T_{ij} - (\rho \boldsymbol{E}+ \boldsymbol{j}\times \boldsymbol{B}).
+T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{\mu_0}\left(\dfrac{1}{2}B^2\delta_{ij} - B_iB_j\right).
 \tag{13.29}</span></span></p>
+</div>
+</div>
+<div class="no-row-height column-margin column-container"><span class="margin-aside callout-margin-content"><span class="math inline">1</span> <span class="citation" data-cites="Landau1975classical">Landau et al. (<a href="../../references.html#ref-Landau1975classical" role="doc-biblioref">1975</a>)</span> 의 정의와 부호가 같지만, <span class="citation" data-cites="Jackson1999Classical">Jackson (<a href="../../references.html#ref-Jackson1999Classical" role="doc-biblioref">1999</a>)</span>, <span class="citation" data-cites="Grifitths2013Introduction">Griffiths (<a href="../../references.html#ref-Grifitths2013Introduction" role="doc-biblioref">2013</a>)</span>, <span class="citation" data-cites="Zangwill2013Modern">Zangwill (<a href="../../references.html#ref-Zangwill2013Modern" role="doc-biblioref">2013</a>)</span> 의 경우 이 정의에 <span class="math inline">-</span> 부호를 붙인것으로 정의한다.</span></div><p>멕스웰 스트레스 텐서를 이용하면 <a href="#eq-ED_momentum_and_momentum_flux_2" class="quarto-xref">식&nbsp;<span>13.28</span></a> 를 다음과 같이 쓸 수 있다.</p>
+<p><span id="eq-ED_momentum_and_momentum_flux_3"><span class="math display">
+\dfrac{\partial g_i}{\partial t} = - \dfrac{\partial T_{ij}}{\partial x_j} - (\rho \boldsymbol{E}+ \boldsymbol{j}\times \boldsymbol{B})_i.
+\tag{13.30}</span></span></p>
+<p>로런츠 힘과 비교해 보면 위 식의 차원이 단위 부피당 운동량이란 것을 알 수 있다. 위 식을 닫힌 표면 <span class="math inline">S</span> 에 의해 정해지는 부피 <span class="math inline">V</span> 에 대해 적분하면</p>
+<p><span id="eq-ED_momentum_and_momentum_flux_4"><span class="math display">
+\dfrac{d}{dt}\int_V g_i(t,\,\boldsymbol{r})\,d\mathcal{V} = - \int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})_i\,d\mathcal{V} - \oint_S T_{ij}\hat{n}_{j}\,da
+\tag{13.31}</span></span></p>
+<p>이다. 우리는 <span class="math inline">\int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})\,d\mathcal{V}</span> 가 전하에 가해지는 역학적 힘-로런츠 힘-이라는 것을 안다. 그렇다면 역학적 운동량의 시간에 대한 변화를 다음과 같이 쓸 수 있다.</p>
+<p><span id="eq-ED_mechanical_momentum_in_electromagnetic_field"><span class="math display">
+\dfrac{d\boldsymbol{P}_\text{mech}}{dt} = \int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})\,d\mathcal{V}
+\tag{13.32}</span></span></p>
+<p><a href="#eq-ED_momentum_and_momentum_flux_4" class="quarto-xref">식&nbsp;<span>13.31</span></a> 의 <span class="math inline">T_{ij}</span> 와 관련된 오른쪽 두번째 항은 표면 <span class="math inline">S</span> 로 출입되는 어떤 운동량과 관련된 양이라고 볼 수 있다. 그렇다면 <span class="math inline">\int_V \boldsymbol{g}\,d\mathcal{V}</span> 를 부피 <span class="math inline">V</span> 내부의 전자기장에 의한 운동량이며, <span class="math inline">\boldsymbol{g}</span> 를 전자기적 운동량 밀도라고 정의한 것이 이런 이유때문이다. 그렇다면 전자기적 운동량 <span class="math inline">\boldsymbol{P}_\text{em}</span> 은</p>
+<p><span id="eq-ED_electromagnetic_momentum"><span class="math display">
+\boldsymbol{P}_\text{em} = \int_V \dfrac{\boldsymbol{S}(t,\,\boldsymbol{r})}{c^2}\,d\mathcal{V}= \epsilon_0\int_V  \boldsymbol{E}\times \boldsymbol{B}\,d\mathcal{V}.
+\tag{13.33}</span></span></p>
+<p>이며,</p>
+<p><span id="eq-ED_momentum_conservation_in_electromagnetic_field"><span class="math display">
+\dfrac{d}{dt}\left(\boldsymbol{P}_\text{em}+ \boldsymbol{P}_\text{mech}\right) = -\oint_S \boldsymbol{T\cdot}d\boldsymbol{a}.
+\tag{13.34}</span></span></p>
+</section>
+<section id="sec-ED_angular_momentum_of_electromagnetic_field" class="level3" data-number="13.3.3">
+<h3 data-number="13.3.3" class="anchored" data-anchor-id="sec-ED_angular_momentum_of_electromagnetic_field"><span class="header-section-number">13.3.3</span> 각운동량과 각운동량 플럭스</h3>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span><strong>전자기적 각운동량 밀도</strong>
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>전자기적 운동량 밀도(<a href="#eq-ED_definition_of_electromagnetic_momentum_density" class="quarto-xref">식&nbsp;<span>13.26</span></a>) <span class="math inline">\boldsymbol{g}(t,\,\boldsymbol{r})</span> 에 대해 <span class="math inline">\boldsymbol{r}\times \boldsymbol{g}(t,\,\boldsymbol{r})</span> 을 <strong>전자기적 각운동량 밀도 (electromagnetic angular momentum density)</strong> 라고 한다.</p>
+</div>
+</div>
+<p>그렇다면 전자기장에 의한 각운동량 <span class="math inline">\boldsymbol{L}_\text{em}</span> 은</p>
+<p><span id="eq-ED_angular_momentum_density_1"><span class="math display">
+\boldsymbol{L}_\text{em} = \int_V \boldsymbol{r}\times \boldsymbol{g}(t,\,\boldsymbol{r})\,d\mathcal{V} = \dfrac{1}{c^2}\int_V \boldsymbol{\bf}{r}\times (\boldsymbol{E}(t,\,\boldsymbol{r})\times \boldsymbol{B}(t,\,\boldsymbol{r}))\,d\mathcal{V}
+\tag{13.35}</span></span></p>
+<p>이다. <a href="#eq-ED_momentum_and_momentum_flux_3" class="quarto-xref">식&nbsp;<span>13.30</span></a>, <a href="#eq-ED_mechanical_momentum_in_electromagnetic_field" class="quarto-xref">식&nbsp;<span>13.32</span></a>, <a href="#eq-ED_electromagnetic_momentum" class="quarto-xref">식&nbsp;<span>13.33</span></a> 을 생각하면</p>
+<p><span id="eq-ED_mechanical_angular_momentum_in_electromagnetic_field"><span class="math display">
+\begin{aligned}
+\dfrac{d\boldsymbol{L}_\text{mech}}{dt} &amp;=\int_V \boldsymbol{r}\times (\rho\boldsymbol{E} + \boldsymbol{j}\times \boldsymbol{B})\,d\mathcal{V}
+\end{aligned}
+\tag{13.36}</span></span></p>
+<p>와</p>
+<p><span id="eq-ED_electromagnetic_angular_momentum_in_electromagnetic_field"><span class="math display">
+\boldsymbol{L}_{em} = \epsilon_0 \int_V \boldsymbol{r}\times (\boldsymbol{E}\times \boldsymbol{B})\,d\mathcal{V}
+\tag{13.37}</span></span></p>
+<p>를 통해</p>
+<p><span class="math display">
+\dfrac{d}{dt}(\boldsymbol{L}_\text{em} + \boldsymbol{L}_\text{mech})_i = -\varepsilon_{ikl}\int_V x_k \dfrac{\partial T_{lj}}{\partial x_j}\,d\mathcal{V} = - \int_V \dfrac{\partial}{\partial x_j} \left(\varepsilon_{ikl}x_kT_{lj}\right)\,d\mathcal{V}
+</span></p>
+<p>을 얻는다. 여기서</p>
+<p><span class="math display">
+M_{ij} := \varepsilon_{ikl}x_k T_{lj}
+</span></p>
+<p>로 정의하면</p>
+<p><span id="eq-ED_angular_momentum_conservation_in_electromagnetic_field"><span class="math display">
+\dfrac{d}{dt}(\boldsymbol{L}_\text{em} + \boldsymbol{L}_\text{mech})_i = - \oint_S M_{ij}\hat{n}_j da.
+\tag{13.38}</span></span></p>
+<p><br></p>
+</section>
+</section>
+<section id="sec-ED_gauge_potentail_and_gauge_invariance" class="level2" data-number="13.4">
+<h2 data-number="13.4" class="anchored" data-anchor-id="sec-ED_gauge_potentail_and_gauge_invariance"><span class="header-section-number">13.4</span> 게이지 포텐셜과 게이지 불변</h2>
+<section id="sec-ED_vector_and_scalar_potential" class="level3" data-number="13.4.1">
+<h3 data-number="13.4.1" class="anchored" data-anchor-id="sec-ED_vector_and_scalar_potential"><span class="header-section-number">13.4.1</span> 벡터 포텐셜과 스칼라 포텐셜</h3>
+<p>이제 스칼라 포텐셜 <span class="math inline">\phi</span> 와 벡터 포텐셜 <span class="math inline">\boldsymbol{A}</span> 를 도입하여 맥스웰 방정식을 다시 작성한다. 두 포텐셜을 합쳐 <strong>게이지 포텐셜 (gauge potential)</strong> 이라고 부른다. 고전 전자기학 수준에서는 방정식을 더 간단한 형태로 다시 쓰는 유용한 수학적 트릭처럼 보일 수 있다. 하지만 게이지 포텐셜은 훨씬 더 근본적이다. 이후 고전 전기역학 수준에서 라그랑지안 이론으로 표현할 때 더 명확해질 것이다. 그곳에서 게이지 포텐셜이 고전 역학에서 “일반화된 좌표” 가 수행하는 역할을 한다는 것을 할게 될 것이다. 라그랑지안은 장 이론의 양자화의 출발점이며, 따라서 게이지 퍼텐셜은 양자화 절차가 수행되는 기본 장의 역할도 수행한다. 고전 전기역학은 또한 게이지 이론의 가장 단순한 예시로서, 아래에서 소개할 유형의 게이지 장으로 구성된 이론이며, “게이지 변환”에 대한 불변성을 가지고 있다. 이러한 개념들의 일반화는 현대 물리학, 특히 입자 물리학과 응집 물질에서 중요한 역할을 한다.</p>
+<p>우선 멕스웰 방정식 <span class="math inline">\nabla \times \boldsymbol{B}=0</span> 에서 시작한다. <a href="https://julia-kaeri.github.io/MathematicalPhysics/src/vector_calculus/vectorcalculus.html">헬름홀츠 정리</a> 로부터</p>
+<p><span id="eq-ED_introduction_to_vector_potential"><span class="math display">
+\boldsymbol{B}(t,\,\boldsymbol{r}) = \nabla \times \boldsymbol{A}(t,\,\boldsymbol{r})
+\tag{13.39}</span></span></p>
+<p>을 만족하는 벡터장 <span class="math inline">\boldsymbol{A}(t,\,\boldsymbol{r})</span> 이 존재한다는 것을 안다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span><strong>벡터 포텐셜</strong>
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="#eq-ED_introduction_to_vector_potential" class="quarto-xref">식&nbsp;<span>13.39</span></a> 에서의 <span class="math inline">\boldsymbol{A}(t,\,\boldsymbol{r})</span> 을 <strong>벡터 포텐셜 (vector potential)</strong> 이라고 한다.</p>
+</div>
+</div>
+<p><a href="#eq-ED_maxwell_eq_3" class="quarto-xref">식&nbsp;<span>13.7</span></a> 으로부터</p>
+<p><span class="math display">
+\nabla \times \left(\boldsymbol{E} + \dfrac{\partial \boldsymbol{A}}{\partial t}\right)=0
+</span></p>
+<p>이며, 역시 <a href="https://julia-kaeri.github.io/MathematicalPhysics/src/vector_calculus/vectorcalculus.html">헬름홀츠 정리</a> 로부터</p>
+<p><span id="eq-ED_introduction_to_scalar_potential"><span class="math display">
+\boldsymbol{E}+ \dfrac{\partial \boldsymbol{A}}{\partial t} = -\nabla \phi(t,\,\boldsymbol{r})
+\tag{13.40}</span></span></p>
+<p>를 만족하는 스칼라장 <span class="math inline">\phi(t,\,\boldsymbol{r})</span> 이 존재한다는 것을 안다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span><strong>스칼라 포텐셜</strong>
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="#eq-ED_introduction_to_scalar_potential" class="quarto-xref">식&nbsp;<span>13.40</span></a> 에서의 <span class="math inline">\phi(t,\,\boldsymbol{r})</span> 을 <strong>스칼라 포텐셜 (scalar potential)</strong> 이라고 한다.</p>
+</div>
+</div>
+<p>따라서 게이지 포텐셜 <span class="math inline">(\phi,\,\boldsymbol{A})</span> 에 대해 전기장과 자기장이 아래와 같이 정해진다.</p>
+<p><span id="eq-ED_fields_from_4_potentials"><span class="math display">
+\boxed{\boldsymbol{E}=-\nabla \phi - \dfrac{\partial \boldsymbol{A}}{\partial t},\qquad \boldsymbol{B}= \nabla \times \boldsymbol{A}.}
+\tag{13.41}</span></span></p>
+<p><a href="#eq-ED_maxwell_eq_1" class="quarto-xref">식&nbsp;<span>13.5</span></a> 로 부터</p>
+<p><span id="eq-ED_maxwell_eq_potential_view_1"><span class="math display">
+\boxed{\nabla^2 \phi + \dfrac{\partial}{\partial t} (\nabla \boldsymbol{\cdot A}) = - \dfrac{\rho}{\epsilon_0}.}
+\tag{13.42}</span></span></p>
+<p>이며</p>
+<p><a href="#eq-ED_maxwell_eq_4" class="quarto-xref">식&nbsp;<span>13.8</span></a> 로 부터 (<a href="#exr-ED_3" class="quarto-xref">연습문제&nbsp;<span>13.3</span></a>)</p>
+<p><span id="eq-ED_maxwell_eq_potential_view_2"><span class="math display">
+\boxed{\nabla^2\boldsymbol{A} - \dfrac{1}{c^2} \dfrac{\partial^2 \boldsymbol{A}}{\partial t^2} - \nabla \left(\nabla \boldsymbol{\cdot A} + \dfrac{1}{c^2} \dfrac{\partial \phi}{\partial t} \right) = -\mu_0 \boldsymbol{j}.}
+\tag{13.43}</span></span></p>
+<p>따라서 맥스웰 방정식은 <a href="#eq-ED_maxwell_eq_potential_view_1" class="quarto-xref">식&nbsp;<span>13.42</span></a>, <a href="#eq-ED_maxwell_eq_potential_view_1" class="quarto-xref">식&nbsp;<span>13.42</span></a> 과 완전히 동등하다. <span class="math inline">\boldsymbol{E}</span> 와 <span class="math inline">\boldsymbol{B}</span> 에 대한 해는 <a href="#eq-ED_introduction_to_scalar_potential" class="quarto-xref">식&nbsp;<span>13.40</span></a> 와 <a href="#eq-ED_introduction_to_vector_potential" class="quarto-xref">식&nbsp;<span>13.39</span></a> 로부터 얻을 수 있다. 따라서 전자기장은 여섯 개의 양(<span class="math inline">\boldsymbol{E}</span> 의 세 구성 요소와 <span class="math inline">\boldsymbol{B}</span> 의 세 구성 요소)이 아니라 네 개의 함수, 즉 스칼라장 <span class="math inline">\phi</span> 와 벡터장 <span class="math inline">\boldsymbol{A}</span> 의 세 구성 요소에 의해 완전히 정해진다.</p>
+</section>
+<section id="sec-ED_gauge_transformation" class="level3" data-number="13.4.2">
+<h3 data-number="13.4.2" class="anchored" data-anchor-id="sec-ED_gauge_transformation"><span class="header-section-number">13.4.2</span> 게이지 변환</h3>
+<p>무한번 미분가능한 함수 <span class="math inline">\theta = \theta(t,\,\boldsymbol{r})</span> 에 대해 다음과 같은 변환을 생각하자.</p>
+<p><span id="eq-ED_introduction_to_gauge_transformation"><span class="math display">
+\phi \mapsto \phi'=\phi + \dfrac{\partial \theta}{\partial t},\qquad \boldsymbol{A} \mapsto \boldsymbol{A}'=\boldsymbol{A}-\nabla \theta.
+\tag{13.44}</span></span></p>
+<p><span class="math inline">\nabla \times (\boldsymbol{A}-\nabla \theta)=\nabla \times \boldsymbol{A}</span> 이므로 <span class="math inline">\boldsymbol{B}</span> 는 유지된다. 또한</p>
+<p><span class="math display">
+-\nabla \left(\phi + \dfrac{\partial \theta}{\partial t} \right) - \dfrac{\partial}{\partial t}\left(\boldsymbol{A}-\nabla \theta \right) = -\nabla \phi - \dfrac{\partial \boldsymbol{A}}{\partial t}
+</span></p>
+<p>이므로 <span class="math inline">\boldsymbol{E}</span> 도 유지된다. 즉 <a href="#eq-ED_introduction_to_gauge_transformation" class="quarto-xref">식&nbsp;<span>13.44</span></a> 변환에 대해 전기장과 자기장이 동일하며, 따라서 멕스웰 방정식을 포함한 물리도 동일하다.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">노트</span><strong>게이지 변환</strong>
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>무한번 미분 가능한 <span class="math inline">\theta(t,\,\boldsymbol{r})</span> 에 대한 <a href="#eq-ED_introduction_to_gauge_transformation" class="quarto-xref">식&nbsp;<span>13.44</span></a> 변환을 <strong>게이지 변환 (gauge transformation)</strong> 이라고 한다.</p>
+</div>
+</div>
 <p><br></p>
 </section>
 </section>
@@ -770,7 +933,7 @@ T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{
 <br>
 <div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 <div id="exr-ED_2" class="theorem exercise">
-<p><span class="theorem-title"><strong>연습문제 13.2</strong></span> <a href="#eq-ED_momentum_and_momentum_flux_1" class="quarto-xref">식&nbsp;<span>13.26</span></a> 이 성립함을 보여라.</p>
+<p><span class="theorem-title"><strong>연습문제 13.2</strong></span> <a href="#eq-ED_momentum_and_momentum_flux_1" class="quarto-xref">식&nbsp;<span>13.27</span></a> 이 성립함을 보여라.</p>
 </div>
 </div>
 <div class="proof solution">
@@ -780,6 +943,30 @@ T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{
 &amp;= X_j \partial_i X_j - X_j \partial_j X_i - X_i (\nabla \boldsymbol{\cdot X})
 \end{aligned}
 </span></p>
+</div>
+<br>
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+<div id="exr-ED_3" class="theorem exercise">
+<p><span class="theorem-title"><strong>연습문제 13.3</strong></span> <a href="#eq-ED_maxwell_eq_4" class="quarto-xref">식&nbsp;<span>13.8</span></a> 로 부터 <a href="#eq-ED_maxwell_eq_potential_view_2" class="quarto-xref">식&nbsp;<span>13.43</span></a> 이 성립함으르 보여라.</p>
+</div>
+</div>
+<div class="proof solution">
+<p><span class="proof-title"><em>(해답)</em>. </span><a href="#eq-ED_maxwell_eq_4" class="quarto-xref">식&nbsp;<span>13.8</span></a> 로 부터</p>
+<p><span class="math display">
+\nabla \times (\nabla \times \boldsymbol{A}) - \dfrac{1}{c^2}\dfrac{\partial}{\partial t}\left(-\nabla \phi - \dfrac{\partial \boldsymbol{A}}{\partial t}\right) = \mu_0 \boldsymbol{j}.
+</span></p>
+<p>여기서</p>
+<p><span class="math display">
+\begin{aligned}
+[\nabla \times (\nabla \times \boldsymbol{A})]_i &amp;= \varepsilon_{ijk} \partial_j \varepsilon_{klm}\partial_l A_m = (\delta_{il}\delta_{jm}-\delta_{im}\delta_{jl})\partial_j \partial_l A_m \\[0.3em]
+&amp;= \partial_j\partial_iA_j - \partial_j \partial_j A_i = \left[\nabla (\nabla \boldsymbol{\cdot} \boldsymbol{A}) - \nabla^2\boldsymbol{A}\right]_i
+\end{aligned}
+</span></p>
+<p>이므로</p>
+<p><span class="math display">
+\nabla \times (\nabla \times \boldsymbol{A}) = \nabla (\nabla \boldsymbol{\cdot} \boldsymbol{A}) - \nabla^2\boldsymbol{A}
+</span></p>
+<p>이다. 이로부터 <a href="#eq-ED_maxwell_eq_potential_view_2" class="quarto-xref">식&nbsp;<span>13.43</span></a> 이 성립함을 보일 수 있다.</p>
 </div>
 
 
