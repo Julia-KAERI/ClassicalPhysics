@@ -564,6 +564,8 @@ $${#eq-ED_vector_potential_under_coulomb_gauge}
 
 이제 맥스웰 방정식의 대칭성 중 일부를 살펴보자. 우선, 맥스웰 방정식은 공간적 또는 시간적 변환에 대해 명백히 불변이다. 방정식에서는 시간이나 공간의 선호되는 원점이 없으며, 시간 및 공간 미분은 평행 이동에 대해 불변이다. 예를 들어, 모든 $t_0$ 에 대해 $\partial/[\partial (t+ t_0)] = \partial/\partial t$ 이다. 고전역학에서 이미 나왔듯이, 역학계에서 시간 변환에 따른 불변성은 에너지 보존을 의미하고, 공간 변환에 대한 불변성은 운동량 보존을 의미한다. 앞으로 장 이론적 접근법을 공부할 때 에너지와 운동량에 대한 보존 방정식에 어떻게 적용되는지 보게 될 것이다. 맥스웰 방정식은 또한 공간 회전 하에서 명백히 불변이다: 방정식에서. @eq-ED_maxwell_eq_1  와 @eq-ED_maxwell_eq_2 의 좌변과 우변이 모두 스칼라이므로, 방정식이 기준 좌표계에서 성립하면 회전된 좌표계에서도 성립한다. 마찬가지로, @eq-ED_maxwell_eq_3, @eq-ED_maxwell_eq_4 에서 좌변과 우변 모두 회전에 대해 벡터이므로, 회전 시 동일한 방식으로 변환된다. 한 관성 기준틀에서 유효하다면 회전된 기준틀에서도 유효하다. 고전 역학에서와 마찬가지로, 이것은 각운동량 보존으로 해석된다. 
 
+### 공간 반전 {#sec-ED_spatial_parity}
+
 맥스웰 방정식의 또 다른 중요한 대칭은 패리티이다. $\bf{r}\mapsto -\bf{r}$ 변환에 대해
 
 $$
@@ -574,7 +576,23 @@ $$ {#eq-ED-transform_of_fields_under_spartial_inversion}
 
 $$
 \rho(t,\,\bf{r}) \mapsto \rho(t,\,-\bf{r}), \qquad \bf{j}(t,\,\bf{r}) = -\bf{j}(t,\,-\bf{r}).
+$${#eq-ED-transform_of_potential_under_spatial_inversion}
+
+이다. 이로부터  $\bf{B}$ 는 일반적인 벡터의 변환을 따르지 않으므로 **축벡터(axial vector)**, 혹은 **유사벡터(pseudo vector)** 라고 하고 $\bf{E},\, \bf{j}$ 는 일반적인 벡터의 변환을 따르므로 **극벡터 (polar vector)** 라고 한다. @eq-ED_introduction_to_vector_potential, @eq-ED_introduction_to_scalar_potential, @eq-ED-transform_of_fields_under_spartial_inversion 로부터 $\bf{A}$ 는 극벡터임을 알 수 있다.
+
+### 시간 역전 {#sec-ED_time_inversion}
+
+이제 시간 역전 변환 $(t,\,\bf{r}) \mapsto (-t,\,\bf{r})$ 에 대해 생각해보자. 
+
 $$
+\bf{E}(t,\,\bf{r}) \mapsto - \bf{E}(-t,\,\bf{r}),\qquad \bf{B}(t,\,\bf{r})\mapsto -\bf{B}(-t,\, \bf{r})
+$$ {#eq-ED-transform_of_fields_under_time_reversal}
+
+이며,
+
+$$
+\rho(t,\,\bf{r}) \mapsto \rho(-t,\,\bf{r}), \qquad \bf{j}(t,\,\bf{r}) = -\bf{j}(-t,\,\bf{r}).
+$${#eq-ED-transform_of_potential_under_time_reversal}
 
 </br>
 

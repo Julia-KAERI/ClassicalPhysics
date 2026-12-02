@@ -463,7 +463,11 @@ window.Quarto = {
   <li><a href="#sec-ED_vector_and_scalar_potential" id="toc-sec-ED_vector_and_scalar_potential" class="nav-link" data-scroll-target="#sec-ED_vector_and_scalar_potential"><span class="header-section-number">13.4.1</span> 벡터 포텐셜과 스칼라 포텐셜</a></li>
   <li><a href="#sec-ED_gauge_transformation" id="toc-sec-ED_gauge_transformation" class="nav-link" data-scroll-target="#sec-ED_gauge_transformation"><span class="header-section-number">13.4.2</span> 게이지 변환</a></li>
   </ul></li>
-  <li><a href="#멕스웰-방정식의-대칭" id="toc-멕스웰-방정식의-대칭" class="nav-link" data-scroll-target="#멕스웰-방정식의-대칭"><span class="header-section-number">13.5</span> 멕스웰 방정식의 대칭</a></li>
+  <li><a href="#멕스웰-방정식의-대칭" id="toc-멕스웰-방정식의-대칭" class="nav-link" data-scroll-target="#멕스웰-방정식의-대칭"><span class="header-section-number">13.5</span> 멕스웰 방정식의 대칭</a>
+  <ul class="collapse">
+  <li><a href="#sec-ED_spatial_parity" id="toc-sec-ED_spatial_parity" class="nav-link" data-scroll-target="#sec-ED_spatial_parity"><span class="header-section-number">13.5.1</span> 공간 반전</a></li>
+  <li><a href="#sec-ED_time_inversion" id="toc-sec-ED_time_inversion" class="nav-link" data-scroll-target="#sec-ED_time_inversion"><span class="header-section-number">13.5.2</span> 시간 역전</a></li>
+  </ul></li>
   <li><a href="#연습문제" id="toc-연습문제" class="nav-link" data-scroll-target="#연습문제">연습문제</a></li>
   </ul>
 </nav>
@@ -959,15 +963,30 @@ M_{ij} := \varepsilon_{ikl}x_k T_{lj}
 <section id="멕스웰-방정식의-대칭" class="level2" data-number="13.5">
 <h2 data-number="13.5" class="anchored" data-anchor-id="멕스웰-방정식의-대칭"><span class="header-section-number">13.5</span> 멕스웰 방정식의 대칭</h2>
 <p>이제 맥스웰 방정식의 대칭성 중 일부를 살펴보자. 우선, 맥스웰 방정식은 공간적 또는 시간적 변환에 대해 명백히 불변이다. 방정식에서는 시간이나 공간의 선호되는 원점이 없으며, 시간 및 공간 미분은 평행 이동에 대해 불변이다. 예를 들어, 모든 <span class="math inline">t_0</span> 에 대해 <span class="math inline">\partial/[\partial (t+ t_0)] = \partial/\partial t</span> 이다. 고전역학에서 이미 나왔듯이, 역학계에서 시간 변환에 따른 불변성은 에너지 보존을 의미하고, 공간 변환에 대한 불변성은 운동량 보존을 의미한다. 앞으로 장 이론적 접근법을 공부할 때 에너지와 운동량에 대한 보존 방정식에 어떻게 적용되는지 보게 될 것이다. 맥스웰 방정식은 또한 공간 회전 하에서 명백히 불변이다: 방정식에서. <a href="#eq-ED_maxwell_eq_1" class="quarto-xref">식&nbsp;<span>13.5</span></a> 와 <a href="#eq-ED_maxwell_eq_2" class="quarto-xref">식&nbsp;<span>13.6</span></a> 의 좌변과 우변이 모두 스칼라이므로, 방정식이 기준 좌표계에서 성립하면 회전된 좌표계에서도 성립한다. 마찬가지로, <a href="#eq-ED_maxwell_eq_3" class="quarto-xref">식&nbsp;<span>13.7</span></a>, <a href="#eq-ED_maxwell_eq_4" class="quarto-xref">식&nbsp;<span>13.8</span></a> 에서 좌변과 우변 모두 회전에 대해 벡터이므로, 회전 시 동일한 방식으로 변환된다. 한 관성 기준틀에서 유효하다면 회전된 기준틀에서도 유효하다. 고전 역학에서와 마찬가지로, 이것은 각운동량 보존으로 해석된다.</p>
+<section id="sec-ED_spatial_parity" class="level3" data-number="13.5.1">
+<h3 data-number="13.5.1" class="anchored" data-anchor-id="sec-ED_spatial_parity"><span class="header-section-number">13.5.1</span> 공간 반전</h3>
 <p>맥스웰 방정식의 또 다른 중요한 대칭은 패리티이다. <span class="math inline">\boldsymbol{r}\mapsto -\boldsymbol{r}</span> 변환에 대해</p>
 <p><span id="eq-ED-transform_of_fields_under_spartial_inversion"><span class="math display">
 \boldsymbol{E}(t,\,\boldsymbol{r}) \mapsto - \boldsymbol{E}(t,\,-\boldsymbol{r}),\qquad \boldsymbol{B}(t,\,\boldsymbol{r})\mapsto \boldsymbol{B}(t,\, -\boldsymbol{r})
 \tag{13.53}</span></span></p>
 <p>이며,</p>
-<p><span class="math display">
+<p><span id="eq-ED-transform_of_potential_under_spatial_inversion"><span class="math display">
 \rho(t,\,\boldsymbol{r}) \mapsto \rho(t,\,-\boldsymbol{r}), \qquad \boldsymbol{j}(t,\,\boldsymbol{r}) = -\boldsymbol{j}(t,\,-\boldsymbol{r}).
-</span></p>
+\tag{13.54}</span></span></p>
+<p>이다. 이로부터 <span class="math inline">\boldsymbol{B}</span> 는 일반적인 벡터의 변환을 따르지 않으므로 <strong>축벡터(axial vector)</strong>, 혹은 <strong>유사벡터(pseudo vector)</strong> 라고 하고 <span class="math inline">\boldsymbol{E},\, \boldsymbol{j}</span> 는 일반적인 벡터의 변환을 따르므로 <strong>극벡터 (polar vector)</strong> 라고 한다. <a href="#eq-ED_introduction_to_vector_potential" class="quarto-xref">식&nbsp;<span>13.39</span></a>, <a href="#eq-ED_introduction_to_scalar_potential" class="quarto-xref">식&nbsp;<span>13.40</span></a>, <a href="#eq-ED-transform_of_fields_under_spartial_inversion" class="quarto-xref">식&nbsp;<span>13.53</span></a> 로부터 <span class="math inline">\boldsymbol{A}</span> 는 극벡터임을 알 수 있다.</p>
+</section>
+<section id="sec-ED_time_inversion" class="level3" data-number="13.5.2">
+<h3 data-number="13.5.2" class="anchored" data-anchor-id="sec-ED_time_inversion"><span class="header-section-number">13.5.2</span> 시간 역전</h3>
+<p>이제 시간 역전 변환 <span class="math inline">(t,\,\boldsymbol{r}) \mapsto (-t,\,\boldsymbol{r})</span> 에 대해 생각해보자.</p>
+<p><span id="eq-ED-transform_of_fields_under_time_reversal"><span class="math display">
+\boldsymbol{E}(t,\,\boldsymbol{r}) \mapsto - \boldsymbol{E}(-t,\,\boldsymbol{r}),\qquad \boldsymbol{B}(t,\,\boldsymbol{r})\mapsto -\boldsymbol{B}(-t,\, \boldsymbol{r})
+\tag{13.55}</span></span></p>
+<p>이며,</p>
+<p><span id="eq-ED-transform_of_potential_under_time_reversal"><span class="math display">
+\rho(t,\,\boldsymbol{r}) \mapsto \rho(-t,\,\boldsymbol{r}), \qquad \boldsymbol{j}(t,\,\boldsymbol{r}) = -\boldsymbol{j}(-t,\,\boldsymbol{r}).
+\tag{13.56}</span></span></p>
 <p><br></p>
+</section>
 </section>
 <section id="연습문제" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="연습문제">연습문제</h2>
