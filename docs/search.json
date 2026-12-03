@@ -704,7 +704,7 @@
     "href": "src/Electrodynamics/maxwell_equations.html",
     "title": "14  멕스웰 방정식의 응용",
     "section": "",
-    "text": "14.1 정전기학\n여기서는 어떤 기준틀에서 \\(\\rho(t,\\,\\boldsymbol{x})\\) 가 시간에 대해 일정한 경우를 다룬다. 이 기준틀에서 전하의 위치는 고정되어 있으며 움직이지 않는다. \\(\\boldsymbol{j}(t,\\,\\boldsymbol{x})=0\\) 이며 이 때 \\(\\boldsymbol{B}=\\boldsymbol{0}\\) 으로 놓을 수 있다. 그렇다면 우리가 가진 멕스웰 방정식은 아래의 두개이다.\n\\[\n\\nabla \\boldsymbol{\\cdot E}= \\dfrac{\\rho}{\\epsilon_0},\\qquad \\nabla \\times \\boldsymbol{E}=\\boldsymbol{0}\n\\tag{14.1}\\]\n이 때 두번째 방정식으로부터 \\(\\boldsymbol{E}=-\\nabla \\phi\\) 인 스칼라장 \\(\\phi\\) 가 존재하며 이 \\(\\phi\\) 는 아래의 푸아송 방정식을 만족한다.\n\\[\n\\boxed{ \\nabla^2 \\phi = -\\dfrac{\\rho}{\\epsilon_0}.}\n\\tag{14.2}\\]",
+    "text": "14.1 정전기학\n\\[\n\\mathcal{L}, \\mathscr{L}\n\\]\n여기서는 어떤 기준틀에서 \\(\\rho(t,\\,\\boldsymbol{x})\\) 가 시간에 대해 일정한 경우를 다룬다. 이 기준틀에서 전하의 위치는 고정되어 있으며 움직이지 않는다. \\(\\boldsymbol{j}(t,\\,\\boldsymbol{x})=0\\) 이며 이 때 \\(\\boldsymbol{B}=\\boldsymbol{0}\\) 으로 놓을 수 있다. 그렇다면 우리가 가진 멕스웰 방정식은 아래의 두개이다.\n\\[\n\\nabla \\boldsymbol{\\cdot E}= \\dfrac{\\rho}{\\epsilon_0},\\qquad \\nabla \\times \\boldsymbol{E}=\\boldsymbol{0}\n\\tag{14.1}\\]\n이 때 두번째 방정식으로부터 \\(\\boldsymbol{E}=-\\nabla \\phi\\) 인 스칼라장 \\(\\phi\\) 가 존재하며 이 \\(\\phi\\) 는 아래의 푸아송 방정식을 만족한다.\n\\[\n\\boxed{ \\nabla^2 \\phi = -\\dfrac{\\rho}{\\epsilon_0}.}\n\\tag{14.2}\\]",
     "crumbs": [
       "전기자기학",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>멕스웰 방정식의 응용</span>"

@@ -91,8 +91,14 @@ format:
     code-summary: "Show the code"
   
     # html-math-method: mathjax
-    html-math-method: mathjax
-    html-math-url: "https://jsdelivr.net"
+    html-math-method:
+      method: mathjax
+      url: "https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml-nofont.js"
+    include-in-header:
+      text: |
+        <script>
+        MathJax = { output: { font: 'mathjax-tex' } };
+        </script>
     # html-math-method: katex
     # css: styles.css
 

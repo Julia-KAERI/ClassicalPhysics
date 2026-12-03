@@ -75,9 +75,12 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+MathJax = { output: { font: 'mathjax-tex' } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml-nofont.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -440,6 +443,9 @@ window.Quarto = {
 </div>
 <section id="sec-ED_electrostatistics" class="level2" data-number="14.1">
 <h2 data-number="14.1" class="anchored" data-anchor-id="sec-ED_electrostatistics"><span class="header-section-number">14.1</span> 정전기학</h2>
+<p><span class="math display">\[
+\mathcal{L}, \mathscr{L}
+\]</span></p>
 <p>여기서는 어떤 기준틀에서 <span class="math inline">\(\rho(t,\,\boldsymbol{x})\)</span> 가 시간에 대해 일정한 경우를 다룬다. 이 기준틀에서 전하의 위치는 고정되어 있으며 움직이지 않는다. <span class="math inline">\(\boldsymbol{j}(t,\,\boldsymbol{x})=0\)</span> 이며 이 때 <span class="math inline">\(\boldsymbol{B}=\boldsymbol{0}\)</span> 으로 놓을 수 있다. 그렇다면 우리가 가진 멕스웰 방정식은 아래의 두개이다.</p>
 <p><span id="eq-ED_ME_equations_for_electrostatics"><span class="math display">\[
 \nabla \boldsymbol{\cdot E}= \dfrac{\rho}{\epsilon_0},\qquad \nabla \times \boldsymbol{E}=\boldsymbol{0}
