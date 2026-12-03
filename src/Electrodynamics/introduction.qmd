@@ -18,7 +18,7 @@ $$
 e = 1.60217657 \times 10^{−19} \text{ C}
 $$
 
-이다. 점입자가 아닌 전하 분포를 사용할 경우는 전하 밀도, 즉 단위 부피당 전하량를 사용하며 $\rho(\bf{r},\,t)$ 라고 표기한다. 공간상의 부피 $V$ 에 포함된 총 전하량 $Q=\int_V \rho (\bf{r},\,t) d\mathcal{V}$ 이다. 때때로 점전하를 표현할 경우 디랙 델타 함수를 사용하여 $\rho(t,\,\bf{r}) = q \delta(\bf{r}-\bf{r}_0(t))$ 와 같이 쓴다. 
+이다. 점입자가 아닌 전하 분포를 사용할 경우는 전하 밀도, 즉 단위 부피당 전하량를 사용하며 $\rho(t,\,\bf{x})$ 라고 표기한다. 공간상의 부피 $V$ 에 포함된 총 전하량 $Q=\int_V \rho (t,\,\bf{x}) d\mathcal{V}$ 이다. 때때로 점전하를 표현할 경우 디랙 델타 함수를 사용하여 $\rho(t,\,\bf{x}) = q \delta(\bf{x}-\bf{r}(t))$ 와 같이 쓴다. 
 
 많은 경우 전하는 움직이며 이것을 수학적으로 표현해야 한다. 특정 위치 $\bf{x}$, 시간 $t$ 에서의 전하 밀도가 $\rho$ 이고 이 전하가 $\bf{v}$ 의 속도로 움직일 때 **전류 밀도 (current density)** $\bf{j}$ 는 아래와 같이 정의된다.
 
@@ -26,7 +26,7 @@ $$
 \bf{j} := \rho \bf{v}.
 $$ {#eq-ED_definition_of_current_density}
 
-전하의 경우와 마찬가지로 점전하가 속도 $\bf{v}$ 로 움직일 경우 전류밀도는 $\bf{j} = \rho\,\delta(\bf{r}-\bf{r}_0(t))\bf{v}$ 이다. 
+전하의 경우와 마찬가지로 점전하가 속도 $\bf{v}$ 로 움직일 경우 전류밀도는 $\bf{j} = \rho\,\delta(\bf{x}-\bf{r}(t))\bf{v}$ 이다. 
 
 많은 경우 특정 표면 $S$ 에 대해 이 표면을 통과하는 전하의 흐름이 중요하다. 이 값을 **전류 (electric current)** 라고 하며 관례적으로 $I$ 로 표기하고 아래와 같이 정의된다.
 
@@ -60,7 +60,7 @@ $$
 \bf{f} = \rho \bf{E} + \bf{j}\times \bf{B}.
 $$ {#eq-ED_force_density}
 
-여기서 $\bf{f}$ 는 $\bf{r}$ 에 위치한 작은 부피의 전하 $\rho$ 가 $\rho(t,\,\bf{r})$ 와 $\bf{j}(t,\,\bf{r})$ 에 의해 받는 단위 부피당 힘이다. 
+여기서 $\bf{f}$ 는 $\bf{r}$ 에 위치한 작은 부피의 전하 $\rho$ 가 $\rho(t,\,\bf{x})$ 와 $\bf{j}(t,\,\bf{x})$ 에 의해 받는 단위 부피당 힘이다. 
 
 </br>
 
@@ -115,15 +115,15 @@ $$ {#eq-ED_speed_of_light}
 부피 $V$ 의 표면 $S$ 가 매끄러운 닫힌 곡면일 때 @eq-ED_maxwell_eq_1 의 적분은 다음과 같다.
 
 $$
-\boxed{\Phi_E(t) := \oint_S \bf{E}(t,\,\bf{r})\bf{\cdot }d\bf{a} = \dfrac{Q_\text{in}(t)}{\epsilon_0}.}
+\boxed{\Phi_E(t) := \oint_S \bf{E}(t,\,\bf{x})\bf{\cdot }d\bf{a} = \dfrac{Q_\text{in}(t)}{\epsilon_0}.}
 $$ {#eq-ED_maxwell_eq_1_1}
 
-여기서 $Q_\text{in} = \int_V\rho(t,\,\bf{r})\,d\mathcal{V}$ 은 $\mathcal{V}$ 안에 포함된 총 전하이고 $\Phi_E(t)$ 는 **전기선속 (flux of electric field)** 이라고 불린다.
+여기서 $Q_\text{in} = \int_V\rho(t,\,\bf{x})\,d\mathcal{V}$ 은 $\mathcal{V}$ 안에 포함된 총 전하이고 $\Phi_E(t)$ 는 **전기선속 (flux of electric field)** 이라고 불린다.
 
 @eq-ED_maxwell_eq_2 에 대해 똑같이 하면
 
 $$
-\boxed{\Phi_B(t) := \oint_S \bf{B}(t,\,\bf{r})\bf{\cdot }d\bf{a} = 0.}
+\boxed{\Phi_B(t) := \oint_S \bf{B}(t,\,\bf{x})\bf{\cdot }d\bf{a} = 0.}
 $$ {#eq-ED_maxwell_eq_2_1}
 
 이 대 $\Phi_B(t)$ 를 **자기선속 (flux of magnetic field)** 이라고 부른다.
@@ -131,13 +131,13 @@ $$ {#eq-ED_maxwell_eq_2_1}
 이제 공간상의 닫힌 곡선 $\Gamma$ 를 경계로 갖는 평면 $S$ 를 생각하자. @eq-ED_maxwell_eq_3 를 적분하면,
 
 $$
-\boxed{\oint_\Gamma \bf{E}(t,\,\bf{r})\bf{\cdot}d\bf{l} = -\int_S\dfrac{\partial \bf{B}(t,\,\bf{r})}{\partial t}\bf{\cdot}\,d\bf{a} = - \dfrac{d\Phi_B(t)}{dt}. }.
+\boxed{\oint_\Gamma \bf{E}(t,\,\bf{x})\bf{\cdot}d\bf{l} = -\int_S\dfrac{\partial \bf{B}(t,\,\bf{x})}{\partial t}\bf{\cdot}\,d\bf{a} = - \dfrac{d\Phi_B(t)}{dt}. }.
 $$ {#eq-ED_maxwell_eq_3_1}
 
 @eq-ED_maxwell_eq_4 에 대해서는 @eq-ED_definition_of_electric_current 로 기술된 전류를 이용하여 다음과 같이 쓸 수 있다.
 
 $$
-\boxed{\oint \bf{B}(t,\,\bf{r})\bf{\cdot}d\bf{l} = \mu_0 I(t) + \dfrac{1}{c^2} \dfrac{d\Phi_B(t)}{dt}}.
+\boxed{\oint \bf{B}(t,\,\bf{x})\bf{\cdot}d\bf{l} = \mu_0 I(t) + \dfrac{1}{c^2} \dfrac{d\Phi_B(t)}{dt}}.
 $${#eq-ED_maxwell_eq_4_1}
 
 
@@ -203,16 +203,16 @@ $$
 \dfrac{d}{dt}\int_V \left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right]\,d\mathcal{V} + \int_V \bf{E\cdot j}\,d\mathcal{V} = -\oint_S \bf{S\cdot}\,d\bf{a}.
 $${#eq-ED_energy_density_and_poynting_vector_4}
 
-전하 보존 법칙과 비교해 보면 위 식은 일종의 보존법칙처럼 보인다. 우선 $\bf{j}$ 가 포함된 적분을 비 상대론적인 상황에서 살펴보자. 유한개의 전하가 부피 $V$ 에 있을 때 $\bf{j}= \sum_a q_a\bf{v}_a\delta (\bf{r}-\bf{r}_a(t))$ 이며
+전하 보존 법칙과 비교해 보면 위 식은 일종의 보존법칙처럼 보인다. 우선 $\bf{j}$ 가 포함된 적분을 비 상대론적인 상황에서 살펴보자. 유한개의 전하가 부피 $V$ 에 있을 때 $\bf{j}= \sum_a q_a\bf{v}_a\delta (\bf{x}-\bf{r}_a(t))$ 이며
 
 $$
-\int_V \bf{E}(t,\bf{r})\bf{\cdot j}(t,\,\bf{r})\,d\mathcal{V} = \sum_a q_a  \bf{v}_a \bf{\cdot E}(t,\,\bf{r})
+\int_V \bf{E}(t,\bf{r})\bf{\cdot j}(t,\,\bf{x})\,d\mathcal{V} = \sum_a q_a  \bf{v}_a \bf{\cdot E}(t,\,\bf{xr})
 $$
 
-로런츠 힘 $m_a d\bf{v}_a/dt = q\bf{E}(t,\,\bf{r})- q_a\bf{v}_a \times \bf{B}(t,\,\bf{r})$ 을 생각하면 
+로런츠 힘 $m_a d\bf{v}_a/dt = q\bf{E}(t,\,\bf{x})- q_a\bf{v}_a \times \bf{B}(t,\,\bf{x})$ 을 생각하면 
 
 $$
-\dfrac{d}{dt}\left(\dfrac{1}{2}m_a v_a^2\right) = q\bf{v}_a \bf{\cdot E}(t,\,\bf{r})
+\dfrac{d}{dt}\left(\dfrac{1}{2}m_a v_a^2\right) = q\bf{v}_a \bf{\cdot E}(t,\,\bf{x})
 $${#eq-ED_energy_density_and_poynting_vector_5}
 
 이므로 $\int_V \bf{E\cdot j}d\mathcal{V}$ 는 전하의 운동에너지의 시간에 대한 변화량이다. 이로부터 @eq-ED_energy_density_and_poynting_vector_4 를 에너지 보존으로 해석 할 수 있다. 왼쪽변의 첫번째 항은 전자기장에 의한 에너지의 시간에 대한 변화이며, 오른쪽 변은 표면 $S$ 를 빠져나가는 시간당 에너지이다. 그렇다면 부피 $V$ 내의 전자기장의 에너지 $\mathcal{E}_\text{em}$ 과 전하의 운동 에너지 $\mathcal{E}_\text{kin}$ 을 다음과 같이 정할 수 있다.
@@ -289,7 +289,7 @@ $${#eq-ED_gloval_energy_conservation_in_electromagnetic_field_in_relativity}
 아래와 같이 정의되는 $\bf{g}$ 를 **전자기적 운동량 밀도 (electromagnetic momentum density)** 라고 한다.
 
 $$
-\bf{g}(t,\,\bf{r}) : =\dfrac{\bf{S}(t,\,\bf{r})}{c^2}= \epsilon_0 \bf{E}(t,\,\bf{r})\times \bf{B}(t,\,\bf{r}) 
+\bf{g}(t,\,\bf{x}) : =\dfrac{\bf{S}(t,\,\bf{x})}{c^2}= \epsilon_0 \bf{E}(t,\,\bf{x})\times \bf{B}(t,\,\bf{x}) 
 $$ {#eq-ED_definition_of_electromagnetic_momentum_density}
 
 :::
@@ -342,7 +342,7 @@ $${#eq-ED_momentum_and_momentum_flux_3}
 로런츠 힘과 비교해 보면 위 식의 차원이 단위 부피당 운동량이란 것을 알 수 있다. 위 식을 닫힌 표면 $S$ 에 의해 정해지는 부피 $V$ 에 대해 적분하면 
 
 $$
-\dfrac{d}{dt}\int_V g_i(t,\,\bf{r})\,d\mathcal{V} = - \int_V (\rho \bf{E}+\bf{j}\times \bf{B})_i\,d\mathcal{V} - \oint_S T_{ij}\hat{n}_{j}\,da
+\dfrac{d}{dt}\int_V g_i(t,\,\bf{x})\,d\mathcal{V} = - \int_V (\rho \bf{E}+\bf{j}\times \bf{B})_i\,d\mathcal{V} - \oint_S T_{ij}\hat{n}_{j}\,da
 $${#eq-ED_momentum_and_momentum_flux_4}
 
 이다. 우리는 $\int_V (\rho \bf{E}+\bf{j}\times \bf{B})\,d\mathcal{V}$ 가 전하에 가해지는 역학적 힘-로런츠 힘-이라는 것을 안다. 그렇다면 역학적 운동량의 시간에 대한 변화를 다음과 같이 쓸 수 있다.
@@ -354,7 +354,7 @@ $$ {#eq-ED_mechanical_momentum_in_electromagnetic_field}
 @eq-ED_momentum_and_momentum_flux_4 의 $T_{ij}$ 와 관련된 오른쪽 두번째 항은 표면 $S$ 로 출입되는 어떤 운동량과 관련된 양이라고 볼 수 있다. 그렇다면 $\int_V \bf{g}\,d\mathcal{V}$ 를 부피 $V$ 내부의 전자기장에 의한 운동량이며, $\bf{g}$ 를 전자기적 운동량 밀도라고 정의한 것이 이런 이유때문이다. 그렇다면 전자기적 운동량 $\bf{P}_\text{em}$ 은
 
 $$
-\bf{P}_\text{em} = \int_V \dfrac{\bf{S}(t,\,\bf{r})}{c^2}\,d\mathcal{V}= \epsilon_0\int_V  \bf{E}\times \bf{B}\,d\mathcal{V}.
+\bf{P}_\text{em} = \int_V \dfrac{\bf{S}(t,\,\bf{x})}{c^2}\,d\mathcal{V}= \epsilon_0\int_V  \bf{E}\times \bf{B}\,d\mathcal{V}.
 $${#eq-ED_electromagnetic_momentum}
 
 이며,
@@ -377,21 +377,21 @@ $$ {#eq-ED_momentum_conservation_in_electromagnetic_field}
 그렇다면 전자기장에 의한 각운동량 $\bf{L}_\text{em}$ 은
 
 $$
-\bf{L}_\text{em} = \int_V \bf{r}\times \bf{g}(t,\,\bf{r})\,d\mathcal{V} = \dfrac{1}{c^2}\int_V \bf \bf{r}\times (\bf{E}(t,\,\bf{r})\times \bf{B}(t,\,\bf{r}))\,d\mathcal{V}
+\bf{L}_\text{em} = \int_V \bf{x}\times \bf{g}(t,\,\bf{x})\,d\mathcal{V} = \dfrac{1}{c^2}\int_V \bf{x}\times (\bf{E}(t,\,\bf{x})\times \bf{B}(t,\,\bf{x}))\,d\mathcal{V}
 $$ {#eq-ED_angular_momentum_density_1}
 
 이다. @eq-ED_momentum_and_momentum_flux_3, @eq-ED_mechanical_momentum_in_electromagnetic_field, @eq-ED_electromagnetic_momentum 을 생각하면
 
 $$
 \begin{aligned}
-\dfrac{d\bf{L}_\text{mech}}{dt} &=\int_V \bf{r}\times (\rho\bf{E} + \bf{j}\times \bf{B})\,d\mathcal{V}
+\dfrac{d\bf{L}_\text{mech}}{dt} &=\int_V \bf{x}\times (\rho\bf{E} + \bf{j}\times \bf{B})\,d\mathcal{V}
 \end{aligned}
 $$ {#eq-ED_mechanical_angular_momentum_in_electromagnetic_field}
 
 와
 
 $$
-\bf{L}_{em} = \epsilon_0 \int_V \bf{r}\times (\bf{E}\times \bf{B})\,d\mathcal{V}
+\bf{L}_{em} = \epsilon_0 \int_V \bf{x}\times (\bf{E}\times \bf{B})\,d\mathcal{V}
 $${#eq-ED_electromagnetic_angular_momentum_in_electromagnetic_field}
 
 를 통해
@@ -422,16 +422,16 @@ $${#eq-ED_angular_momentum_conservation_in_electromagnetic_field}
 우선 멕스웰 방정식 $\nabla \times \bf{B}=0$ 에서 시작한다. [헬름홀츠 정리](https://julia-kaeri.github.io/MathematicalPhysics/src/vector_calculus/vectorcalculus.html) 로부터 
 
 $$
-\bf{B}(t,\,\bf{r}) = \nabla \times \bf{A}(t,\,\bf{r})
+\bf{B}(t,\,\bf{x}) = \nabla \times \bf{A}(t,\,\bf{x})
 $$ {#eq-ED_introduction_to_vector_potential}
 
-을 만족하는 벡터장 $\bf{A}(t,\,\bf{r})$ 이 존재한다는 것을 안다.
+을 만족하는 벡터장 $\bf{A}(t,\,\bf{x})$ 이 존재한다는 것을 안다.
 
 ::: {.callout-note icon="false"}
 
 #### **벡터 포텐셜**
 
-@eq-ED_introduction_to_vector_potential 에서의 $\bf{A}(t,\,\bf{r})$ 을 **벡터 포텐셜 (vector potential)** 이라고 한다.
+@eq-ED_introduction_to_vector_potential 에서의 $\bf{A}(t,\,\bf{x})$ 을 **벡터 포텐셜 (vector potential)** 이라고 한다.
 
 :::
 
@@ -444,7 +444,7 @@ $$
 이며, 역시 [헬름홀츠 정리](https://julia-kaeri.github.io/MathematicalPhysics/src/vector_calculus/vectorcalculus.html) 로부터
 
 $$
-\bf{E}+ \dfrac{\partial \bf{A}}{\partial t} = -\nabla \phi(t,\,\bf{r})
+\bf{E}+ \dfrac{\partial \bf{A}}{\partial t} = -\nabla \phi(t,\,\bf{x})
 $$ {#eq-ED_introduction_to_scalar_potential}
 
 를 만족하는 스칼라장 $\phi(t,\,\bf{r})$ 이 존재한다는 것을 안다.
@@ -514,7 +514,7 @@ $$ {#eq-ED_lorentz_guage_0}
 이다. 여기서 $\square$ 는 아래와 같이 정의된 **달랑베르 연산자 (d’Alembertian operator)** 이다.
 
 $$
-\square := - \dfrac{1}{c^2}{\partial^2}{\partial t^2} + \nabla^2.
+\square := - \dfrac{1}{c^2}\dfrac{\partial^2}{\partial t^2} + \nabla^2.
 $$ {#eq-ED_definition_of_dalembertian}
 
 달랑베르 연산자는 뒤에 보이겠지만 가역 연산자이다. 즉 $\square \theta = f$ 에 대해 $f(t,\,\bf{r})$ 에 대한 $r\to \infty$ 에서의 적당한 경계조건이 주어진다면 항상 $\theta$ 를 구할 수 있다. 그렇다면 @eq-ED_lorentz_guage_0 의 오른쪽 항이 항상 $0$ 이 되도록 $\theta$ 를 정할 수 있으며 이 경우 (표기의 깔끔함을 위헤 ${}'$ 를 제거한다)
@@ -567,22 +567,22 @@ $${#eq-ED_vector_potential_under_coulomb_gauge}
 
 ### 공간 반전 {#sec-ED_spatial_parity}
 
-맥스웰 방정식의 또 다른 중요한 대칭은 패리티, 즉 공간 반전 변환($\bf{r}\mapsto -\bf{r}$) 이다. 이 변환에 대해 멕스웰 방정식은 불변이며,
+맥스웰 방정식의 또 다른 중요한 대칭은 패리티, 즉 공간 반전 변환($\bf{x}\mapsto -\bf{x}$) 이다. 이 변환에 대해 멕스웰 방정식은 불변이며,
 
 $$
-\bf{E}(t,\,\bf{r}) \mapsto - \bf{E}(t,\,-\bf{r}),\qquad \bf{B}(t,\,\bf{r})\mapsto \bf{B}(t,\, -\bf{r})
+\bf{E}(t,\,\bf{x}) \mapsto - \bf{E}(t,\,-\bf{x}),\qquad \bf{B}(t,\,\bf{x})\mapsto \bf{B}(t,\, -\bf{x})
 $$ {#eq-ED-transform_of_fields_under_spartial_inversion}
 
 이며,
 
 $$
-\rho(t,\,\bf{r}) \mapsto \rho(t,\,-\bf{r}), \qquad \bf{j}(t,\,\bf{r}) = -\bf{j}(t,\,-\bf{r}).
+\rho(t,\,\bf{x}) \mapsto \rho(t,\,-\bf{x}), \qquad \bf{j}(t,\,\bf{x}) = -\bf{j}(t,\,-\bf{x}).
 $${#eq-ED-transform_of_current_under_spatial_inversion}
 
 이다. 이로부터  $\bf{B}$ 는 일반적인 벡터의 변환을 따르지 않으므로 **축벡터(axial vector)**, 혹은 **유사벡터(pseudo vector)** 라고 하고 $\bf{E},\, \bf{j}$ 는 일반적인 벡터의 변환을 따르므로 **극벡터 (polar vector)** 라고 한다. @eq-ED_introduction_to_vector_potential, @eq-ED_introduction_to_scalar_potential, @eq-ED-transform_of_fields_under_spartial_inversion 로부터 $\bf{A}$ 는 극벡터임을 알 수 있다. 따라서 
 
 $$
-\phi (t,\, \bf{r})\mapsto \phi(t,\,-\bf{r}),\qquad \bf{A}(t,\,\bf{r})\mapsto -\bf{A}(t,\,-\bf{r}).
+\phi (t,\, \bf{x})\mapsto \phi(t,\,-\bf{x}),\qquad \bf{A}(t,\,\bf{x})\mapsto -\bf{A}(t,\,-\bf{x}).
 $${#eq-ED-transform_of_potential_under_spatial_inversion}
 
 ### 시간 역전 {#sec-ED_time_inversion}
@@ -590,18 +590,18 @@ $${#eq-ED-transform_of_potential_under_spatial_inversion}
 이제 시간 역전 변환 $(t,\,\bf{r}) \mapsto (-t,\,\bf{r})$ 에 대해 생각해보자. 
 
 $$
-\bf{E}(t,\,\bf{r}) \mapsto - \bf{E}(-t,\,\bf{r}),\qquad \bf{B}(t,\,\bf{r})\mapsto -\bf{B}(-t,\, \bf{r})
+\bf{E}(t,\,\bf{x}) \mapsto - \bf{E}(-t,\,\bf{x}),\qquad \bf{B}(t,\,\bf{x})\mapsto -\bf{B}(-t,\, \bf{x})
 $$ {#eq-ED-transform_of_current_under_time_reversal}
 
 이며,
 
 $$
-\rho(t,\,\bf{r}) \mapsto \rho(-t,\,\bf{r}), \qquad \bf{j}(t,\,\bf{r}) = -\bf{j}(-t,\,\bf{r}).
+\rho(t,\,\bf{x}) \mapsto \rho(-t,\,\bf{x}), \qquad \bf{j}(t,\,\bf{x}) = -\bf{j}(-t,\,\bf{x}).
 $${#eq-ED-transform_of_potential_under_time_reversal}
 
 이다. 따라서 게이지 포텐셜은 아래와 같이 변환된다.
 $$
-\phi (t,\, \bf{r})\mapsto \phi(-t,\,\bf{r}),\qquad \bf{A}(t,\,\bf{r})\mapsto -\bf{A}(-t,\,\bf{r}).
+\phi (t,\, \bf{r})\mapsto \phi(-t,\,\bf{x}),\qquad \bf{A}(t,\,\bf{x})\mapsto -\bf{A}(-t,\,\bf{x}).
 $${#eq-ED-transform_of_potential_under_spatial_inversion}
 
 

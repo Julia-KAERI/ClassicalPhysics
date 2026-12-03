@@ -32,9 +32,10 @@ book:
       - src/Mechanics_and_Symmetry/01_experimental_facts.qmd
       - src/Mechanics_and_Symmetry/02_equations_of_motion.qmd
 
-    - part: src/Electrodynamics/00_index.qmd
+    - part: src/Electrodynamics/index.qmd
       chapters:
-      - src/Electrodynamics/01_introduction.qmd
+      - src/Electrodynamics/introduction.qmd
+      - src/Electrodynamics/maxwell_equations.qmd
       - src/Electrodynamics/02_1_electrostatics1.qmd
       - src/Electrodynamics/02_2_electrostatics2.qmd
       - src/Electrodynamics/03_magnetostatics.qmd
@@ -90,8 +91,10 @@ format:
     code-summary: "Show the code"
   
     # html-math-method: mathjax
-    html-math-method: katex
-    css: styles.css
+    html-math-method: mathjax
+    html-math-url: "https://jsdelivr.net"
+    # html-math-method: katex
+    # css: styles.css
 
 
 

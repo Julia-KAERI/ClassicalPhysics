@@ -1,0 +1,64 @@
+---
+title: "멕스웰 방정식의 응용"
+number-sections: true
+number-depth: 3
+crossref:
+  chapters: true
+---
+
+{{< include ../../latexmacros.qmd >}}
+
+## 정전기학 {#sec-ED_electrostatistics}
+
+여기서는 어떤 기준틀에서 $\rho(t,\,\bf{x})$ 가 시간에 대해 일정한 경우를 다룬다. 이 기준틀에서 전하의 위치는 고정되어 있으며 움직이지 않는다. $\bf{j}(t,\,\bf{x})=0$ 이며 이 때 $\bf{B}=\bf{0}$ 으로 놓을 수 있다. 그렇다면 우리가 가진 멕스웰 방정식은 아래의 두개이다.
+
+$$
+\nabla \bf{\cdot E}= \dfrac{\rho}{\epsilon_0},\qquad \nabla \times \bf{E}=\bf{0}
+$$ {#eq-ED_ME_equations_for_electrostatics}
+
+이 때 두번째 방정식으로부터 $\bf{E}=-\nabla \phi$ 인 스칼라장 $\phi$ 가 존재하며 이 $\phi$ 는 아래의 푸아송 방정식을 만족한다.
+
+$$
+\boxed{ \nabla^2 \phi = -\dfrac{\rho}{\epsilon_0}.}
+$$ {#eq-ED_ME_poisson_equation_for_electrostatic_potential}
+
+### 쿨롱 법칙 {#sec-ED_ME_coulomb_law}
+
+점전하 $q$ 가 $\bf{r}_0$ 에 존재한다면 $\rho(\bf{r})=q\delta^{(3)} (\bf{r}-\bf{r}_0)$ 이다. 이로부터
+
+$$
+\nabla^2 \phi (\bf{r}) = \dfrac{-q}{\epsilon_0}\delta^{(3)}(\bf{r}-\bf{r}_0)
+$$
+
+인데, 우리는 $\delta^{(3)}(\bf{r})$ 에 대해 다음 식이 성립한다는 것을 안다.
+$$
+\nabla^2\left(\dfrac{1}{r}\right) = - 4\pi \delta^{(3)}(\bf{r}).
+$$ 
+
+이로부터
+
+$$
+\phi(\bf{r}) = \dfrac{1}{4\pi\epsilon_0}\dfrac{q}{\|\bf{r}-\bf{r}_0\|}.
+$$
+
+이며,
+
+$$
+\bf{E}(\bf{r})=-\nabla \phi(\bf{r}) = \dfrac{1}{4\pi\epsilon_0}\dfrac{q (\bf{r}-\bf{r}_0)}{\|\bf{r}-\bf{r}_0\|^3}.
+$$
+
+이제 점전하의 분포를 생각하자.
+
+$$
+\rho(\bf{r}) = \sum_{a=1}^N q_a \delta^{(3)}(\bf{r}-\bf{r}_a)
+$$
+
+라면
+
+$$
+\phi(\bf{r}) = -\dfrac{1}{4\pi\epsilon_0}\sum_{a=1} \dfrac{q_a}{\|\bf{r}-\bf{r}_a\|}
+$$
+
+### 정적 전하 분포에 의한 전기장 {#sec-ED_ME_electric_field_from_static_charge_density}
+
+이제 시간에 독립적이며 국소적인 전하 밀도 $\rho(\bf{r})$ 를 생각하자. 이 때 전류 밀도를 $\bf{j}=\bf{0}$ 으로 정한다. 이 선택이 연속 방정식 @eq-ED_charge_conservation_law 과 일치한다. 쿨롱 게이지 @eq-ED_coulomb_gauge_1 에서 작업하는 것이 편리하며, 여기서 맥스웰 방정식은 (3.93, 3.94) 형태를 취합니다. Ρ(x)는 시간에 독립적이며, φ(x)도 식에서 파생됩니다. (3.93)는 시간에 독립적이다.2 그러면, 식. (3.94)는 단순히 PA = 0이 됩니다. 이 방정식의 비소멸 해는 평면 파동을 설명하며, 이는 9장에서 논의될 것입니다. 여기서는 정전하 밀도에 의해 도출된 해에 관심이 있으므로, A = 0으로 설정합니다. 이는 PA = 0의 자명한 해이며(그리고 이는 쿨롱 게이지를 정의하는 조건 ∇·A = 0과 명백히 일치합니다).

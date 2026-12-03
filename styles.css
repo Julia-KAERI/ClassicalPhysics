@@ -10,4 +10,16 @@ p {
 /* 블록 수식($$ ... $$) 크기만 별도로 조절할 때 */
 .katex-display {
   font-size: 1.05em;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-right: 3.5em; /* 수식 번호가 들어갈 여백 */
+  padding-top: 0.2em;
+  padding-bottom: 0.2em;
+}
+
+.katex-display > .katex > .katex-html > .tag {
+  position: absolute;
+  right: 0;
+  padding-left: 0.5em;
+  background-color: var(--bs-body-bg, #ffffff); /* 본문 배경색과 동일하게 */
 }
