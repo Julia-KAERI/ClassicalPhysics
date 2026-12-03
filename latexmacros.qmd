@@ -27,6 +27,8 @@ format: html
 \newcommand{\lagr}{\mathcal{L}}
 \newcommand{\hamil}{\mathcal{H}}
 
+\newcommand{\div} {\nabla \bf{\cdot}}
+\newcommand{\curl} {\nabla \times }
 
 
 \def\Xint#1{\mathchoice
