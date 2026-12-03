@@ -61,7 +61,11 @@ $$
 
 ### 정전하 분포에 의한 전기장 {#sec-ED_ME_electric_field_from_static_charge_density}
 
+#### **시간 독립적이며 국소적인 정전하 분포**
+
 이제 시간에 독립적이며 국소적인 전하 밀도 $\rho(\bf{r})$ 를 생각하자. 이 때 전류 밀도를 $\bf{j}=\bf{0}$ 으로 정한다. 이 선택이 연속 방정식 @eq-ED_charge_conservation_law 과 일치한다. 쿨롱 게이지 @eq-ED_coulomb_gauge_1 를 가정한다. $\rho(\bf{r})$ 는 시간에 독립적이며, @eq-ED_ME_poisson_equation_for_electrostatic_potential 로부터 $\phi(\bf{r})$ 역시 시간 독립적이다. 그렇다면 @eq-ED_vector_potential_under_coulomb_gauge 는 단순히 $\Box \bf{A} = 0$ 이 된다. 이 방정식의 해는 $\bf{A}=0$ 이 아닐 경우 평면 파동을 기술하는데 , 이는 [9장]에서 다룬다. 여기서는 정전하 밀도에 의해 도출된 해에 관심이 있으므로, $\bf{A} = 0$ 으로 정한다. 이는 $\Box \bf{A} = 0$ 의 자명한 해이며 쿨롱 게이지 조건 $\div \bf{A} = 0$ 와 일관된다.
+
+#### **정전하 분포에서의 그린 함수 방법**
 
 @eq-ED_ME_poisson_equation_for_electrostatic_potential 와 같은 식은 **그린 함수(Green's function)**를 이용해 풀 수 있다. 라플라스 연산자에 대한 그린 함수 $G(\bf{r},\,\bf{r}')$ 는 아래 방정식의 해를 의미한다.
 
@@ -116,6 +120,18 @@ $$
 $$
 \bf{E}(\bf{r}) = - \dfrac{1}{4\pi\epsilon_0} \int \dfrac{\nabla_{\bf{r}'} \rho(\bf{r}')}{\|\bf{r}-\bf{r}'\|}\,d\mathcal{V}'.
 $$ {#eq-ED_ME_electrostatic_electric_field_2}
+
+이제 서로 겹치지 않는 두 전하 분포 $\rho_1(\bf{r})$ 과 $\rho_2(\bf{r})$ 사이에 작용하는 힘의 총합을 생각하자. 각각의 부피를 $V_1,\,V_2$ 라고 하자. $V_1$ 의 부피성분 $d\mathcal{V}_1$ 에 작용하는 힘 $d\bf{F}_1$ 은
+
+$$
+d\bf{F}_1 = \bf{E}_2(\bf{r}_2)\rho_1(\bf{r}_1)\,d\mathcal{V}_1 = \dfrac{\rho_1(\bf{r}_1) \,d\mathcal{V}_1}{4\pi\epsilon_0}\int_{V_2}\dfrac{\rho_2(\bf{r}_2)(\bf{r}_1-\bf{r}_2)}{\|\bf{r}_1-\bf{r}_2\|^3}\,d\mathcal{V}_2
+$$
+
+이므로 $\rho_1$ 이 받는 전체 힘 $\bf{F}_1$ 은 다음과 같다.
+
+$$
+\bf{F}_1 = \dfrac{1}{4\pi\epsilon_0}\int_{V_1} \int_{V_2}\dfrac{\rho_1(\bf{r}_1)\rho_2(\bf{r}_2)(\bf{r}_1-\bf{r}_2)}{\|\bf{r}_1-\bf{r}_2\|^3}\,\,d\mathcal{V}_2 d\mathcal{V}_1.
+$$
 
 
 ### 스칼라 게이지 포텐셜과 정전 포텐셜 {#sec-ED_ME_scalar_gauge_potential_and_electrostatic_potential}
