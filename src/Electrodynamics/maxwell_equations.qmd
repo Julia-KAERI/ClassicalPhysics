@@ -213,7 +213,7 @@ $$
 
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
-::: {#thm-ED_ME_electrostatics_Earnshaw_principle}
+::: {#thm-ED_ME_electrostatics_Earnshaw_theorem}
 
 #### Earnshaw 정리
 
@@ -250,9 +250,9 @@ Earnshow 의 정리로부터 우리는 **전하로 이루어진 계가 정전기
 
 우리가 관심 있는 공간이 가장 외부의 닫힌 곡면 $S_0$ 과 내부의 겹치지 않는 닫힌 곡면 $S_1,\,S_2,\ldots,\,S_N$ 으로 정의된다고 하자. 정전기학에서 $S_0,\ldots, S_N$ 에서 정전포텐셜 $\Phi$ 와 관계된 다음과 같은 경계조건이 존재한다.
 
-**디리클레 경계 조건** : 곡면 $S_i\,(i=0,\ldots,\,N)$ 에서의 포텐셜 $\Phi_i$ 가 정해진 경우 이 경계조건을 디리클레 경계조건 (Dirichlet boundary condition) 이라고 한다.
+**디리클레 경계 조건**$^1$ : 곡면 $S_i\,(i=0,\ldots,\,N)$ 에서의 포텐셜 $\Phi_i$ 가 정해진 경우 이 경계조건을 디리클레 경계조건 (Dirichlet boundary condition) 이라고 한다.[$^1$  페터 구스타프 르죈 디리클레(Peter Gustav Lejeune Dirichlet, 1805–1859)]{.aside}
 
-**노이만 경계 조건** : 곡면 $S_i\,(i=0,\ldots,\,N)$ 에서의 포텐셜의 표면에 수직방향의 미분 $\partial \Phi_i/\partial\bf{n}_i$ 가 정해진 경우 이 경계조건을 노이만 경계조건 (Neumann boundary condition)** 이라고 한다.
+**노이만 경계 조건**$^2$ : 곡면 $S_i\,(i=0,\ldots,\,N)$ 에서의 포텐셜의 표면에 수직방향의 미분 $\partial \Phi_i/\partial\bf{n}_i$ 가 정해진 경우 이 경계조건을 노이만 경계조건 (Neumann boundary condition)** 이라고 한다. [$^2$ 카를 고트프리트 노이만(Carl Gottfried Neumann, 1832–1925)]{.aside}
 
 **혼합 경계 조건** : 일부 곡면은 디리클레 형태이고, 나머지 곡면이 노이면 형태일 때 혼합경계조건이라고 한다.
 
@@ -276,7 +276,7 @@ $S_i$ 에서의 경계값을 만족하는 두 정전 포텐셜 $\phi_1$ 과 $\ph
 
 $$
 \begin{aligned}
-\int_V (\nabla \psi \bf{\cdot}\nabla \psi)\,d\mathcal{V} &= \int_V \left[\nabla \bf{\cdot} (\psi \nabla \psi)- \psi \nabla^2 \psi\right]\,d\mathcal{V}\\[0.3em] 
+\int_V (\nabla \psi \bf{\cdot}\nabla \psi)\,d\mathcal{V} &= \int_V \left[\nabla \bf{\cdot} (\psi \nabla \psi)- \cancelto{0}{\psi \nabla^2 \psi}\right]\,d\mathcal{V}\\[0.3em] 
 &= \int_{\partial V} \psi \dfrac{\partial \psi}{\partial \bf{n}}\bf{\cdot}d \bf{a} 
 \end{aligned}
 $$ {#eq-ED_ME_uniqueness_theorem_for_dirichlet_and_neumann_boundary_condition_1}
@@ -433,9 +433,13 @@ $$
 
 ### 도체의 정전기학 {#sec-ED_ME_electrostatics_in_conductor}
 
-이제 부피 $V$ 이고 경계가 $S= \delta V$ 인 도체를 생각핮. 도체의 근본적인 특성 중 하나는 정전기적 상황에서 그 내부의 전기장이 사라져야 한다는 점이다. 도체에 시간에 독립적인 전기장을 적용한다고 생각하자. 도체에서는 전자가 자유롭게 이동할 수 있으며, 음전하이므로 가해진 전기장과 반대 방향으로 이동한다. 전자들은 결국 표면의 일부에 축적되어 음전하를 띠게 되고, 표면의 다른 부분에서는 부족해지는데 이 부족해지는 부분에서는 전체적으로 양전하를 띠게 된다. 이 전하 불균형으로 인해 적용된 전기장과 반대 방향의 전기장이 생성된다. 이 과정은 외부 전기장이 완전히 차단되고 전체 전기장이 사라질 때까지 계속된다. 여기서 우리는 전자를 무한히 공급할 수 있는 이상적인 전도체를 가정하고 있으며, 일반적인 상황에서는 금속에 대한 매우 좋은 근사이다. 가우스의 법칙 $\div \bf{E}= ρ/\epsilon_0$ 으로부터 $\bf{E}=\bf{0}$ 은 $\rho=0$ 임을 안다. 따라서 평형 상태에서는 도체 내부에서 양전하와 음전하가 완벽하게 균형을 이루며, 전하 불균형은 도체 표면에 나타난다. 다만 이것은 도체가 정적인 외부 전기장에만 노출된 상태에서 표면 전하를 재배열하여 평형 상태에 도달하면서 외부 전기장이 차단되는 정적 상황에만 해당한다. 만약 배터리를 사용하여 전도성 전선의 두 지점 사이의 전위차를 유지한다면, 이는 표면 전하 불균형을 지속적으로 제거하는 것이며, 따라서 일정한 전류가 흐르게 된다.
+#### **평형상태의 도체**
 
-위 과정의 다른 결과는 도체의 표면이 등전위면이라는 것이다. @eq-ED_ME_potential_and_electric_field 를 생각하자. 도체 표면의 임의의 두 점 $\bf{r}_0,\,\bf{r}$ 을 연결하며 도체 내부를 통과하는 임의의 경로 $\Gamma_c$ 에 대해 $\phi(\bf{r})=\phi(\bf{r}_0)$ 이다. 여기서 E = 0이다. 또한 도체 표면이 등전위면이라는 사실로부터 도체 표면에서의 전기장은 포면에 수직이라는 것을 알 수 있다.
+이제 부피 $V$ 이고 경계가 $S= \delta V$ 인 도체를 생각하자. 도체의 근본적인 특성 중 하나는 정전기적 상황에서 그 내부의 전기장이 사라져야 한다는 점이다. 도체에 시간에 독립적인 전기장을 적용한다고 생각하자. 도체에서는 전자가 자유롭게 이동할 수 있으며, 음전하이므로 가해진 전기장과 반대 방향으로 이동한다. 전자들은 결국 표면의 일부에 축적되어 음전하를 띠게 되고, 표면의 다른 부분에서는 부족해지는데 이 부족해지는 부분에서는 전체적으로 양전하를 띠게 된다. 이 전하 불균형으로 인해 적용된 전기장과 반대 방향의 전기장이 생성된다. 이 과정은 외부 전기장이 완전히 차단되고 전체 전기장이 사라질 때까지 계속된다. 여기서 우리는 전자를 무한히 공급할 수 있는 이상적인 전도체를 가정하고 있으며, 일반적인 상황에서는 금속에 대한 매우 좋은 근사이다. 가우스의 법칙 $\div \bf{E}= ρ/\epsilon_0$ 으로부터 $\bf{E}=\bf{0}$ 은 $\rho=0$ 임을 안다. 따라서 평형 상태에서는 도체 내부에서 양전하와 음전하가 완벽하게 균형을 이루며, 전하 불균형은 도체 표면에 나타난다. 다만 이것은 도체가 정적인 외부 전기장에만 노출된 상태에서 표면 전하를 재배열하여 평형 상태에 도달하면서 외부 전기장이 차단되는 정적 상황에만 해당한다. 만약 배터리를 사용하여 전도성 전선의 두 지점 사이의 전위차를 유지한다면, 이는 표면 전하 불균형을 지속적으로 제거하는 것이며, 따라서 일정한 전류가 흐르게 된다.
+
+#### **정전기적 평형상태에서 도체 표면과 내부의 전기장**
+
+위 과정의 다른 결과는 **도체의 표면이 등전위면**이라는 것이다. @eq-ED_ME_potential_and_electric_field 를 생각하자. 도체 표면의 임의의 두 점 $\bf{r}_0,\,\bf{r}$ 을 연결하며 도체 내부를 통과하는 임의의 경로 $\Gamma_c$ 에 대해 $\phi(\bf{r})=\phi(\bf{r}_0)$ 이다. 여기서 E = 0이다. 또한 도체 표면이 등전위면이라는 사실로부터 도체 표면에서의 전기장은 포면에 수직이라는 것을 알 수 있다.
 
 정전기적 평형상태인 금속의 포면 근처에 한쪽은 금속 내부에, 한쪽은 금속 외부에 면이 있는, 금속 면 수직방향으로 매우 짧은 실린더형의 가우스면을 생각하자. 그렇다면 $\bf{E}_\text{in}=0$ 이므로 가우스 법칙으로부터 
 
@@ -444,3 +448,21 @@ $$
 $$ {#eq-ED_ME_electric_field_and_surface_charge_density_accross_metal_surface}
 
 임을 안다. 여기서 $\sigma$ 는 금속의 표면 전하 밀도이고 $\bf{E}_\text{in},\, \bf{E}_\text{out}$ 은 각각 가우스면에서의 전기장이며 $\hat{\bf{n}}$ 은 표면에서 외부로 수직으로 향하는 단위벡터이다. 
+
+도체 표면에서 $\phi$ 가 일정하다는 사실과 정전기 포텐셜의 유일성 정리(@thm-ED_ME_uniqueness_theorem_for_dirichlet_and_neumann_boundary_condition) 를 이용하여 도체가 존재하는 경우 정전기 문제 해의 고유성을 조사할 수 있다. $\phi_1$ 과 $\phi_2$ 를 $\nabla^2 \phi =−\rho/\epsilon_0$ 의 두 해로 하고, $\psi =  \phi_1−\phi_2$ 로 정의한다. @eq-ED_ME_uniqueness_theorem_for_dirichlet_and_neumann_boundary_condition_1 의 마지막 적분이 어떤 조건에서인지 이해해보자. $\bf{E}_1 =−\nabla \phi_1$ 와 $\bf{E}_2  =−\nabla \phi_2$ 라고 하고, 단순성을 위해 표면이 $S$ 인 단일 도체의 경우를 고려하며, 따라서 도체를 포함하는 부피 $V$ 의 내부 경계가 $S$ 이다. 그렇다면 
+
+
+$$
+\begin{aligned}
+\int_{S}\psi \dfrac{\partial \psi}{\partial \bf{n}}\bf{\cdot}d\bf{a} &= -(\phi_1-\phi_2)_{|S} \int_S (\bf{E}_1 - \bf{E}_2)\bf{\cdot}d\bf{a} \\[0.3em]
+&=  -(\phi_1-\phi_2)_{|S} \int_V (\nabla \bf{\cdot E}_1 - \nabla \bf{\cdot E}_2)\,d\mathcal{V} \\[0.3em]
+&= - \dfrac{(\phi_1-\phi_2)_{|S}}{\epsilon_0} \int_V (\rho_1- \rho_2)\,d\mathcal{V}\\[0.3em]
+&= - \dfrac{1}{\epsilon_0}(\phi_1-\phi_2)_{|S} (Q_1-Q_2).
+\end{aligned}
+$$ {#eq-ED_ME_boundary_at_conducting_surface}
+
+여기서 ${}_{|S}$ 는 $S$ 에서 평가된 값이라는 의미이다. 이 결과를 0 으로 만드는 두가지 방법이 있다. ($1$) 표면에서의 포텐셜 값을 고정하여 $(\phi_1−\phi_2)_{|S} = 0$ 이 되도록 한다. 이는 디리클레 경계 조건이다. ($2$) 도체에 전체 전하를 고정하여 $Q_1 = Q_2$ 가 되게 한다. 이는 $\nabla \phi$ 의 표면에 수직인 성분의 표면 적분을 고정하는 데 해당하므로(각 표면의 점에 값을 할당하는 것이 아니라) 노이만 경계 조건의 통합 형태이다. 두 경우 모두 @eq-ED_ME_boundary_at_conducting_surface 는 $0$ 이 되며 유일한 $\phi$ 만 존재한다.
+
+### **도체 내의 공동에서의 전기장**
+
+도체 내에 공동(cavity) 가 있는 경우를 생각하자. 공동 영역을 $R$ 이라고 하자. 이 영역에서 전위는 $\nabla^2\phi = 0$ 이며, 공동과 도체 사이의 경계 $\partial R$ 에서 $\phi=\phi_0=\text{constant}$ 이다. 그러나 Earnshaw 정리(@thm-ED_ME_electrostatics_Earnshaw_theorem)는 $\phi$ 가 무전하 영역 $R$ 내에서 최소값이나 최대값을 가질 수 없다고 명시한다. 경계 $\partial R$ 에 대해 상수이고 내부에 극대값이나 극소값이 없는 함수는 $R$ 의 모든 구간에서 상수이다. 따라서 모든 $R$ 에서 $\phi=\phi_0$ 이며, $\bf{E}=−\nabla \phi=0$ 이다. 이는 **내부 공동의 형상에 관계없이 표면 전하가 경계에 스스로 분포하여 내부의 모든 전기장을 차단한다**는 것을 보여줍니다. 다만, 공동 내부에 전하가 있는 경우 내부에 $\nabla^2 \phi \ne 0$ 이므로 앞의 논증은 허용되지 않는다. 
