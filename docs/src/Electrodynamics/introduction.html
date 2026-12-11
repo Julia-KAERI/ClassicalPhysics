@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>13&nbsp; 들어가며 – 고전물리학</title>
+<title>13&nbsp; 멕스웰 방정식과 포텐셜 – 고전물리학</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -139,7 +139,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/Electrodynamics/index.html">전기자기학</a></li><li class="breadcrumb-item"><a href="../../src/Electrodynamics/introduction.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">들어가며</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/Electrodynamics/index.html">전기자기학</a></li><li class="breadcrumb-item"><a href="../../src/Electrodynamics/introduction.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">멕스웰 방정식과 포텐셜</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -151,8 +151,8 @@ window.Quarto = {
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/Electrodynamics/index.html">전기자기학</a></li><li class="breadcrumb-item"><a href="../../src/Electrodynamics/introduction.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">들어가며</span></a></li></ol></nav>
-      <h1 class="title"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">들어가며</span></h1>
+    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/Electrodynamics/index.html">전기자기학</a></li><li class="breadcrumb-item"><a href="../../src/Electrodynamics/introduction.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">멕스웰 방정식과 포텐셜</span></a></li></ol></nav>
+      <h1 class="title"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">멕스웰 방정식과 포텐셜</span></h1>
                       </div>
   </div>
     
@@ -292,7 +292,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/Electrodynamics/introduction.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">들어가며</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">멕스웰 방정식과 포텐셜</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -637,7 +637,7 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 <div class="callout-body-container callout-body">
 <p>아래와 같이 정의되는 <span class="math inline">\(\boldsymbol{S}\)</span> 를 <strong>포인팅 벡터 (Poynting vector)</strong> 라고 한다.</p>
 <p><span id="eq-ED_defintion_of_poynting_vector"><span class="math display">\[
-\boxed{\boldsymbol{S} = \dfrac{\boldsymbol{E}\times \boldsymbol{B}}{\mu_0}.}
+\boxed{\boldsymbol{S} := \dfrac{\boldsymbol{E}\times \boldsymbol{B}}{\mu_0}.}
 \tag{13.17}\]</span></span></p>
 </div>
 </div>
@@ -645,7 +645,7 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 <p><span id="eq-ED_energy_density_and_poynting_vector_3"><span class="math display">\[
 \dfrac{\partial}{\partial t}\left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right] = -\nabla \boldsymbol{\cdot S} - \boldsymbol{E\cdot j}.
 \tag{13.18}\]</span></span></p>
-<p>이 식을 닫힌 곡면 <span class="math inline">\(\mathcal{S}\)</span> 의 내부 부피 <span class="math inline">\(\mathcal{V}\)</span> 에서 적분하면</p>
+<p>이 식을 닫힌 곡면 <span class="math inline">\(\mathcal{S}\)</span> 의 내부 부피 <span class="math inline">\(V\)</span> 에서 적분하면</p>
 <p><span id="eq-ED_energy_density_and_poynting_vector_4"><span class="math display">\[
 \dfrac{d}{dt}\int_V \left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right]\,d\mathcal{V} + \int_V \boldsymbol{E\cdot j}\,d\mathcal{V} = -\oint_S \boldsymbol{S\cdot}\,d\boldsymbol{a}.
 \tag{13.19}\]</span></span></p>
@@ -772,16 +772,44 @@ T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{
 \tag{13.31}\]</span></span></p>
 <p>이다. 우리는 <span class="math inline">\(\int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})\,d\mathcal{V}\)</span> 가 전하에 가해지는 역학적 힘-로런츠 힘-이라는 것을 안다. 그렇다면 역학적 운동량의 시간에 대한 변화를 다음과 같이 쓸 수 있다.</p>
 <p><span id="eq-ED_mechanical_momentum_in_electromagnetic_field"><span class="math display">\[
-\dfrac{d\boldsymbol{P}_\text{mech}}{dt} = \int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})\,d\mathcal{V}
+\boxed{\dfrac{d\boldsymbol{P}_\text{mech}}{dt} = \int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})\,d\mathcal{V}}
 \tag{13.32}\]</span></span></p>
 <p><a href="#eq-ED_momentum_and_momentum_flux_4" class="quarto-xref">식&nbsp;<span>13.31</span></a> 의 <span class="math inline">\(T_{ij}\)</span> 와 관련된 오른쪽 두번째 항은 표면 <span class="math inline">\(S\)</span> 로 출입되는 어떤 운동량과 관련된 양이라고 볼 수 있다. 그렇다면 <span class="math inline">\(\int_V \boldsymbol{g}\,d\mathcal{V}\)</span> 를 부피 <span class="math inline">\(V\)</span> 내부의 전자기장에 의한 운동량이며, <span class="math inline">\(\boldsymbol{g}\)</span> 를 전자기적 운동량 밀도라고 정의한 것이 이런 이유때문이다. 그렇다면 전자기적 운동량 <span class="math inline">\(\boldsymbol{P}_\text{em}\)</span> 은</p>
 <p><span id="eq-ED_electromagnetic_momentum"><span class="math display">\[
-\boldsymbol{P}_\text{em} = \int_V \dfrac{\boldsymbol{S}(t,\,\boldsymbol{x})}{c^2}\,d\mathcal{V}= \epsilon_0\int_V  \boldsymbol{E}\times \boldsymbol{B}\,d\mathcal{V}.
+\boxed{\boldsymbol{P}_\text{em} = \int_V \dfrac{\boldsymbol{S}(t,\,\boldsymbol{x})}{c^2}\,d\mathcal{V}= \epsilon_0\int_V  \boldsymbol{E}\times \boldsymbol{B}\,d\mathcal{V}.}
 \tag{13.33}\]</span></span></p>
 <p>이며,</p>
 <p><span id="eq-ED_momentum_conservation_in_electromagnetic_field"><span class="math display">\[
-\dfrac{d}{dt}\left(\boldsymbol{P}_\text{em}+ \boldsymbol{P}_\text{mech}\right) = -\oint_S \boldsymbol{T\cdot}d\boldsymbol{a}.
+\boxed{\dfrac{d}{dt}\left(\boldsymbol{P}_\text{em}+ \boldsymbol{P}_\text{mech}\right) = -\oint_S \boldsymbol{T\cdot}d\boldsymbol{a}.}
 \tag{13.34}\]</span></span></p>
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-ED_stress_tensor_for_two_charge" class="theorem example">
+<p><span class="theorem-title"><strong>예제 13.1 (스트레스 텐서와 쿨롱 힘)</strong></span> 두 개의 동일한 점 전하가 거리 <span class="math inline">\(2d\)</span> 만큼 떨어져 있을 때, 스트레스 텐서가 쿨롱 힘 법칙을 재현한다는 것을 확인해보자. 그리고 아래 그림과 같이 두 전하 <span class="math inline">\(q\)</span> 가 <span class="math inline">\(d\hat{z}\)</span> 와 <span class="math inline">\(-d\hat{z}\)</span> 에 위치한다고 하자. 즉 정전기적인 상황에서 생각한다. 그렇다면 <span class="math inline">\(\boldsymbol{B}=\boldsymbol{0}\)</span> 이므로 <span class="math inline">\(\boldsymbol{P}_\text{em}=\boldsymbol{0}\)</span> 이다.</p>
+<div id="fig-ED_two_charges" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ED_two_charges-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/introduction/fig_intro_1.png" class="img-fluid figure-img" width="250">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ED_two_charges-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;13.1: <span class="math inline">\(2d\)</span> 만큼 떨어져 있는 두 전하
+</figcaption>
+</figure>
+</div>
+<p>위의 그림과 같이 <span class="math inline">\(z&lt;0\)</span> 인 부분을 차지하는 반구를 생각하자. 그리고 반구의 반지름 <span class="math inline">\(r\)</span> 을 <span class="math inline">\(r\to \infty\)</span> 에서 생각할 것이다. <a href="#eq-ED_momentum_conservation_in_electromagnetic_field" class="quarto-xref">식&nbsp;<span>13.34</span></a> 에서 <span class="math inline">\(\boldsymbol{P}_\text{mech}\)</span> <span class="math inline">\(= \boldsymbol{F}\)</span> 반구의 휘어진 면에서의 전기장은 <span class="math inline">\(r\)</span> 이 매우 클 때 <span class="math inline">\(1/r^2\)</span> 에 비례하며, 따라서 스트레스 텐서는 대략 <span class="math inline">\(1/r^4\)</span> 에 비례한다. 그러나 반구의 휘어진 표면에서의 적분은 <span class="math inline">\(\int (1/r'^4) r'^2\,d\Omega' \sim 1/r^2 \to 0\)</span> 이므로 우리는 <span class="math inline">\(xy\)</span> 평면에 대해서만 적분하면 된다. 그렇다면 <span class="math inline">\(\boldsymbol{n}= \hat{z}\)</span> 이며 <a href="#eq-ED_momentum_conservation_in_electromagnetic_field" class="quarto-xref">식&nbsp;<span>13.34</span></a> 의 <span class="math inline">\(\boldsymbol{T\cdot}d\boldsymbol{a}\)</span> 가운데 nontrivial 한 부분은 <span class="math inline">\(T_{13},\,T_{23},\,T_{33}\)</span> 뿐이다.</p>
+<p><span class="math inline">\(xy\)</span> 평면상의 점 <span class="math inline">\(P\)</span> 에서 두 전하에 의한 전기장 은 항상 <span class="math inline">\(xy\)</span> 평면상에 위치하며, 그 크기는</p>
+<p><span class="math display">\[
+E (P) = 2 \times \dfrac{1}{4\pi\epsilon_0 d^2}\cos^2\theta \sin\theta
+\]</span></p>
+<p>이다. 여기서 <span class="math inline">\(r=d\sin\theta\)</span> 이므로</p>
+<p><span class="math display">\[
+da = r \,dr d\varphi = \dfrac{d^2\sin\theta}{\cos^3 \theta}d\theta d\varphi
+\]</span></p>
+<p>이다. 이로부터</p>
+<p><span class="math display">\[
+\boldsymbol{F}= \dfrac{d\boldsymbol{P}_\text{mech}}{dt} = - \int E^2 \,da =
+\]</span></p>
+</div>
+</div>
 </section>
 <section id="sec-ED_angular_momentum_of_electromagnetic_field" class="level3" data-number="13.3.3">
 <h3 data-number="13.3.3" class="anchored" data-anchor-id="sec-ED_angular_momentum_of_electromagnetic_field"><span class="header-section-number">13.3.3</span> 각운동량과 각운동량 플럭스</h3>

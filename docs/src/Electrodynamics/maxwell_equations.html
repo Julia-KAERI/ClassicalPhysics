@@ -273,7 +273,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/Electrodynamics/introduction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">들어가며</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">멕스웰 방정식과 포텐셜</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -425,7 +425,7 @@ window.Quarto = {
   <li><a href="#sec-ED_ME_instability_of_static_charge_system" id="toc-sec-ED_ME_instability_of_static_charge_system" class="nav-link" data-scroll-target="#sec-ED_ME_instability_of_static_charge_system"><span class="header-section-number">14.1.4</span> 정전하 시스템의 불안정성</a></li>
   <li><a href="#sec-ED_ME_uniqueness_of_solution_of_electrostatic_problem" id="toc-sec-ED_ME_uniqueness_of_solution_of_electrostatic_problem" class="nav-link" data-scroll-target="#sec-ED_ME_uniqueness_of_solution_of_electrostatic_problem"><span class="header-section-number">14.1.5</span> 정전기 문제의 해의 유일성</a></li>
   <li><a href="#sec-ED_ME_electrostatics_in_conductor" id="toc-sec-ED_ME_electrostatics_in_conductor" class="nav-link" data-scroll-target="#sec-ED_ME_electrostatics_in_conductor"><span class="header-section-number">14.1.6</span> 도체의 정전기학</a></li>
-  <li><a href="#도체-내의-공동에서의-전기장" id="toc-도체-내의-공동에서의-전기장" class="nav-link" data-scroll-target="#도체-내의-공동에서의-전기장"><span class="header-section-number">14.1.7</span> <strong>도체 내의 공동에서의 전기장</strong></a></li>
+  <li><a href="#sec-ED_ME_electrostatic_forces_from_surface_integrals" id="toc-sec-ED_ME_electrostatic_forces_from_surface_integrals" class="nav-link" data-scroll-target="#sec-ED_ME_electrostatic_forces_from_surface_integrals"><span class="header-section-number">14.1.7</span> 표면 적분에 의한 정전기력</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -757,10 +757,29 @@ q_a[\phi(\boldsymbol{r}) - \phi(\boldsymbol{r}_0)] &amp;= - q_a\int_{t_0}^{t} \l
 \tag{14.17}\]</span></span></p>
 <p>여기서 <span class="math inline">\({}_{|S}\)</span> 는 <span class="math inline">\(S\)</span> 에서 평가된 값이라는 의미이다. 이 결과를 0 으로 만드는 두가지 방법이 있다. (<span class="math inline">\(1\)</span>) 표면에서의 포텐셜 값을 고정하여 <span class="math inline">\((\phi_1−\phi_2)_{|S} = 0\)</span> 이 되도록 한다. 이는 디리클레 경계 조건이다. (<span class="math inline">\(2\)</span>) 도체에 전체 전하를 고정하여 <span class="math inline">\(Q_1 = Q_2\)</span> 가 되게 한다. 이는 <span class="math inline">\(\nabla \phi\)</span> 의 표면에 수직인 성분의 표면 적분을 고정하는 데 해당하므로(각 표면의 점에 값을 할당하는 것이 아니라) 노이만 경계 조건의 통합 형태이다. 두 경우 모두 <a href="#eq-ED_ME_boundary_at_conducting_surface" class="quarto-xref">식&nbsp;<span>14.17</span></a> 는 <span class="math inline">\(0\)</span> 이 되며 유일한 <span class="math inline">\(\phi\)</span> 만 존재한다.</p>
 </section>
-</section>
-<section id="도체-내의-공동에서의-전기장" class="level3" data-number="14.1.7">
-<h3 data-number="14.1.7" class="anchored" data-anchor-id="도체-내의-공동에서의-전기장"><span class="header-section-number">14.1.7</span> <strong>도체 내의 공동에서의 전기장</strong></h3>
+<section id="도체-내의-공동에서의-전기장" class="level4">
+<h4 class="anchored" data-anchor-id="도체-내의-공동에서의-전기장"><strong>도체 내의 공동에서의 전기장</strong></h4>
 <p>도체 내에 공동(cavity) 가 있는 경우를 생각하자. 공동 영역을 <span class="math inline">\(R\)</span> 이라고 하자. 이 영역에서 전위는 <span class="math inline">\(\nabla^2\phi = 0\)</span> 이며, 공동과 도체 사이의 경계 <span class="math inline">\(\partial R\)</span> 에서 <span class="math inline">\(\phi=\phi_0=\text{constant}\)</span> 이다. 그러나 Earnshaw 정리(<a href="#thm-ED_ME_electrostatics_Earnshaw_theorem" class="quarto-xref">정리&nbsp;<span>14.2</span></a>)는 <span class="math inline">\(\phi\)</span> 가 무전하 영역 <span class="math inline">\(R\)</span> 내에서 최소값이나 최대값을 가질 수 없다고 명시한다. 경계 <span class="math inline">\(\partial R\)</span> 에 대해 상수이고 내부에 극대값이나 극소값이 없는 함수는 <span class="math inline">\(R\)</span> 의 모든 구간에서 상수이다. 따라서 모든 <span class="math inline">\(R\)</span> 에서 <span class="math inline">\(\phi=\phi_0\)</span> 이며, <span class="math inline">\(\boldsymbol{E}=−\nabla \phi=0\)</span> 이다. 이는 <strong>내부 공동의 형상에 관계없이 표면 전하가 경계에 스스로 분포하여 내부의 모든 전기장을 차단한다</strong>는 것을 보여줍니다. 다만, 공동 내부에 전하가 있는 경우 내부에 <span class="math inline">\(\nabla^2 \phi \ne 0\)</span> 이므로 앞의 논증은 허용되지 않는다.</p>
+</section>
+</section>
+<section id="sec-ED_ME_electrostatic_forces_from_surface_integrals" class="level3" data-number="14.1.7">
+<h3 data-number="14.1.7" class="anchored" data-anchor-id="sec-ED_ME_electrostatic_forces_from_surface_integrals"><span class="header-section-number">14.1.7</span> 표면 적분에 의한 정전기력</h3>
+<p>정전기적 상황에서 하전입자의 운동을 살펴보자. <span class="math inline">\(V_a\)</span> 라는 부피의 표면을 <span class="math inline">\(\partial V_a\)</span> 라고 하자. <span class="math inline">\(\boldsymbol{B}=0\)</span> 이므로 <a href="introduction.html#eq-ED_electromagnetic_momentum" class="quarto-xref">식&nbsp;<span>13.33</span></a> 로부터 <span class="math inline">\(\boldsymbol{P}_\text{em}=\boldsymbol{0}\)</span> 이며 따라서 <a href="introduction.html#eq-ED_momentum_conservation_in_electromagnetic_field" class="quarto-xref">식&nbsp;<span>13.34</span></a> 에서 하전입자의 운동량 <span class="math inline">\(\boldsymbol{p}_a = \boldsymbol{P}_\text{mech}\)</span> 이므로</p>
+<p><span id="eq-ED_EM_eq_of_motion_of_charged_particle_in_electrostatic_situation_0"><span class="math display">\[
+\left(\dfrac{d\boldsymbol{p}_a}{dt}\right)_i =  -\oint_{\partial V_a} T_{ij}\hat{n}_j\,da.
+\tag{14.18}\]</span></span></p>
+<p>위 식은 비상대론적 상황을 가정하지 않았으며(즉 상대론적인 상황에서도 성립하며), 비상대론덕인 경우에는 다음과 같이 쓸 수 있다.</p>
+<p><span id="eq-ED_EM_eq_of_motion_of_charged_particle_in_electrostatic_situation_1"><span class="math display">\[
+\left(F_a \right)_i =  -\oint_{\partial V_a} T_{ij}\hat{n}_j\,da.
+\tag{14.19}\]</span></span></p>
+<p>멕스웰 스트레스 텐서(<a href="introduction.html#eq-ED_definitino_of_maxwell_stress_tensor" class="quarto-xref">식&nbsp;<span>13.29</span></a>) <span class="math inline">\(T_{ij}\)</span> 는 정전기적 상황에서</p>
+<p><span id="eq-ED_EM_electrostatic_stress_tensor"><span class="math display">\[
+T_{ij} = -\epsilon_0\left(E_i E_j -\dfrac{1}{2}\delta_{ij}E^2 \right) = -\epsilon_0 \left(\partial_i\phi \partial_j \phi -\dfrac{1}{2}\delta_{ij}\partial_k \phi \,\partial_k \phi\right)
+\tag{14.20}\]</span></span></p>
+<p>이며, 이로부터</p>
+<p><span class="math display">\[
+\dfrac{d\boldsymbol{p}_a}{dt} = \epsilon_0 \oint_{\partial V_a} \left[(\boldsymbol{E\cdot}\hat{\boldsymbol{n}})\boldsymbol{E} - \dfrac{1}{2}E^2 \hat{\boldsymbol{n}} \right]\,da
+\]</span></p>
 
 
 </section>
@@ -1169,8 +1188,8 @@ q_a[\phi(\boldsymbol{r}) - \phi(\boldsymbol{r}_0)] &amp;= - q_a\int_{t_0}^{t} \l
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../src/Electrodynamics/introduction.html" class="pagination-link" aria-label="들어가며">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">들어가며</span></span>
+      <a href="../../src/Electrodynamics/introduction.html" class="pagination-link" aria-label="멕스웰 방정식과 포텐셜">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">멕스웰 방정식과 포텐셜</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

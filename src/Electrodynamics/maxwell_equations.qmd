@@ -463,6 +463,32 @@ $$ {#eq-ED_ME_boundary_at_conducting_surface}
 
 여기서 ${}_{|S}$ 는 $S$ 에서 평가된 값이라는 의미이다. 이 결과를 0 으로 만드는 두가지 방법이 있다. ($1$) 표면에서의 포텐셜 값을 고정하여 $(\phi_1−\phi_2)_{|S} = 0$ 이 되도록 한다. 이는 디리클레 경계 조건이다. ($2$) 도체에 전체 전하를 고정하여 $Q_1 = Q_2$ 가 되게 한다. 이는 $\nabla \phi$ 의 표면에 수직인 성분의 표면 적분을 고정하는 데 해당하므로(각 표면의 점에 값을 할당하는 것이 아니라) 노이만 경계 조건의 통합 형태이다. 두 경우 모두 @eq-ED_ME_boundary_at_conducting_surface 는 $0$ 이 되며 유일한 $\phi$ 만 존재한다.
 
-### **도체 내의 공동에서의 전기장**
+#### **도체 내의 공동에서의 전기장**
 
 도체 내에 공동(cavity) 가 있는 경우를 생각하자. 공동 영역을 $R$ 이라고 하자. 이 영역에서 전위는 $\nabla^2\phi = 0$ 이며, 공동과 도체 사이의 경계 $\partial R$ 에서 $\phi=\phi_0=\text{constant}$ 이다. 그러나 Earnshaw 정리(@thm-ED_ME_electrostatics_Earnshaw_theorem)는 $\phi$ 가 무전하 영역 $R$ 내에서 최소값이나 최대값을 가질 수 없다고 명시한다. 경계 $\partial R$ 에 대해 상수이고 내부에 극대값이나 극소값이 없는 함수는 $R$ 의 모든 구간에서 상수이다. 따라서 모든 $R$ 에서 $\phi=\phi_0$ 이며, $\bf{E}=−\nabla \phi=0$ 이다. 이는 **내부 공동의 형상에 관계없이 표면 전하가 경계에 스스로 분포하여 내부의 모든 전기장을 차단한다**는 것을 보여줍니다. 다만, 공동 내부에 전하가 있는 경우 내부에 $\nabla^2 \phi \ne 0$ 이므로 앞의 논증은 허용되지 않는다. 
+
+### 표면 적분에 의한 정전기력 {#sec-ED_ME_electrostatic_forces_from_surface_integrals}
+
+정전기적 상황에서 하전입자의 운동을 살펴보자. $V_a$ 라는 부피의 표면을 $\partial V_a$ 라고 하자. $\bf{B}=0$ 이므로 @eq-ED_electromagnetic_momentum 로부터 $\bf{P}_\text{em}=\bf{0}$ 이며 따라서 @eq-ED_momentum_conservation_in_electromagnetic_field 에서 하전입자의 운동량 $\bf{p}_a = \bf{P}_\text{mech}$ 이므로
+
+$$
+\left(\dfrac{d\bf{p}_a}{dt}\right)_i =  -\oint_{\partial V_a} T_{ij}\hat{n}_j\,da.
+$$ {#eq-ED_EM_eq_of_motion_of_charged_particle_in_electrostatic_situation_0}
+
+위 식은 비상대론적 상황을 가정하지 않았으며(즉 상대론적인 상황에서도 성립하며), 비상대론덕인 경우에는 다음과 같이 쓸 수 있다.
+
+$$
+\left(F_a \right)_i =  -\oint_{\partial V_a} T_{ij}\hat{n}_j\,da.
+$${#eq-ED_EM_eq_of_motion_of_charged_particle_in_electrostatic_situation_1}
+
+멕스웰 스트레스 텐서(@eq-ED_definitino_of_maxwell_stress_tensor) $T_{ij}$ 는 정전기적 상황에서
+
+$$
+T_{ij} = -\epsilon_0\left(E_i E_j -\dfrac{1}{2}\delta_{ij}E^2 \right) = -\epsilon_0 \left(\partial_i\phi \partial_j \phi -\dfrac{1}{2}\delta_{ij}\partial_k \phi \,\partial_k \phi\right)
+$$ {#eq-ED_EM_electrostatic_stress_tensor}
+
+이며, 이로부터
+
+$$
+\dfrac{d\bf{p}_a}{dt} = \epsilon_0 \oint_{\partial V_a} \left[(\bf{E\cdot}\hat{\bf{n}})\bf{E} - \dfrac{1}{2}E^2 \hat{\bf{n}} \right]\,da
+$$

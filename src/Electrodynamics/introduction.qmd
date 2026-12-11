@@ -1,5 +1,5 @@
 ---
-title: "들어가며"
+title: "멕스웰 방정식과 포텐셜"
 number-sections: true
 number-depth: 3
 crossref:
@@ -186,7 +186,7 @@ $${#eq-ED_energy_density_and_poynting_vector_2}
 아래와 같이 정의되는 $\bf{S}$ 를 **포인팅 벡터 (Poynting vector)** 라고 한다.
 
 $$
-\boxed{\bf{S} = \dfrac{\bf{E}\times \bf{B}}{\mu_0}.}
+\boxed{\bf{S} := \dfrac{\bf{E}\times \bf{B}}{\mu_0}.}
 $$ {#eq-ED_defintion_of_poynting_vector}
 
 :::
@@ -197,7 +197,7 @@ $$
 \dfrac{\partial}{\partial t}\left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right] = -\nabla \bf{\cdot S} - \bf{E\cdot j}.
 $${#eq-ED_energy_density_and_poynting_vector_3}
 
-이 식을 닫힌 곡면 $\mathcal{S}$ 의 내부 부피 $\mathcal{V}$ 에서 적분하면
+이 식을 닫힌 곡면 $\mathcal{S}$ 의 내부 부피 $V$ 에서 적분하면
 
 $$
 \dfrac{d}{dt}\int_V \left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right]\,d\mathcal{V} + \int_V \bf{E\cdot j}\,d\mathcal{V} = -\oint_S \bf{S\cdot}\,d\bf{a}.
@@ -348,20 +348,57 @@ $${#eq-ED_momentum_and_momentum_flux_4}
 이다. 우리는 $\int_V (\rho \bf{E}+\bf{j}\times \bf{B})\,d\mathcal{V}$ 가 전하에 가해지는 역학적 힘-로런츠 힘-이라는 것을 안다. 그렇다면 역학적 운동량의 시간에 대한 변화를 다음과 같이 쓸 수 있다.
 
 $$
-\dfrac{d\bf{P}_\text{mech}}{dt} = \int_V (\rho \bf{E}+\bf{j}\times \bf{B})\,d\mathcal{V}
+\boxed{\dfrac{d\bf{P}_\text{mech}}{dt} = \int_V (\rho \bf{E}+\bf{j}\times \bf{B})\,d\mathcal{V}}
 $$ {#eq-ED_mechanical_momentum_in_electromagnetic_field}
 
 @eq-ED_momentum_and_momentum_flux_4 의 $T_{ij}$ 와 관련된 오른쪽 두번째 항은 표면 $S$ 로 출입되는 어떤 운동량과 관련된 양이라고 볼 수 있다. 그렇다면 $\int_V \bf{g}\,d\mathcal{V}$ 를 부피 $V$ 내부의 전자기장에 의한 운동량이며, $\bf{g}$ 를 전자기적 운동량 밀도라고 정의한 것이 이런 이유때문이다. 그렇다면 전자기적 운동량 $\bf{P}_\text{em}$ 은
 
 $$
-\bf{P}_\text{em} = \int_V \dfrac{\bf{S}(t,\,\bf{x})}{c^2}\,d\mathcal{V}= \epsilon_0\int_V  \bf{E}\times \bf{B}\,d\mathcal{V}.
+\boxed{\bf{P}_\text{em} = \int_V \dfrac{\bf{S}(t,\,\bf{x})}{c^2}\,d\mathcal{V}= \epsilon_0\int_V  \bf{E}\times \bf{B}\,d\mathcal{V}.}
 $${#eq-ED_electromagnetic_momentum}
 
 이며,
 
 $$
-\dfrac{d}{dt}\left(\bf{P}_\text{em}+ \bf{P}_\text{mech}\right) = -\oint_S \bf{T\cdot}d\bf{a}.
+\boxed{\dfrac{d}{dt}\left(\bf{P}_\text{em}+ \bf{P}_\text{mech}\right) = -\oint_S \bf{T\cdot}d\bf{a}.}
 $$ {#eq-ED_momentum_conservation_in_electromagnetic_field}
+
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-ED_stress_tensor_for_two_charge}
+
+#### 스트레스 텐서와 쿨롱 힘
+
+두 개의 동일한 점 전하가 거리 $2d$ 만큼 떨어져 있을 때, 스트레스 텐서가 쿨롱 힘 법칙을 재현한다는 것을 확인해보자. 그리고 아래 그림과 같이 두 전하 $q$ 가 $d\hat{z}$ 와 $-d\hat{z}$ 에 위치한다고 하자. 즉 정전기적인 상황에서 생각한다. 그렇다면 $\bf{B}=\bf{0}$ 이므로 $\bf{P}_\text{em}=\bf{0}$ 이다.
+
+![$2d$ 만큼 떨어져 있는 두 전하](figures/introduction/fig_intro_1.png){#fig-ED_two_charges width=250}
+
+위의 그림과 같이 $z<0$ 인 부분을 차지하는 반구를 생각하자. 그리고 반구의 반지름 $r$ 을 $r\to \infty$ 에서 생각할 것이다.  @eq-ED_momentum_conservation_in_electromagnetic_field 에서 $\bf{P}_\text{mech}$ $= \bf{F}$  반구의 휘어진 면에서의 전기장은 $r$ 이 매우 클 때 $1/r^2$ 에 비례하며, 따라서 스트레스 텐서는 대략 $1/r^4$ 에 비례한다. 그러나 반구의 휘어진 표면에서의 적분은 $\int (1/r'^4) r'^2\,d\Omega' \sim 1/r^2 \to 0$ 이므로 우리는 $xy$ 평면에 대해서만 적분하면 된다. 그렇다면 $\bf{n}= \hat{z}$ 이며 @eq-ED_momentum_conservation_in_electromagnetic_field 의 $\bf{T\cdot}d\bf{a}$ 가운데 nontrivial 한 부분은 $T_{13},\,T_{23},\,T_{33}$ 뿐이다.
+
+$xy$ 평면상의 점 $P$ 에서 두 전하에 의한 전기장 은 항상 $xy$ 평면상에 위치하며, 그 크기는
+
+$$
+E (P) = 2 \times \dfrac{1}{4\pi\epsilon_0 d^2}\cos^2\theta \sin\theta
+$$
+
+이다. 여기서 $r=d\sin\theta$ 이므로
+
+$$
+da = r \,dr d\varphi = \dfrac{d^2\sin\theta}{\cos^3 \theta}d\theta d\varphi
+$$
+
+이다. 이로부터
+
+$$
+\bf{F}= \dfrac{d\bf{P}_\text{mech}}{dt} = - \int E^2 \,da = 
+$$
+
+
+
+::: 
+
+</div>
+
 
 ### 각운동량과 각운동량 플럭스 {#sec-ED_angular_momentum_of_electromagnetic_field}
 
