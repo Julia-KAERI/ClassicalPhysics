@@ -8,9 +8,7 @@ crossref:
 
 {{< include ../../latexmacros.qmd >}}
 
-## 전하와 전류
-
-### 전하와 전류 {#sec-ED_charge_and_current}
+## 전하와 전류 {#sec-ED_charge_and_current}
 
 근본적으로는 전하는 양자화 되어 있으며, 여기서 사용하는 SI 단위계에서는 쿨롱(Coulomb, $\text{C}$) 단위를 사용한다. 기본 전자 단위로는 전자의 전하량 $-e$ 을 사용하며 
 
@@ -294,8 +292,6 @@ $$ {#eq-ED_definition_of_electromagnetic_momentum_density}
 
 :::
 
-
-
 $\bf{g}$ 의 시간에 대한 편미분을 구하면
 
 $$
@@ -316,7 +312,9 @@ $$ {#eq-ED_momentum_and_momentum_flux_1}
 임을 보일 수 있다(@exr-ED_2). $E_i (\nabla \bf{\cdot E})= \dfrac{\rho}{\epsilon_0 }E_i$ 이고 $\nabla \bf{\cdot B}=0$ 이므로
 
 $$
-\dfrac{\partial g_i}{\partial t} = -\dfrac{\partial}{\partial x_j}\left[\epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{\mu_0}\left(\dfrac{1}{2}B^2\delta_{ij} - B_iB_j\right)\right] - (\rho \bf{E}+\bf{j}\times \bf{B})_i
+\begin{aligned}
+\dfrac{\partial g_i}{\partial t} &= -\dfrac{\partial}{\partial x_j}\left[\epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{\mu_0}\left(\dfrac{1}{2}B^2\delta_{ij} - B_iB_j\right)\right]  - (\rho \bf{E}+\bf{j}\times \bf{B})_i
+\end{aligned}
 $${#eq-ED_momentum_and_momentum_flux_2}
 
 이다.
@@ -325,7 +323,7 @@ $${#eq-ED_momentum_and_momentum_flux_2}
 
 #### **멕스웰 스트레스 텐셔**
 
-**멕스웰 스트레스 텐서 (Maxwell stress tensor)** $\bf{T}$ 는 다음과 같이 정의된다$^1$.[$1$ @Landau1975classical 의 정의와 부호가 같지만, @Jackson1999Classical, @Grifitths2013Introduction, @Zangwill2013Modern 의 경우 이 정의에 $-$ 부호를 붙인것으로 정의한다.]{.aside}
+**멕스웰 스트레스 텐서 (Maxwell stress tensor)** $\mathbfsf{T}$ 는 다음과 같이 정의된다$^1$.[$1$ @Landau1975classical 의 정의와 부호가 같지만, @Jackson1999Classical, @Grifitths2013Introduction, @Zangwill2013Modern 의 경우 이 정의에 $-$ 부호를 붙인것으로 정의한다.]{.aside}
 
 $$
 T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{\mu_0}\left(\dfrac{1}{2}B^2\delta_{ij} - B_iB_j\right).
@@ -360,7 +358,7 @@ $${#eq-ED_electromagnetic_momentum}
 이며,
 
 $$
-\boxed{\dfrac{d}{dt}\left(\bf{P}_\text{em}+ \bf{P}_\text{mech}\right) = -\oint_S \bf{T\cdot}d\bf{a}.}
+\boxed{\dfrac{d}{dt}\left(\bf{P}_\text{em}+ \bf{P}_\text{mech}\right) = -\oint_S \bf{\mathsf{T}\cdot}d\bf{a}.}
 $$ {#eq-ED_momentum_conservation_in_electromagnetic_field}
 
 <div class="border" style="background-color:#F2F4F4  ;padding:5px;">
@@ -375,13 +373,19 @@ $$ {#eq-ED_momentum_conservation_in_electromagnetic_field}
 
 위의 그림과 같이 $z<0$ 인 부분을 차지하는 반구를 생각하자. 그리고 반구의 반지름 $r$ 을 $r\to \infty$ 에서 생각할 것이다.  @eq-ED_momentum_conservation_in_electromagnetic_field 에서 $\bf{P}_\text{mech}$ $= \bf{F}$  반구의 휘어진 면에서의 전기장은 $r$ 이 매우 클 때 $1/r^2$ 에 비례하며, 따라서 스트레스 텐서는 대략 $1/r^4$ 에 비례한다. 그러나 반구의 휘어진 표면에서의 적분은 $\int (1/r'^4) r'^2\,d\Omega' \sim 1/r^2 \to 0$ 이므로 우리는 $xy$ 평면에 대해서만 적분하면 된다. 그렇다면 $\bf{n}= \hat{z}$ 이며 @eq-ED_momentum_conservation_in_electromagnetic_field 의 $\bf{T\cdot}d\bf{a}$ 가운데 nontrivial 한 부분은 $T_{13},\,T_{23},\,T_{33}$ 뿐이다.
 
-$xy$ 평면상의 점 $P$ 에서 두 전하에 의한 전기장 은 항상 $xy$ 평면상에 위치하며, 그 크기는
+$xy$ 평면상의 점 $P$ 에서 두 전하에 의한 전기장 은 항상 $xy$ 평면상에 위치한다. 따라서 $E_3=0$ 이므로 $T_{ij}$ 가운데 $0$ 이 아닌 것은 $T_{33}$ 만 남는다. 그리고
 
 $$
-E (P) = 2 \times \dfrac{1}{4\pi\epsilon_0 d^2}\cos^2\theta \sin\theta
+T_{33} = \dfrac{\epsilon_0}{2}E^2
 $$
 
-이다. 여기서 $r=d\sin\theta$ 이므로
+이다. 여기서 $P$ 에서의 전기장은
+
+$$
+E (P) = 2 \times \dfrac{q}{4\pi\epsilon_0 d^2}\cos^2\theta \sin\theta.
+$$
+
+여기서 $r=d\sin\theta$ 이므로
 
 $$
 da = r \,dr d\varphi = \dfrac{d^2\sin\theta}{\cos^3 \theta}d\theta d\varphi
@@ -390,10 +394,14 @@ $$
 이다. 이로부터
 
 $$
-\bf{F}= \dfrac{d\bf{P}_\text{mech}}{dt} = - \int E^2 \,da = 
+\begin{aligned}
+\bf{F} &= \dfrac{d\bf{P}_\text{mech}}{dt} = - \dfrac{\epsilon_0}{2}\int E^2 \,da \hat{\bf{z}}\\[0.3em]
+&= -\dfrac{q^2}{8\pi^2 \epsilon_0 d^2} \int_{0}^{2\pi} \int_{0}^{\pi/2} \left[\cos \theta \sin^3\theta \right]\,d\theta d\varphi \hat{\bf{z}}\\[0.3em]
+&= - \dfrac{q^2}{4\pi  \epsilon_0 (2d^2)}\hat{\bf{z}}
+\end{aligned}
 $$
 
-
+로 쿨롱 법칙과 일치한다.
 
 ::: 
 
@@ -604,31 +612,69 @@ $${#eq-ED_vector_potential_under_coulomb_gauge}
 
 ### 공간 반전 {#sec-ED_spatial_parity}
 
-맥스웰 방정식의 또 다른 중요한 대칭은 패리티, 즉 공간 반전 변환($\bf{x}\mapsto -\bf{x}$) 이다. 이 변환에 대해 멕스웰 방정식은 불변이며,
+::: {.callout-note icon="false"}
+
+#### **패리티 변환**
+
+벡터 $\bf{V}(\bf{r})$ 혹은 스칼라 $\psi(\bf{r})$ 에 대해 **패리티 변환 (parity transformation)** $\Pi$ 는 $\bf{r}\to -\bf{r}$ 변환이다. 즉,
 
 $$
-\bf{E}(t,\,\bf{x}) \mapsto - \bf{E}(t,\,-\bf{x}),\qquad \bf{B}(t,\,\bf{x})\mapsto \bf{B}(t,\, -\bf{x})
-$$ {#eq-ED-transform_of_fields_under_spartial_inversion}
+\Pi \bf{V}(t,\,\bf{r}) := \bf{V}(t,\,-\bf{r}),\qquad \Pi \psi (t,\,\bf{r}) := \psi (t,\,-\bf{r}).
+$$ {#eq-ED_parity_transformation}
 
-이며,
+:::
+
+공간 벡터 $\bf{r}$ 에 대해 $\Pi \bf{r} = -\bf{r}$ 이다. 그러나 어떤 벡터장은 패리티 변환에 대해 $\Pi \bf{C} = \bf{C}$ 의 성질을 보인다. 대표적으로 각운동량 벡터 $\bf{L}=\bf{r}\times \bf{p}$ 가 있으며 이런 벡터를 **유사 벡터(pseudo vector)** 혹은 **축벡터 (axial vector)** 라고 한다. 공간 벡터와 같은 패리티 성질을 갖는 벡터를 구별하여 **극벡터 (polar vector)** 라고 한다. 
+
+실험적으로 전하는 갈릴레이 변환과 로렌츠 변환에 대해 불변이며 회전에 대해 스칼라이다. 따라서 전하 $q(t,\,\bf{r})$ 에 대해 $\Pi q(t,\,\bf{r}) = q(t,\, -\bf{r})$ 라고 가정하는 것은 자연스럽고, 편리하며, 납득할 수 있는 가정이다$^2$. 그렇다면 전하 밀도 $\rho(t,\,\bf{r})$ 에 대해서도 $\Pi \rho(t,\,\bf{r}) = \rho(t,\,-\bf{r}) = \rho(t,\,\bf{r})$ 이 될 것이며, $\bf{j}$ 에 대해서는 $\bf{j}=\rho(t,\,\bf{r})\bf{v}(t,\,\bf{r})$ 임을 고려하면 $\Pi \bf{j}(t,\,\bf{r}) = \bf{j}(t,\, -\bf{r}) = - \bf{j}(t,\,\bf{r})$ 이 될 것이다.[$^2$ @Jackson1999Classical 6.11 절의 논의를 정리한다. 그리고 이 가정은 전하에 대한 시간역전변화에 대해서도 그러하다.]{.aside} 그리고 연산자에 대해서는 $\nabla$ 는 $\Pi \nabla = - \nabla$ 임이 자명하다. 
+
+또한 멕스웰 방정식은 패리티 변환에 대해 불변이어야 한다. 멕스웰 방정식 $\div \bf{E}(t,\,\bf{r}) = \rho(t,\,\bf{r})/\epsilon_0$ 에 대해 양변에 패리티 변환을 취하면 
 
 $$
-\rho(t,\,\bf{x}) \mapsto \rho(t,\,-\bf{x}), \qquad \bf{j}(t,\,\bf{x}) = -\bf{j}(t,\,-\bf{x}).
-$${#eq-ED-transform_of_current_under_spatial_inversion}
+-\nabla \bf{\cdot}(\Pi\bf{E}(t,\,\bf{r})) = \dfrac{\rho (t,\,-\bf{r})}{\epsilon_0} = \dfrac{\rho (t,\,\bf{r})}{\epsilon_0}
+$$
 
-이다. 이로부터  $\bf{B}$ 는 일반적인 벡터의 변환을 따르지 않으므로 **축벡터(axial vector)**, 혹은 **유사벡터(pseudo vector)** 라고 하고 $\bf{E},\, \bf{j}$ 는 일반적인 벡터의 변환을 따르므로 **극벡터 (polar vector)** 라고 한다. @eq-ED_introduction_to_vector_potential, @eq-ED_introduction_to_scalar_potential, @eq-ED-transform_of_fields_under_spartial_inversion 로부터 $\bf{A}$ 는 극벡터임을 알 수 있다. 따라서 
+이므로 $\Pi\bf{E}(t,\,\bf{r}) = - \bf{E}(t,\,\bf{r})$ 이다. 또한 @eq-ED_maxwell_eq_4 에서 $\Pi \bf{j}(t,\,\bf{r}) = - \bf{j}(t,\,\bf{r})$ 임을 이용하면
 
 $$
-\phi (t,\, \bf{x})\mapsto \phi(t,\,-\bf{x}),\qquad \bf{A}(t,\,\bf{x})\mapsto -\bf{A}(t,\,-\bf{x}).
-$${#eq-ED-transform_of_potential_under_spatial_inversion}
+-\curl (\Pi \bf{B}(t,\,\bf{r})) + \epsilon_0 \mu_0 \dfrac{\partial \bf{E}(t,\, \bf{r})}{\partial t} = - \mu_0 \bf{j}(t,\,  \bf{r})
+$$
+
+이므로 $\Pi \bf{B}(t,\, \bf{r}) = \bf{B}(t,\,\bf{r})$ 임을 알 수 있다. 즉 $\bf{E}$ 는 극벡터이고 $\bf{B}$ 는 축벡터이다. $\bf{B}=\curl \bf{A}$ 로부터 $\bf{A}$ 는 극벡터임을 알 수 있다. 이것을 모두 정리하면 다음과 같다.
+
+$$
+\boxed{
+\begin{aligned}
+\Pi \rho (t,\,\bf{r}) & = \rho(t,\,\bf{r}), \qquad  & \Pi \bf{j}(t,\,\bf{r}) &=  - \bf{j}(t,\,\bf{r}), \\[0.4em]
+\Pi \phi (t,\, \bf{x}) &= \phi(t,\,-\bf{x}),&\Pi\bf{A}(t,\,\bf{x}) &=-\bf{A}(t,\,-\bf{x}), \\[0.4em]
+\Pi \bf{E} (t,\, \bf{x})& = -\bf{E}(t,\,-\bf{x}),&\Pi\bf{B}(t,\,\bf{x})&= \bf{B}(t,\,-\bf{x}).
+\end{aligned}
+}
+$${#eq-ED-transform_of_physical_quantities_under_spatial_inversion}
 
 ### 시간 역전 {#sec-ED_time_inversion}
 
-이제 시간 역전 변환 $(t,\,\bf{r}) \mapsto (-t,\,\bf{r})$ 에 대해 생각해보자. 
+
+::: {.callout-note icon="false"}
+
+#### **시간 역전 변환**
+
+벡터 $\bf{V}(\bf{r})$ 혹은 스칼라 $\psi(\bf{r})$ 에 대해 **시간역전변환 (time reversal transformation)** $T$ 는 $t\to -t$ 변환이다. 즉,
 
 $$
-\bf{E}(t,\,\bf{x}) \mapsto - \bf{E}(-t,\,\bf{x}),\qquad \bf{B}(t,\,\bf{x})\mapsto -\bf{B}(-t,\, \bf{x})
-$$ {#eq-ED-transform_of_current_under_time_reversal}
+T \bf{V}(t,\,\bf{r}) := \bf{V}(-t,\,\bf{r}),\qquad T \psi (t,\,\bf{r}) := \psi (-t,\,\bf{r}).
+$$ {#eq-ED_parity_transformation}
+
+:::
+
+시간역전 변환에 대해 전하는 불변으로 잡는다. 따라서
+
+$$
+T\rho(t,\,\bf{r}) = \rho(-t,\, \bf{r}) = \rho(t,\bf{r}),\qquad T\bf{j}(t,\,\bf{r}) = \bf{j}(-t,\,\bf{r}) = - \bf{j}(t,\,\bf{r})
+$$
+
+공간 역전과 같은 논리로 생각하면 @eq-ED_maxwell_eq_1 와 @eq-ED_maxwell_eq_4 로부터 $T\bf{E}(t,\,\bf{r}) =  \bf{E}(-t,\,\bf{r}) = \bf{E}(t,\,\bf{r})$, $T\bf{B}(t,\,\bf{x})= \bf{B}(-t,\, \bf{r}) = -\bf{B}(t,\,\bf{r})$ 임을 알 수 있다. 
+
 
 이며,
 

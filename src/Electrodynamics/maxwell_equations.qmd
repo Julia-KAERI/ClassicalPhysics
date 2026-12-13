@@ -490,5 +490,61 @@ $$ {#eq-ED_EM_electrostatic_stress_tensor}
 이며, 이로부터
 
 $$
-\dfrac{d\bf{p}_a}{dt} = \epsilon_0 \oint_{\partial V_a} \left[(\bf{E\cdot}\hat{\bf{n}})\bf{E} - \dfrac{1}{2}E^2 \hat{\bf{n}} \right]\,da
+\dfrac{d\bf{p}_a}{dt} = \epsilon_0 \oint_{\partial V_a} \left[(\bf{E\cdot}\hat{\bf{n}})\bf{E} - \dfrac{1}{2}E^2 \hat{\bf{n}} \right]\,da.
 $$
+
+</br>
+
+## 정자기학 
+
+### 정자기 상황 {#sec-ED_ME_magnetostatics}
+
+시간에 대해 변하지 않는 자기장만 존재하는 경우의 멕스웰 방정식은 다음과 같다.
+
+$$
+\div \bf{B}=\bf{0},\qquad \curl \bf{B} = \mu_0 \bf{j}.
+$$ {#eq-ED_ME_maxwell_equations_in_magnetostatics}
+
+위 식의 두번째 식에 $\div$ 를 취하면
+
+$$
+\div \bf{j}=0.
+$$ {#eq-ED_ME_divergence_of_current_density_in_magnetostatics}
+
+### 무한한 직선 도선의 자기장 {#sec-ED_ME_magnetic_field_of_infinit_straight_wire}
+
+
+![원통좌표계에서 표현된 무한히 긴 직선 도선](figures/maxwell_equations/current_along_wire/current_along_wire.png){#fig-ED_ME_infinit_straight_wire width=200}
+
+무한히 긴 직선 도선에서 전류가 $+z$ 방향으로 흐르는 상황에서의 자기장을 구해보자. $(\rho,\,\varphi,\,z)$ 로 표현되는 원통좌표계를 생각한다. 대칭에 의해 자기장은 $\rho$ 에만 의존한다. 
+
+$$
+\bf{B}(\rho,\,\varphi,\,z) = B_\rho(\rho)\hat{\bf{\rho}} + B_\varphi (\rho)\hat{\bf{\varphi}} + B_z (\rho)\hat{\bf{z}}
+$$
+
+
+
+원통좌표계에서 $\curl \bf{B}=\bf{0}$ 와 $\div \bf{B}=0$ 을 이용하면 (@eq-ED_MT_differentials_for_cylindrical_coordinates ).
+
+$$
+\begin{aligned}
+0 = \curl \bf{B} &= -\rho\dfrac{\partial (\rho B_\varphi)}{\partial \rho}\hat{\bf{\varphi}} + \dfrac{\partial B_z}{\partial \rho}\hat{\bf{z}},\\[0.3em]
+0 = \div \bf{B} &= \dfrac{1}{\rho}\dfrac{\partial (\rho B_\rho)}{\partial \rho}.
+\end{aligned}
+$$
+
+이로부터,
+
+$$
+B_\rho = \dfrac{a}{\rho},\quad B_\varphi = \dfrac{b}{\rho},\quad B_z = c.
+$$
+
+여기서 $a,\,b,\,c$ 는 상수이다. 그런데 $B(\rho \to \infty)=0$ 인 경계조건을 생각하면 $B_z=0$. 
+
+이저 도선을 중심으로 반지름이 $\rho$ 인 무한히 긴 실린더를 생각하자. $\div \bf{B}=0$ 으로부터
+
+$$
+0 = \int \div\bf{B}\,d\mathcal{V} \sim  \oint_\text{cylinder surface} B_\rho da \sim 2\pi a B_\rho(\rho)
+$$
+
+이므로 $B_\rho = 0$.

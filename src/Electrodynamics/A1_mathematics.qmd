@@ -8,6 +8,28 @@ crossref:
 
 {{< include ../../latexmacros.qmd >}}
 
+
+## 좌표계
+
+### 구면좌표계 {#sec-ED_MT_spherical_coordinates}
+
+
+### 원통좌표계 {#sec-ED_MT_cylindrical_coordinates}
+
+$(\rho,\,\varphi,\,z)$ 로 표현되는 원통좌표계에서 스칼라장 $\psi$ 와 벡터장 $\bf{V}$ 에 대한 미분은 다음과 같다.
+
+$$
+\boxed{
+\begin{aligned}
+\nabla \psi (\rho,\,\varphi,\,z)&= \hat{\bf{\rho}}\dfrac{\partial \psi}{\partial \rho} + \hat{\bf{\varphi}}\dfrac{1}{\rho}\dfrac{\partial \psi}{\partial \varphi} + \hat{\bf{z}}\dfrac{\partial \psi}{\partial z}, \\[0.3em]
+\nabla^2 \psi &= \dfrac{1}{\rho}\dfrac{\partial }{\partial \rho}\left(\rho \dfrac{\partial \psi}{\partial \rho}\right) + \dfrac{1}{\rho^2}\dfrac{\partial^2 \psi}{\partial \varphi^2} + \dfrac{\partial^2 \psi}{\partial z^2}, \\[0.3em]
+\div \bf{V} &= \dfrac{1}{\rho}\dfrac{\partial (\rho V_\rho)}{\partial \rho} + \dfrac{1}{\rho}\dfrac{\partial V_\varphi}{\partial \varphi} + \dfrac{\partial V_z}{\partial z}, \\[0.3em]
+\curl \bf{V} &= \dfrac{1}{\rho} \left|\begin{array}{ccc} \hat{\bf{\rho}} & \rho \hat{\bf{\varphi}} & \hat{\bf{z}}\\ \dfrac{\partial}{\partial \rho} & \dfrac{\partial }{\partial \varphi} & \dfrac{\partial }{\partial z} \\ V_\rho & \rho V_\varphi & V_z \end{array}\right|.
+\end{aligned}
+}
+$$ {#eq-ED_MT_differentials_for_cylindrical_coordinates}
+
+
 ## 헬름홀츠 정리 {#sec-ED_MT_Helmholtz_theorem}
 
 - [헬름홀츠 정리](https://julia-kaeri.github.io/MathematicalPhysics/src/vector_calculus/vectorcalculus.html)
