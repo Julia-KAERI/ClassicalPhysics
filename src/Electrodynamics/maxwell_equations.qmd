@@ -513,38 +513,64 @@ $$ {#eq-ED_ME_divergence_of_current_density_in_magnetostatics}
 
 ### 무한한 직선 도선의 자기장 {#sec-ED_ME_magnetic_field_of_infinit_straight_wire}
 
+#### **무한한 직선 도선의 자기장**
 
-![원통좌표계에서 표현된 무한히 긴 직선 도선](figures/maxwell_equations/current_along_wire/current_along_wire.png){#fig-ED_ME_infinit_straight_wire width=200}
+::: {.column-margin}
+![원통좌표계에서 표현된 무한히 긴 직선 도선](figures/maxwell_equations/current_along_wire/current_along_wire.png){#fig-ED_ME_infinite_straight_wire width=200}
+:::
 
-무한히 긴 직선 도선에서 전류가 $+z$ 방향으로 흐르는 상황에서의 자기장을 구해보자. $(\rho,\,\varphi,\,z)$ 로 표현되는 원통좌표계를 생각한다. 대칭에 의해 자기장은 $\rho$ 에만 의존한다. 
+무한히 긴 직선 도선에서 전류가 $+z$ 방향으로 흐르는 상황에서의 자기장을 구해보자(@fig-ED_ME_infinite_straight_wire). $(r,\,\varphi,\,z)$ 로 표현되는 원통좌표계를 생각한다. 대칭에 의해 자기장은 $r$ 에만 의존한다. 
 
 $$
-\bf{B}(\rho,\,\varphi,\,z) = B_\rho(\rho)\hat{\bf{\rho}} + B_\varphi (\rho)\hat{\bf{\varphi}} + B_z (\rho)\hat{\bf{z}}
-$$
-
-
+\bf{B}(r,\,\varphi,\,z) = B_r(r)\hat{\bf{r}} + B_\varphi (r)\hat{\bf{\varphi}} + B_z (r)\hat{\bf{z}}
+$$ {#eq-ED_ME_magnetic_field_in_cynlindrical_coordinate}
 
 원통좌표계에서 $\curl \bf{B}=\bf{0}$ 와 $\div \bf{B}=0$ 을 이용하면 (@eq-ED_MT_differentials_for_cylindrical_coordinates ).
 
 $$
 \begin{aligned}
-0 = \curl \bf{B} &= -\rho\dfrac{\partial (\rho B_\varphi)}{\partial \rho}\hat{\bf{\varphi}} + \dfrac{\partial B_z}{\partial \rho}\hat{\bf{z}},\\[0.3em]
-0 = \div \bf{B} &= \dfrac{1}{\rho}\dfrac{\partial (\rho B_\rho)}{\partial \rho}.
+0 = \curl \bf{B} &= -r\dfrac{\partial (rB_\varphi)}{\partial r}\hat{\bf{\varphi}} + \dfrac{\partial B_z}{\partial r}\hat{\bf{z}},\\[0.3em]
+0 = \div \bf{B} &= \dfrac{1}{r}\dfrac{\partial (r B_r)}{\partial r}.
 \end{aligned}
 $$
 
 이로부터,
 
 $$
-B_\rho = \dfrac{a}{\rho},\quad B_\varphi = \dfrac{b}{\rho},\quad B_z = c.
+B_r = \dfrac{a}{r},\quad B_\varphi = \dfrac{b}{r},\quad B_z = c.
 $$
 
-여기서 $a,\,b,\,c$ 는 상수이다. 그런데 $B(\rho \to \infty)=0$ 인 경계조건을 생각하면 $B_z=0$. 
+여기서 $a,\,b,\,c$ 는 상수이다. 그런데 $B(r \to \infty)=0$ 인 경계조건을 생각하면 $B_z=0$. 
 
-이저 도선을 중심으로 반지름이 $\rho$ 인 무한히 긴 실린더를 생각하자. $\div \bf{B}=0$ 으로부터
+이저 도선을 중심으로 반지름이 $r$ 인 무한히 긴 실린더를 생각하자. $\div \bf{B}=0$ 으로부터
 
 $$
-0 = \int \div\bf{B}\,d\mathcal{V} \sim  \oint_\text{cylinder surface} B_\rho da \sim 2\pi a B_\rho(\rho)
+0 = \int \div\bf{B}\,d\mathcal{V} \sim  \oint_\text{cylinder surface} B_r da \sim 2\pi a B_r(r)
 $$
 
-이므로 $B_\rho = 0$.
+이므로 $B_r = 0$. 우리는 $\bf{B} = (b/r) \hat{\bf{\varphi}}$ 를 얻었다. 이제 @fig-ED_ME_infinite_straight_wire 의 반시계 방향 경로 $\mathcal{C}$ 를 선택하여 @eq-ED_maxwell_eq_4_1 을 적용하면
+
+$$
+\bf{B}(\bf{r})= \dfrac{\mu_0 I}{2\pi r}\hat{\bf{\varphi}}.
+$$ {#eq-ED_ME_magnetic_field_by_infinite_straight_current}
+
+#### **대칭을 통한 고찰**
+
+::: {.column-margin}
+![패리티와 그에 따른 $180^\circ$ 회전을 이용한 기하학에 기반한 논증을 위한 그림. $P'=\Pi P$, $P''= R_yP'$.](figures/maxwell_equations/field_symmetry/field_symmetry.png){#fig-ED_ME_infinite_straight_wire_1 width=200}
+:::
+
+무한한 직선 도선의 경우 $B_z$ 와 $B_r$ 가 사라지는 것은 대칭에 기반하여도 이해 할 수 있다. 우리는 앞서 $\Pi \bf{j}(\bf{r}) = −\bf{j}(\bf{r})$ 임을 보았다. 우리의 경우 $\bf{j} = j\delta^{(2)}(x,y)\hat{\bf{z}}$ 이므로 $\Pi\bf{j} = - j\delta^{(2)}(x,y)\hat{\bf{z}} = -\bf{j}$ 이다. 여기에 그러나 우리는 이를 $y$ 와 $z$ 축을 중심으로한 $180^\circ$ 회전 연산 $R_y$, $R_z$ 를 도입하면 $R_z R_y \Pi \bf{j} = \bf{j}$ 이다. 
+
+$$
+R_zR_y\Pi (x,\,y,\,z) = (-x,\,y,\,z)
+$$
+
+임을 생각하자. 이를 위해 일반성을 잃지 않고 $P=(x=0,\,y,\,z)$ 를 선택하여 $P$ 에서의 자기장이 어떻게 변환하는지 알아보자. $R_zR_y\Pi P = P$ 이지만 $\Pi \bf{B}(t,\,\bf{r}) = \bf{B}(t,\,\bf{r})$ 를 이용하고 @fig-ED_ME_infinite_straight_wire_1 을 보자. 그렇다면 원통좌표계에서
+
+
+$$
+R_zR_y \Pi\bf{B}(P) = -B_r\hat{\bf{r}} + B_\varphi \hat{\bf{\varphi}} - B_z \hat{\bf{z}}
+$$
+
+임을 알 수 있다. 이로부터 $B_r = -B_r = 0,\, B_z = - B_z = 0$ 이므로 $\bf{B}=B_\varphi \hat{\bf{\varphi}}$. 놀랍게도 앞서 방정식을 풀 때 필요했던 $B(r \to \infty) = 0$ 경계조건을 사용하지 않고도 $B_z=0$ 임을 확인 할 수 있다.

@@ -72,12 +72,12 @@ rgb(0.9cm)=(1,1,1)}
 \begin{tikzpicture}
 
   \draw[very thick, Icol] (0, -3) -- (0, 3);
-  \draw[thick, Bcol] (0,0) ellipse (2.5 and 1);
+  \draw[thick, Bcol] (0,0) ellipse (2.5 and 1) ;
 
   \draw[->] (0.2, 1.5) -- (0.2, 2.5) node[midway, right] {$I$};
 
   \draw[thick, dotted] (0, 0) -- (2.5, 0);
-  \draw[->] (0, 0) -- ({2.5*cos(45)}, {1*sin(45)}) node [right, above] {$\rho$};
+  \draw[->] (0, 0) -- ({2.5*cos(45)}, {1*sin(45)}) node [right, above] {$r$};
   \draw[->, thick] (0,0) ++ (0:1.25 and 0.5) arc (0:45:1.25 and 0.5) node [midway, right] {$\varphi$};
   \node[below] at ({2*cos(245)}, {1*sin(245)})  {$\mathcal{C}$} ;
 

@@ -739,7 +739,8 @@ X_j(\partial_jX_i - \partial_i X_j) = - \partial_j \left(\dfrac{1}{2}X^2\delta_{
 <p>임을 보일 수 있다(<a href="#exr-ED_2" class="quarto-xref">연습문제&nbsp;<span>13.2</span></a>). <span class="math inline">\(E_i (\nabla \boldsymbol{\cdot E})= \dfrac{\rho}{\epsilon_0 }E_i\)</span> 이고 <span class="math inline">\(\nabla \boldsymbol{\cdot B}=0\)</span> 이므로</p>
 <p><span id="eq-ED_momentum_and_momentum_flux_2"><span class="math display">\[
 \begin{aligned}
-\dfrac{\partial g_i}{\partial t} &amp;= -\dfrac{\partial}{\partial x_j}\left[\epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{\mu_0}\left(\dfrac{1}{2}B^2\delta_{ij} - B_iB_j\right)\right]  - (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})_i
+\dfrac{\partial g_i}{\partial t} &amp;= -\dfrac{\partial}{\partial x_j}\left[\epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{\mu_0}\left(\dfrac{1}{2}B^2\delta_{ij} - B_iB_j\right)\right]  \\[0.5em]
+&amp;\qquad \qquad - (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})_i
 \end{aligned}
 \tag{13.28}\]</span></span></p>
 <p>이다.</p>
@@ -1023,13 +1024,13 @@ M_{ij} := \varepsilon_{ikl}x_k T_{lj}
 <p><span class="math display">\[
 -\nabla \times (\Pi \boldsymbol{B}(t,\,\boldsymbol{r})) + \epsilon_0 \mu_0 \dfrac{\partial \boldsymbol{E}(t,\, \boldsymbol{r})}{\partial t} = - \mu_0 \boldsymbol{j}(t,\,  \boldsymbol{r})
 \]</span></p>
-<p>이므로 <span class="math inline">\(\Pi \boldsymbol{B}(t,\, \boldsymbol{r}) = \boldsymbol{B}(t,\,\boldsymbol{r})\)</span> 임을 알 수 있다. 즉 <span class="math inline">\(\boldsymbol{E}\)</span> 는 극벡터이고 <span class="math inline">\(\boldsymbol{B}\)</span> 는 축벡터이다. <span class="math inline">\(\boldsymbol{B}=\nabla \times \boldsymbol{A}\)</span> 로부터 <span class="math inline">\(\boldsymbol{A}\)</span> 는 극벡터임을 알 수 있다. 이것을 모두 정리하면 다음과 같다.</p>
-<p><span id="eq-ED-transform_of_physical_quantities_under_spatial_inversion"><span class="math display">\[
+<p>이므로 <span class="math inline">\(\Pi \boldsymbol{B}(t,\, \boldsymbol{r}) = \boldsymbol{B}(t,\,\boldsymbol{r})\)</span> 임을 알 수 있다. 즉 <span class="math inline">\(\boldsymbol{E}\)</span> 는 극벡터이고 <span class="math inline">\(\boldsymbol{B}\)</span> 는 축벡터이다. <span class="math inline">\(\boldsymbol{B}=\nabla \times \boldsymbol{A}\)</span> 로부터 <span class="math inline">\(\boldsymbol{A}\)</span> 는 극벡터임을 알 수 있다. 그리고 <a href="#eq-ED_introduction_to_scalar_potential" class="quarto-xref">식&nbsp;<span>13.40</span></a> 로부터 <span class="math inline">\(\Pi \phi(t,\,\boldsymbol{r}) = \phi (t,\, -\boldsymbol{r}) = \phi (t,\,\boldsymbol{r})\)</span> 임을 안다. 이것을 모두 정리하면 다음과 같다.</p>
+<p><span id="eq-ED-transform_of_physical_quantities_under_parity_transform"><span class="math display">\[
 \boxed{
 \begin{aligned}
 \Pi \rho (t,\,\boldsymbol{r}) &amp; = \rho(t,\,\boldsymbol{r}), \qquad  &amp; \Pi \boldsymbol{j}(t,\,\boldsymbol{r}) &amp;=  - \boldsymbol{j}(t,\,\boldsymbol{r}), \\[0.4em]
-\Pi \phi (t,\, \boldsymbol{x}) &amp;= \phi(t,\,-\boldsymbol{x}),&amp;\Pi\boldsymbol{A}(t,\,\boldsymbol{x}) &amp;=-\boldsymbol{A}(t,\,-\boldsymbol{x}), \\[0.4em]
-\Pi \boldsymbol{E} (t,\, \boldsymbol{x})&amp; = -\boldsymbol{E}(t,\,-\boldsymbol{x}),&amp;\Pi\boldsymbol{B}(t,\,\boldsymbol{x})&amp;= \boldsymbol{B}(t,\,-\boldsymbol{x}).
+\Pi \phi (t,\, \boldsymbol{r}) &amp;= \phi(t,\,-\boldsymbol{r}),&amp;\Pi\boldsymbol{A}(t,\,\boldsymbol{r}) &amp;=-\boldsymbol{A}(t,\,-\boldsymbol{r}), \\[0.4em]
+\Pi \boldsymbol{E} (t,\, \boldsymbol{r})&amp; = -\boldsymbol{E}(t,\,-\boldsymbol{r}),&amp;\Pi\boldsymbol{B}(t,\,\boldsymbol{r})&amp;= \boldsymbol{B}(t,\,-\boldsymbol{r}).
 \end{aligned}
 }
 \tag{13.54}\]</span></span></p>
@@ -1056,14 +1057,16 @@ T \boldsymbol{V}(t,\,\boldsymbol{r}) := \boldsymbol{V}(-t,\,\boldsymbol{r}),\qqu
 <p><span class="math display">\[
 T\rho(t,\,\boldsymbol{r}) = \rho(-t,\, \boldsymbol{r}) = \rho(t,\boldsymbol{r}),\qquad T\boldsymbol{j}(t,\,\boldsymbol{r}) = \boldsymbol{j}(-t,\,\boldsymbol{r}) = - \boldsymbol{j}(t,\,\boldsymbol{r})
 \]</span></p>
-<p>공간 역전과 같은 논리로 생각하면 <a href="#eq-ED_maxwell_eq_1" class="quarto-xref">식&nbsp;<span>13.5</span></a> 와 <a href="#eq-ED_maxwell_eq_4" class="quarto-xref">식&nbsp;<span>13.8</span></a> 로부터 <span class="math inline">\(T\boldsymbol{E}(t,\,\boldsymbol{r}) =  \boldsymbol{E}(-t,\,\boldsymbol{r}) = \boldsymbol{E}(t,\,\boldsymbol{r})\)</span>, <span class="math inline">\(T\boldsymbol{B}(t,\,\boldsymbol{x})= \boldsymbol{B}(-t,\, \boldsymbol{r}) = -\boldsymbol{B}(t,\,\boldsymbol{r})\)</span> 임을 알 수 있다.</p>
-<p>이며,</p>
-<p><span id="eq-ED-transform_of_potential_under_time_reversal"><span class="math display">\[
-\rho(t,\,\boldsymbol{x}) \mapsto \rho(-t,\,\boldsymbol{x}), \qquad \boldsymbol{j}(t,\,\boldsymbol{x}) = -\boldsymbol{j}(-t,\,\boldsymbol{x}).
+<p>공간 역전과 같은 논리로 생각하면 <a href="#eq-ED_maxwell_eq_1" class="quarto-xref">식&nbsp;<span>13.5</span></a> 와 <a href="#eq-ED_maxwell_eq_4" class="quarto-xref">식&nbsp;<span>13.8</span></a> 로부터 <span class="math inline">\(T\boldsymbol{E}(t,\,\boldsymbol{r}) =  \boldsymbol{E}(-t,\,\boldsymbol{r}) = \boldsymbol{E}(t,\,\boldsymbol{r})\)</span>, <span class="math inline">\(T\boldsymbol{B}(t,\,\boldsymbol{x})= \boldsymbol{B}(-t,\, \boldsymbol{r}) = -\boldsymbol{B}(t,\,\boldsymbol{r})\)</span> 임을 알 수 있다. <a href="#eq-ED_introduction_to_vector_potential" class="quarto-xref">식&nbsp;<span>13.39</span></a> 와 <a href="#eq-ED_introduction_to_scalar_potential" class="quarto-xref">식&nbsp;<span>13.40</span></a> 로부터 게이지 포텐셜은 <span class="math inline">\(T\phi (t,\, \boldsymbol{r})=\phi(t,\,\boldsymbol{x})\)</span>, <span class="math inline">\(T\boldsymbol{A} (t,\, \boldsymbol{r}) = -\boldsymbol{A}(t,\,\boldsymbol{r})\)</span> 임을 안다. 이것을 정리하면 다음과 같다.</p>
+<p><span id="eq-ED-transform_of_physical_quantities_under_time_reversal"><span class="math display">\[
+\boxed{
+\begin{aligned}
+T\rho (t,\,\boldsymbol{r}) &amp; = \rho(t,\,\boldsymbol{r}), \qquad  &amp; T \boldsymbol{j}(t,\,\boldsymbol{r}) &amp;=  - \boldsymbol{j}(t,\,\boldsymbol{r}), \\[0.4em]
+T \phi (t,\, \boldsymbol{r}) &amp;= \phi(t,\,\boldsymbol{r}),&amp;T\boldsymbol{A}(t,\,\boldsymbol{r}) &amp;=-\boldsymbol{A}(t,\,\boldsymbol{r}), \\[0.4em]
+T \boldsymbol{E} (t,\, \boldsymbol{r})&amp; = \boldsymbol{E}(t,\,\boldsymbol{r}),&amp;T\boldsymbol{B}(t,\,\boldsymbol{r})&amp;= -\boldsymbol{B}(t,\,\boldsymbol{r}).
+\end{aligned}
+}
 \tag{13.56}\]</span></span></p>
-<p>이다. 따라서 게이지 포텐셜은 아래와 같이 변환된다. <span id="eq-ED-transform_of_potential_under_spatial_inversion"><span class="math display">\[
-\phi (t,\, \boldsymbol{r})\mapsto \phi(-t,\,\boldsymbol{x}),\qquad \boldsymbol{A}(t,\,\boldsymbol{x})\mapsto -\boldsymbol{A}(-t,\,\boldsymbol{x}).
-\tag{13.57}\]</span></span></p>
 <p><br></p>
 </section>
 </section>

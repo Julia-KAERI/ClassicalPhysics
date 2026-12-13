@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797038122.90587 "/Users/jiyong/Documents/Projects/ClassicalPhysics/src/Electrodynamics/figures/maxwell_equations/current_along_wire/current_along_wire.tex" "current_along_wire.pdf" "current_along_wire" 1797038123.42914 0
-  "/Users/jiyong/Documents/Projects/ClassicalPhysics/src/Electrodynamics/figures/maxwell_equations/current_along_wire/current_along_wire.tex" 1797038122.73923 3140 86eb8fd8cb2c970addebff076ae40212 ""
+["pdflatex"] 1797132190.01134 "/Users/jiyong/Documents/Projects/ClassicalPhysics/src/Electrodynamics/figures/maxwell_equations/current_along_wire/current_along_wire.tex" "current_along_wire.pdf" "current_along_wire" 1797132190.55776 0
+  "/Users/jiyong/Documents/Projects/ClassicalPhysics/src/Electrodynamics/figures/maxwell_equations/current_along_wire/current_along_wire.tex" 1797132189.8211 3138 6fa42d94c6ce4045b99740eb80998a0d ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1248133631 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
@@ -169,8 +169,8 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1751619579 5523539 cbe340ff87ac4cfddcdc6361a84e52ac ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1751619727 3599643 0e5aff5d040d2fb988de178e6cb7f973 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "current_along_wire.aux" 1797038123.39995 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
-  "current_along_wire.tex" 1797038122.73923 3140 86eb8fd8cb2c970addebff076ae40212 ""
+  "current_along_wire.aux" 1797132190.50948 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "current_along_wire.tex" 1797132189.8211 3138 6fa42d94c6ce4045b99740eb80998a0d ""
   (generated)
   "current_along_wire.aux"
   "current_along_wire.log"
