@@ -26,6 +26,9 @@ format: html
 \newcommand{\bfhat}{\bf{}}
 \newcommand{\lagr}{\mathcal{L}}
 \newcommand{\hamil}{\mathcal{H}}
+\newcommand{\rr}{\bf{r}}
+\newcommand{\xx}{\bf{x}}
+\newcommand{\yy}{\bf{y}}
 
 \newcommand{\div} {\nabla \bf{\cdot}}
 \newcommand{\curl} {\nabla \times }

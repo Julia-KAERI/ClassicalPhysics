@@ -1,0 +1,21 @@
+---
+title: "Maggiore 전기동역학 책을 읽으며"
+number-sections: true
+number-depth: 3
+crossref:
+  chapters: true
+---
+
+@Maggiore2023Modern 를 읽으며 주의해야 할 사항, 오타 등등을 모아놓는다.
+
+
+## Chap 4. Elementary applications of Maxwell's equations {.unnumbered}
+
+- p.72 마지막에서 11번째 줄 : *We assume, without loss of generality, that the point $P$ ...*
+
+시스템의 원통 대칭성, 즉 $z$ 축 회전 대칭성으로 인해 $P=(x=0,\,y,\,z)$ 위치에서의 자기장의 성질이 같은 $z$ 에 대한 모든 위치에서 성립하는 것인데 이를 *without loss of generality* 로 퉁쳐버렸다. 
+
+
+- p.72 ~ p.74 의 대칭 논증
+
+$R_zR_y\Pi$ 는 정확히 말하면 $yz$ 평면 거울대칭(혹은 $x$ 반전)으로 $(x,y,z) \to (-x,y,z)$ 인데 이를 뭉뚱그려 parity 라고 표현하는 경우가 있다. 특히 73 페이지 마지막에서 11번째 줄 *would break the symmetry (in particular, the parity trasnformation)* 는 패리티 $\Pi$ 가 아니라 $R_zR_y\Pi$ 변환이어야 한다.

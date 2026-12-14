@@ -40,8 +40,10 @@ book:
       - src/Electrodynamics/02_2_electrostatics2.qmd
       - src/Electrodynamics/03_magnetostatics.qmd
       - src/Electrodynamics/04_electrodynamics.qmd
-      - src/Electrodynamics/A1_mathematics.qmd
-      - src/Electrodynamics/A2_waves.qmd
+      - src/Electrodynamics/A_caution_maggiore.qmd
+      - src/Electrodynamics/A_mathematics.qmd
+      # - src/Electrodynamics/A2_waves.qmd
+
      
     - part: src/Relativity/00_index.qmd
       chapters:

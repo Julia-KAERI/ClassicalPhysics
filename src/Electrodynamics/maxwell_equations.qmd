@@ -307,6 +307,27 @@ $$
 
 도체에 전하 $Q$ 가 대전되었을 때의 포텐셜 $\phi_0$ 가 정해져 있다고 하자. 도체에 대전된 전하는 표면에만 존재하며 따라서 표면 전하 밀도 $\sigma$ 를 생성한다. 도체에 대전된 전하가 변했을 때 표면전하밀도가 원래의 표면전하 밀도에 단순히 비례할거라는 보장이 없으며 따라서 포텐셜이 대전된 전하량에 비례할것이라는 보장도 없다. 그러나 유일성 정리는 이것을 보장한다.
 
+벡터장의 경우를 살펴 보자. 
+
+<div class="border" style="background-color:#FFF0F5 ;padding:5px;">
+
+::: {#thm-ED_ME_difference_of_two_vector_fields_by_given_divergence_and_curl}
+
+주어진 Divergence 와 curl 을 만족하는 벡터장의 차이는 $\nabla^2\psi=0$ 을 만족하는 스칼라장만큼이다.
+
+:::
+
+</div>
+
+::: {.proof}
+
+벡터장 $\bf{V}$ 에 대해 $\div \bf{V}=f(\bf{r}),\, \curl \bf{V}= \bf{u}(\bf{r})$ 이 주어졌다고 하자. $\bf{V}_1,\,\bf{V}_2$ 가 모두 이 조건을 만족한다고 하고 $\bf{v}=\bf{V}_1-\bf{V}_2$ 라고 하자. 그렇다면 $\div \bf{v}=0,\, \curl \bf{V}=\bf{0}$ 이며 두번째 조건 의해 $\bf{v}=\nabla \psi$ 를 만족하는 스칼라장 $\psi$ 가 존재하며 첫번째 조건에 의해 $\nabla^2\bf{v}=0$ 이다. $\square$
+
+:::
+
+
+정전기상황의 경우 $\div \bf{E}=\rho/\epsilon_0,\, \curl \bf{E}=\bf{0}$ 이므로 이것을 만족하는 해는 $\nabla^2 \psi=0$ 을 만족하는 $\nabla \psi$ 만큼 차이가 난다. 그런데 경계조건이 주어진다면, 정전기 포텐셜의 유일성 정리(@thm-ED_ME_uniqueness_theorem_for_dirichlet_and_neumann_boundary_condition) 로부터 $\psi$ 값이 유일하게 결정되며 따라서 전기장도 유일하게 정해진다.
+
 </br><div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
 ::: {#thm-ED_ME_linearity_of_surface_charge_density_on_conducting_surface}
@@ -323,7 +344,200 @@ $$
 
 :::
 
-</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+### 도체의 정전기학 {#sec-ED_ME_electrostatics_in_conductor}
+
+#### **평형상태의 도체**
+
+이제 부피 $V$ 이고 경계가 $S= \delta V$ 인 도체를 생각하자. 도체의 근본적인 특성 중 하나는 정전기적 상황에서 그 내부의 전기장이 사라져야 한다는 점이다. 도체에 시간에 독립적인 전기장을 적용한다고 생각하자. 도체에서는 전자가 자유롭게 이동할 수 있으며, 음전하이므로 가해진 전기장과 반대 방향으로 이동한다. 전자들은 결국 표면의 일부에 축적되어 음전하를 띠게 되고, 표면의 다른 부분에서는 부족해지는데 이 부족해지는 부분에서는 전체적으로 양전하를 띠게 된다. 이 전하 불균형으로 인해 적용된 전기장과 반대 방향의 전기장이 생성된다. 이 과정은 외부 전기장이 완전히 차단되고 전체 전기장이 사라질 때까지 계속된다. 여기서 우리는 전자를 무한히 공급할 수 있는 이상적인 전도체를 가정하고 있으며, 일반적인 상황에서는 금속에 대한 매우 좋은 근사이다. 가우스의 법칙 $\div \bf{E}= ρ/\epsilon_0$ 으로부터 $\bf{E}=\bf{0}$ 은 $\rho=0$ 임을 안다. 따라서 평형 상태에서는 도체 내부에서 양전하와 음전하가 완벽하게 균형을 이루며, 전하 불균형은 도체 표면에 나타난다. 다만 이것은 도체가 정적인 외부 전기장에만 노출된 상태에서 표면 전하를 재배열하여 평형 상태에 도달하면서 외부 전기장이 차단되는 정적 상황에만 해당한다. 만약 배터리를 사용하여 전도성 전선의 두 지점 사이의 전위차를 유지한다면, 이는 표면 전하 불균형을 지속적으로 제거하는 것이며, 따라서 일정한 전류가 흐르게 된다.
+
+#### **정전기적 평형상태에서 도체 표면과 내부의 전기장**
+
+위 과정의 다른 결과는 **도체의 표면이 등전위면**이라는 것이다. @eq-ED_ME_potential_and_electric_field 를 생각하자. 도체 표면의 임의의 두 점 $\bf{r}_0,\,\bf{r}$ 을 연결하며 도체 내부를 통과하는 임의의 경로 $\Gamma_c$ 에 대해 $\phi(\bf{r})=\phi(\bf{r}_0)$ 이다. 여기서 E = 0이다. 또한 도체 표면이 등전위면이라는 사실로부터 도체 표면에서의 전기장은 포면에 수직이라는 것을 알 수 있다.
+
+정전기적 평형상태인 금속의 포면 근처에 한쪽은 금속 내부에, 한쪽은 금속 외부에 면이 있는, 금속 면 수직방향으로 매우 짧은 실린더형의 가우스면을 생각하자. 그렇다면 $\bf{E}_\text{in}=0$ 이므로 가우스 법칙으로부터 
+
+$$
+\bf{E}_\text{out}\bf{\cdot}\hat{\bf{n}}= \dfrac{\sigma}{\epsilon_0}
+$$ {#eq-ED_ME_electric_field_and_surface_charge_density_accross_metal_surface}
+
+임을 안다. 여기서 $\sigma$ 는 금속의 표면 전하 밀도이고 $\bf{E}_\text{in},\, \bf{E}_\text{out}$ 은 각각 가우스면에서의 전기장이며 $\hat{\bf{n}}$ 은 표면에서 외부로 수직으로 향하는 단위벡터이다. 
+
+도체 표면에서 $\phi$ 가 일정하다는 사실과 정전기 포텐셜의 유일성 정리(@thm-ED_ME_uniqueness_theorem_for_dirichlet_and_neumann_boundary_condition) 를 이용하여 도체가 존재하는 경우 정전기 문제 해의 고유성을 조사할 수 있다. $\phi_1$ 과 $\phi_2$ 를 $\nabla^2 \phi =−\rho/\epsilon_0$ 의 두 해로 하고, $\psi =  \phi_1−\phi_2$ 로 정의한다. @eq-ED_ME_uniqueness_theorem_for_dirichlet_and_neumann_boundary_condition_1 의 마지막 적분이 어떤 조건에서인지 이해해보자. $\bf{E}_1 =−\nabla \phi_1$ 와 $\bf{E}_2  =−\nabla \phi_2$ 라고 하고, 단순성을 위해 표면이 $S$ 인 단일 도체의 경우를 고려하며, 따라서 도체를 포함하는 부피 $V$ 의 내부 경계가 $S$ 이다. 그렇다면 
+
+
+$$
+\begin{aligned}
+\int_{S}\psi \dfrac{\partial \psi}{\partial \bf{n}}\bf{\cdot}d\bf{a} &= -(\phi_1-\phi_2)_{|S} \int_S (\bf{E}_1 - \bf{E}_2)\bf{\cdot}d\bf{a} \\[0.3em]
+&=  -(\phi_1-\phi_2)_{|S} \int_V (\nabla \bf{\cdot E}_1 - \nabla \bf{\cdot E}_2)\,d\mathcal{V} \\[0.3em]
+&= - \dfrac{(\phi_1-\phi_2)_{|S}}{\epsilon_0} \int_V (\rho_1- \rho_2)\,d\mathcal{V}\\[0.3em]
+&= - \dfrac{1}{\epsilon_0}(\phi_1-\phi_2)_{|S} (Q_1-Q_2).
+\end{aligned}
+$$ {#eq-ED_ME_boundary_at_conducting_surface}
+
+여기서 ${}_{|S}$ 는 $S$ 에서 평가된 값이라는 의미이다. 이 결과를 0 으로 만드는 두가지 방법이 있다. ($1$) 표면에서의 포텐셜 값을 고정하여 $(\phi_1−\phi_2)_{|S} = 0$ 이 되도록 한다. 이는 디리클레 경계 조건이다. ($2$) 도체에 전체 전하를 고정하여 $Q_1 = Q_2$ 가 되게 한다. 이는 $\nabla \phi$ 의 표면에 수직인 성분의 표면 적분을 고정하는 데 해당하므로(각 표면의 점에 값을 할당하는 것이 아니라) 노이만 경계 조건의 통합 형태이다. 두 경우 모두 @eq-ED_ME_boundary_at_conducting_surface 는 $0$ 이 되며 유일한 $\phi$ 만 존재한다.
+
+#### **도체 내의 공동에서의 전기장**
+
+도체 내에 공동(cavity) 가 있는 경우를 생각하자. 공동 영역을 $R$ 이라고 하자. 이 영역에서 전위는 $\nabla^2\phi = 0$ 이며, 공동과 도체 사이의 경계 $\partial R$ 에서 $\phi=\phi_0=\text{constant}$ 이다. 그러나 Earnshaw 정리(@thm-ED_ME_electrostatics_Earnshaw_theorem)는 $\phi$ 가 무전하 영역 $R$ 내에서 최소값이나 최대값을 가질 수 없다고 명시한다. 경계 $\partial R$ 에 대해 상수이고 내부에 극대값이나 극소값이 없는 함수는 $R$ 의 모든 구간에서 상수이다. 따라서 모든 $R$ 에서 $\phi=\phi_0$ 이며, $\bf{E}=−\nabla \phi=0$ 이다. 이는 **내부 공동의 형상에 관계없이 표면 전하가 경계에 스스로 분포하여 내부의 모든 전기장을 차단한다**는 것을 보여줍니다. 다만, 공동 내부에 전하가 있는 경우 내부에 $\nabla^2 \phi \ne 0$ 이므로 앞의 논증은 허용되지 않는다. 
+
+### 표면 적분에 의한 정전기력 {#sec-ED_ME_electrostatic_forces_from_surface_integrals}
+
+정전기적 상황에서 하전입자의 운동을 살펴보자. $V_a$ 라는 부피의 표면을 $\partial V_a$ 라고 하자. $\bf{B}=0$ 이므로 @eq-ED_electromagnetic_momentum 로부터 $\bf{P}_\text{em}=\bf{0}$ 이며 따라서 @eq-ED_momentum_conservation_in_electromagnetic_field 에서 하전입자의 운동량 $\bf{p}_a = \bf{P}_\text{mech}$ 이므로
+
+$$
+\left(\dfrac{d\bf{p}_a}{dt}\right)_i =  -\oint_{\partial V_a} T_{ij}\hat{n}_j\,da.
+$$ {#eq-ED_EM_eq_of_motion_of_charged_particle_in_electrostatic_situation_0}
+
+위 식은 비상대론적 상황을 가정하지 않았으며(즉 상대론적인 상황에서도 성립하며), 비상대론덕인 경우에는 다음과 같이 쓸 수 있다.
+
+$$
+\left(F_a \right)_i =  -\oint_{\partial V_a} T_{ij}\hat{n}_j\,da.
+$${#eq-ED_EM_eq_of_motion_of_charged_particle_in_electrostatic_situation_1}
+
+멕스웰 스트레스 텐서(@eq-ED_definitino_of_maxwell_stress_tensor) $T_{ij}$ 는 정전기적 상황에서
+
+$$
+T_{ij} = -\epsilon_0\left(E_i E_j -\dfrac{1}{2}\delta_{ij}E^2 \right) = -\epsilon_0 \left(\partial_i\phi \partial_j \phi -\dfrac{1}{2}\delta_{ij}\partial_k \phi \,\partial_k \phi\right)
+$$ {#eq-ED_EM_electrostatic_stress_tensor}
+
+이며, 이로부터
+
+$$
+\dfrac{d\bf{p}_a}{dt} = \epsilon_0 \oint_{\partial V_a} \left[(\bf{E\cdot}\hat{\bf{n}})\bf{E} - \dfrac{1}{2}E^2 \hat{\bf{n}} \right]\,da.
+$$
+
+</br>
+
+## 정자기학 
+
+### 정자기 상황과 해의 유일성 {#sec-ED_ME_magnetostatics}
+
+#### **정자기 상황**
+
+시간에 대해 변하지 않는 자기장만 존재하는 경우의 멕스웰 방정식은 다음과 같다.
+
+$$
+\div \bf{B}=\bf{0},\qquad \curl \bf{B} = \mu_0 \bf{j}.
+$$ {#eq-ED_ME_maxwell_equations_in_magnetostatics}
+
+위 식의 두번째 식에 $\div$ 를 취하면
+
+$$
+\div \bf{j}=0.
+$$ {#eq-ED_ME_divergence_of_current_density_in_magnetostatics}
+
+#### **정자기 상황의 해의 유일성**
+
+정자기적 상황에서 @thm-ED_ME_difference_of_two_vector_fields_by_given_divergence_and_curl 에 의해 $\bf{B}$ 는 $\nabla^2\psi=0$ 을 만족하는 $\psi$ 만큼의 불확실성이 존재한다. 그리고 적절한 경계조건이 주어진다면 정전기적 상황과 마찬가지로 자기장이 유일하게 결정된다.
+
+
+### 무한한 직선 도선의 자기장 {#sec-ED_ME_magnetic_field_of_infinit_straight_wire}
+
+#### **무한한 직선 도선의 자기장**
+
+::: {.column-margin}
+![원통좌표계에서 표현된 무한히 긴 직선 도선](figures/maxwell_equations/current_along_wire/current_along_wire.png){#fig-ED_ME_infinite_straight_wire width=200}
+:::
+
+무한히 긴 직선 도선에서 전류가 $+z$ 방향으로 흐르는 상황에서의 자기장을 구해보자(@fig-ED_ME_infinite_straight_wire). $(r,\,\varphi,\,z)$ 로 표현되는 원통좌표계를 생각한다. 대칭에 의해 자기장은 $r$ 에만 의존한다. 
+
+$$
+\bf{B}(r,\,\varphi,\,z) = B_r(r)\hat{\bf{r}} + B_\varphi (r)\hat{\bf{\varphi}} + B_z (r)\hat{\bf{z}}
+$$ {#eq-ED_ME_magnetic_field_in_cynlindrical_coordinate}
+
+원통좌표계에서 $\curl \bf{B}=\bf{0}$ 와 $\div \bf{B}=0$ 을 이용하면 (@eq-ED_MT_differentials_for_cylindrical_coordinates ).
+
+$$
+\begin{aligned}
+0 = \curl \bf{B} &= -r\dfrac{\partial (rB_\varphi)}{\partial r}\hat{\bf{\varphi}} + \dfrac{\partial B_z}{\partial r}\hat{\bf{z}},\\[0.3em]
+0 = \div \bf{B} &= \dfrac{1}{r}\dfrac{\partial (r B_r)}{\partial r}.
+\end{aligned}
+$$
+
+이로부터,
+
+$$
+B_r = \dfrac{a}{r},\quad B_\varphi = \dfrac{b}{r},\quad B_z = c.
+$$ {#eq-ED_ME_solution_form_of_magnetic_field_in_infinite_straight_current}
+
+여기서 $a,\,b,\,c$ 는 상수이다. 그런데 $B(r \to \infty)=0$ 인 경계조건을 생각하면 $B_z=0$. 
+
+이제 도선을 중심으로 반지름이 $r$ 인 무한히 긴 실린더를 생각하자. $\div \bf{B}=0$ 으로부터
+
+$$
+0 = \int \div\bf{B}\,d\mathcal{V} \sim  \oint_\text{cylinder surface} B_r da \sim 2\pi a B_r(r)
+$$
+
+이므로 $B_r = 0$. 우리는 $\bf{B} = (b/r) \hat{\bf{\varphi}}$ 를 얻었다. 이제 @fig-ED_ME_infinite_straight_wire 의 반시계 방향 경로 $\mathcal{C}$ 를 선택하여 @eq-ED_maxwell_eq_4_1 을 적용하면
+
+$$
+\bf{B}(\bf{r})= \dfrac{\mu_0 I}{2\pi r}\hat{\bf{\varphi}}.
+$$ {#eq-ED_ME_magnetic_field_by_infinite_straight_current}
+
+#### **대칭을 통한 고찰**
+
+::: {.column-margin}
+![패리티와 그에 따른 $180^\circ$ 회전을 이용한 기하학에 기반한 논증을 위한 그림. $P'=\Pi P$, $P''= R_yP'$.](figures/maxwell_equations/field_symmetry/field_symmetry.png){#fig-ED_ME_infinite_straight_wire_1 width=200}
+:::
+
+무한한 직선 도선의 경우 $B_z$ 와 $B_r$ 가 사라지는 것은 대칭에 기반하여도 이해 할 수 있다. 우리는 앞서 $\Pi \bf{j}(\bf{r}) = −\bf{j}(\bf{r})$ 임을 보았다. 우리의 경우 $\bf{j} = j\delta^{(2)}(x,y)\hat{\bf{z}}$ 이므로 $\Pi\bf{j} = - j\delta^{(2)}(x,y)\hat{\bf{z}} = -\bf{j}$ 이다. 여기에 그러나 우리는 이를 $y$ 와 $z$ 축을 중심으로한 $180^\circ$ 회전 연산 $R_y$, $R_z$ 를 도입하면 $R_z R_y \Pi \bf{j} = \bf{j}$ 이다. 
+
+$$
+R_zR_y\Pi (x,\,y,\,z) = (-x,\,y,\,z)
+$$
+
+임을 생각하자. 이를 위해 일반성을 잃지 않고($z$ 축 회전 대칭을 생각하자) $P=(x=0,\,y,\,z)$ 를 선택하여 $P$ 에서의 자기장이 어떻게 변환하는지 알아보자. $R_zR_y\Pi P = P$ 이지만 $\Pi \bf{B}(t,\,\bf{r}) = \bf{B}(t,\,\bf{r})$ 를 이용하고 @fig-ED_ME_infinite_straight_wire_1 을 보자. 그렇다면 원통좌표계에서
+
+
+$$
+R_zR_y \Pi\bf{B}(P) = -B_r\hat{\bf{r}} + B_\varphi \hat{\bf{\varphi}} - B_z \hat{\bf{z}}
+$$
+
+임을 알 수 있다. 이로부터, 그리고 $z$ 축 회전대칭을 고려한 일반성으로부터
+
+$$
+\begin{aligned}
+R_zR_y\Pi B_r(\bf{r}) &= -B_r(\bf{r}),\\[0.3em] 
+R_zR_y\Pi B_\varphi (\bf{r}) &= B_r(\bf{r}),\\[0.3em]
+R_zR_y \Pi B_z(\bf{r}) &= -B_z(\bf{r}).
+\end{aligned}
+$$ {#eq-ED_ME_transform_of_magnetic_field_of_infinite_straight_current}
+
+출발점: 의심. @eq-ED_ME_transform_of_magnetic_field_of_infinite_straight_current 에서 계를 불변으로 두면서 $B_r$ 와 $B_z$ 의 부호를 뒤집는 변환을 찾았으니 "그러니 둘 다 0"이라고 하고 싶어져. 결론은 맞지만 논리가 아직 덜 닫혔다는 게 저자의 주장이야. 수상한 점은 이거야. 직접 계산에서는 $B_z = 0$ 을 얻으려고 무한대에서의 경계조건 $B_z(r\to\infty = 0)$ 이 필요했는데, 대칭 논증에서는 그게 필요 없어 보인다. 대칭 논증이 방정식보다 많은 정보를 담을 수는 없으니, 어딘가에 우리가 명시적으로 이해 못한 가정이 숨어 있다. 이제 숨은 가정 세 가지를 보자.
+
+첫째, 멕스웰 방정식 자체가 parity 불변이라는 것. 기하학적으로 당연해 보이지만 보장된 게 아니고(weak interaction은 안 그래), 전기역학이 우연히 그런 것임.
+
+둘째, 방정식과 문제의 기하가 불변인것으로는 불충분하고 경계조건까지 불변이어야 한다. $B_z$ 의 조건은 $r \to \infty$ 에서 주는데, 대칭을 존중하는 선택은 $B_z(r\to\infty) = 0$ 뿐이다. @eq-ED_ME_solution_form_of_magnetic_field_in_infinite_straight_current 로부터 $B_z=\text{constant} \ne 0$ 역시 수학적으로 멀쩡한 멕스웰 방정식의 해지만 @eq-ED_ME_transform_of_magnetic_field_of_infinite_straight_current 의 조건을 위반한다. $B_r$ 의 조건은 $B_r(r=0) = 0$ 인데, 축 위에서 0이 아닌 radial field는 정의가 안 되기 때문이며 또한 이 조건은 대칭과 양립한다.
+
+셋째, 그것까지 다 불변이어도 해가 유일해야 한다. 유일하지 않으면 해가 여러 개 있고 대칭 변환이 그 해들을 서로 맞바꾸는 경우가 가능하하다. 예를 들어 무한대에서 둘 다 $0$ 으로 가면서 하나는 $B_z > 0$, 다른 하나는 $B_z < 0$ 인 두 해가 서로 뒤바뀌며 @eq-ED_ME_transform_of_magnetic_field_of_infinite_straight_current 를 만족하는 상황을 대칭만으로는 배제할 수 없다(spontaneous symmetry breaking의 구조). 우리는 이미 [정자기 상황과 해의 유일성](#sec-ED_ME_magnetostatics) 에서 정자기학에서는 경계조건이 주어지면 해가 유일함을 보였으므로 유일하지 않은 상황은 고려 할 필요가 없다.
+
+결론 : (1) 방정식이 불변이고, (2) 문제의 기하가 불변이고, (3) 경계조건 이 불변이고, (4) 해가 유일하다. 이 넷이 다 있어야 "해 자체가 불변"이 나오고, 그 변환에서 부호가 바뀌는 $B_r$ 과 $B_z$ 는 $0$. 이것을 한 줄로 줄이면 $\bf{B}$ 가 해면 변환된 $\bf{B}'$ 도 같은 source, 같은 경계조건의 해이고, 유일성 때문에 $\bf{B}' = \bf{B}$ 이다. 
+
+### 정적 전류 밀도에 의한 자기장 {#sec-ED_ME_magnetic_field_of_a_static_current_density}
+
+공간적으러 국소화 되어 있으며 시간에 대해 독립적인 전류 밀도 $\bf{j}=\bf{j}(\bf{r})$ 을 생각하자. 그리고 전하 밀도 $\rho=0$ 으로 놓자. 그렇다면 @eq-ED_charge_conservation_law 으로부터 $\div \bf{j}=0$ 이다. 이 경우 쿨롱 게이지(@eq-ED_vector_potential_under_coulomb_gauge) 조건을 사용하는 것이 편하다. 그렇다면 
+
+$$
+\nabla^2 \bf{A} = -\mu_0 \bf{j}
+$$
+
+이며 앞서 배운 그린 함수를 사용하면 벡터 포텐셜은 다음과 같다.
+
+$$
+\bf{A}(\rr) = \dfrac{\mu_0}{4\pi}\int \dfrac{\bf{j}(\rr')}{\|\rr - \rr'\|}\,d\mathcal{V}'.
+$$ {#eq-ED_ME_vector_potential_for_localized_current_density_and_coulomb_gauge}
+
+$\bf{B}=\curl \bf{A}$ 이므로, 자기장은 다음과 같다.
+
+$$
+\bf{B}(\rr) =  \dfrac{\mu_0}{4\pi}\int \dfrac{\bf{j}(\rr') \times (\rr-\rr')}{\|\rr - \rr'\|^3}\,d\mathcal{V}'.
+$${#eq-ED_ME_magnetic_field_for_localized_current_density_and_coulomb_gauge}
+
+
+## 연습문제 {.unnumbered}
+
+<div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
 ::: {#exr-ED_ME_green_first_identity}
 
@@ -431,146 +645,26 @@ $$
 
 :::
 
-### 도체의 정전기학 {#sec-ED_ME_electrostatics_in_conductor}
 
-#### **평형상태의 도체**
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
 
-이제 부피 $V$ 이고 경계가 $S= \delta V$ 인 도체를 생각하자. 도체의 근본적인 특성 중 하나는 정전기적 상황에서 그 내부의 전기장이 사라져야 한다는 점이다. 도체에 시간에 독립적인 전기장을 적용한다고 생각하자. 도체에서는 전자가 자유롭게 이동할 수 있으며, 음전하이므로 가해진 전기장과 반대 방향으로 이동한다. 전자들은 결국 표면의 일부에 축적되어 음전하를 띠게 되고, 표면의 다른 부분에서는 부족해지는데 이 부족해지는 부분에서는 전체적으로 양전하를 띠게 된다. 이 전하 불균형으로 인해 적용된 전기장과 반대 방향의 전기장이 생성된다. 이 과정은 외부 전기장이 완전히 차단되고 전체 전기장이 사라질 때까지 계속된다. 여기서 우리는 전자를 무한히 공급할 수 있는 이상적인 전도체를 가정하고 있으며, 일반적인 상황에서는 금속에 대한 매우 좋은 근사이다. 가우스의 법칙 $\div \bf{E}= ρ/\epsilon_0$ 으로부터 $\bf{E}=\bf{0}$ 은 $\rho=0$ 임을 안다. 따라서 평형 상태에서는 도체 내부에서 양전하와 음전하가 완벽하게 균형을 이루며, 전하 불균형은 도체 표면에 나타난다. 다만 이것은 도체가 정적인 외부 전기장에만 노출된 상태에서 표면 전하를 재배열하여 평형 상태에 도달하면서 외부 전기장이 차단되는 정적 상황에만 해당한다. 만약 배터리를 사용하여 전도성 전선의 두 지점 사이의 전위차를 유지한다면, 이는 표면 전하 불균형을 지속적으로 제거하는 것이며, 따라서 일정한 전류가 흐르게 된다.
+::: {#exr-ED_ME_magnetic_field_for_localized_current_density_and_coulomb_gauge}
 
-#### **정전기적 평형상태에서 도체 표면과 내부의 전기장**
+#### 국소화된 전류 밀도에 의한 자기장
 
-위 과정의 다른 결과는 **도체의 표면이 등전위면**이라는 것이다. @eq-ED_ME_potential_and_electric_field 를 생각하자. 도체 표면의 임의의 두 점 $\bf{r}_0,\,\bf{r}$ 을 연결하며 도체 내부를 통과하는 임의의 경로 $\Gamma_c$ 에 대해 $\phi(\bf{r})=\phi(\bf{r}_0)$ 이다. 여기서 E = 0이다. 또한 도체 표면이 등전위면이라는 사실로부터 도체 표면에서의 전기장은 포면에 수직이라는 것을 알 수 있다.
+@eq-ED_ME_vector_potential_for_localized_current_density_and_coulomb_gauge 와 $\bf{B}=\curl \bf{A}$ 를 이용하여 @eq-ED_ME_magnetic_field_for_localized_current_density_and_coulomb_gauge 를 구하라.
 
-정전기적 평형상태인 금속의 포면 근처에 한쪽은 금속 내부에, 한쪽은 금속 외부에 면이 있는, 금속 면 수직방향으로 매우 짧은 실린더형의 가우스면을 생각하자. 그렇다면 $\bf{E}_\text{in}=0$ 이므로 가우스 법칙으로부터 
+:::
+</div>
 
-$$
-\bf{E}_\text{out}\bf{\cdot}\hat{\bf{n}}= \dfrac{\sigma}{\epsilon_0}
-$$ {#eq-ED_ME_electric_field_and_surface_charge_density_accross_metal_surface}
-
-임을 안다. 여기서 $\sigma$ 는 금속의 표면 전하 밀도이고 $\bf{E}_\text{in},\, \bf{E}_\text{out}$ 은 각각 가우스면에서의 전기장이며 $\hat{\bf{n}}$ 은 표면에서 외부로 수직으로 향하는 단위벡터이다. 
-
-도체 표면에서 $\phi$ 가 일정하다는 사실과 정전기 포텐셜의 유일성 정리(@thm-ED_ME_uniqueness_theorem_for_dirichlet_and_neumann_boundary_condition) 를 이용하여 도체가 존재하는 경우 정전기 문제 해의 고유성을 조사할 수 있다. $\phi_1$ 과 $\phi_2$ 를 $\nabla^2 \phi =−\rho/\epsilon_0$ 의 두 해로 하고, $\psi =  \phi_1−\phi_2$ 로 정의한다. @eq-ED_ME_uniqueness_theorem_for_dirichlet_and_neumann_boundary_condition_1 의 마지막 적분이 어떤 조건에서인지 이해해보자. $\bf{E}_1 =−\nabla \phi_1$ 와 $\bf{E}_2  =−\nabla \phi_2$ 라고 하고, 단순성을 위해 표면이 $S$ 인 단일 도체의 경우를 고려하며, 따라서 도체를 포함하는 부피 $V$ 의 내부 경계가 $S$ 이다. 그렇다면 
-
+::: {.solution}
 
 $$
 \begin{aligned}
-\int_{S}\psi \dfrac{\partial \psi}{\partial \bf{n}}\bf{\cdot}d\bf{a} &= -(\phi_1-\phi_2)_{|S} \int_S (\bf{E}_1 - \bf{E}_2)\bf{\cdot}d\bf{a} \\[0.3em]
-&=  -(\phi_1-\phi_2)_{|S} \int_V (\nabla \bf{\cdot E}_1 - \nabla \bf{\cdot E}_2)\,d\mathcal{V} \\[0.3em]
-&= - \dfrac{(\phi_1-\phi_2)_{|S}}{\epsilon_0} \int_V (\rho_1- \rho_2)\,d\mathcal{V}\\[0.3em]
-&= - \dfrac{1}{\epsilon_0}(\phi_1-\phi_2)_{|S} (Q_1-Q_2).
-\end{aligned}
-$$ {#eq-ED_ME_boundary_at_conducting_surface}
-
-여기서 ${}_{|S}$ 는 $S$ 에서 평가된 값이라는 의미이다. 이 결과를 0 으로 만드는 두가지 방법이 있다. ($1$) 표면에서의 포텐셜 값을 고정하여 $(\phi_1−\phi_2)_{|S} = 0$ 이 되도록 한다. 이는 디리클레 경계 조건이다. ($2$) 도체에 전체 전하를 고정하여 $Q_1 = Q_2$ 가 되게 한다. 이는 $\nabla \phi$ 의 표면에 수직인 성분의 표면 적분을 고정하는 데 해당하므로(각 표면의 점에 값을 할당하는 것이 아니라) 노이만 경계 조건의 통합 형태이다. 두 경우 모두 @eq-ED_ME_boundary_at_conducting_surface 는 $0$ 이 되며 유일한 $\phi$ 만 존재한다.
-
-#### **도체 내의 공동에서의 전기장**
-
-도체 내에 공동(cavity) 가 있는 경우를 생각하자. 공동 영역을 $R$ 이라고 하자. 이 영역에서 전위는 $\nabla^2\phi = 0$ 이며, 공동과 도체 사이의 경계 $\partial R$ 에서 $\phi=\phi_0=\text{constant}$ 이다. 그러나 Earnshaw 정리(@thm-ED_ME_electrostatics_Earnshaw_theorem)는 $\phi$ 가 무전하 영역 $R$ 내에서 최소값이나 최대값을 가질 수 없다고 명시한다. 경계 $\partial R$ 에 대해 상수이고 내부에 극대값이나 극소값이 없는 함수는 $R$ 의 모든 구간에서 상수이다. 따라서 모든 $R$ 에서 $\phi=\phi_0$ 이며, $\bf{E}=−\nabla \phi=0$ 이다. 이는 **내부 공동의 형상에 관계없이 표면 전하가 경계에 스스로 분포하여 내부의 모든 전기장을 차단한다**는 것을 보여줍니다. 다만, 공동 내부에 전하가 있는 경우 내부에 $\nabla^2 \phi \ne 0$ 이므로 앞의 논증은 허용되지 않는다. 
-
-### 표면 적분에 의한 정전기력 {#sec-ED_ME_electrostatic_forces_from_surface_integrals}
-
-정전기적 상황에서 하전입자의 운동을 살펴보자. $V_a$ 라는 부피의 표면을 $\partial V_a$ 라고 하자. $\bf{B}=0$ 이므로 @eq-ED_electromagnetic_momentum 로부터 $\bf{P}_\text{em}=\bf{0}$ 이며 따라서 @eq-ED_momentum_conservation_in_electromagnetic_field 에서 하전입자의 운동량 $\bf{p}_a = \bf{P}_\text{mech}$ 이므로
-
-$$
-\left(\dfrac{d\bf{p}_a}{dt}\right)_i =  -\oint_{\partial V_a} T_{ij}\hat{n}_j\,da.
-$$ {#eq-ED_EM_eq_of_motion_of_charged_particle_in_electrostatic_situation_0}
-
-위 식은 비상대론적 상황을 가정하지 않았으며(즉 상대론적인 상황에서도 성립하며), 비상대론덕인 경우에는 다음과 같이 쓸 수 있다.
-
-$$
-\left(F_a \right)_i =  -\oint_{\partial V_a} T_{ij}\hat{n}_j\,da.
-$${#eq-ED_EM_eq_of_motion_of_charged_particle_in_electrostatic_situation_1}
-
-멕스웰 스트레스 텐서(@eq-ED_definitino_of_maxwell_stress_tensor) $T_{ij}$ 는 정전기적 상황에서
-
-$$
-T_{ij} = -\epsilon_0\left(E_i E_j -\dfrac{1}{2}\delta_{ij}E^2 \right) = -\epsilon_0 \left(\partial_i\phi \partial_j \phi -\dfrac{1}{2}\delta_{ij}\partial_k \phi \,\partial_k \phi\right)
-$$ {#eq-ED_EM_electrostatic_stress_tensor}
-
-이며, 이로부터
-
-$$
-\dfrac{d\bf{p}_a}{dt} = \epsilon_0 \oint_{\partial V_a} \left[(\bf{E\cdot}\hat{\bf{n}})\bf{E} - \dfrac{1}{2}E^2 \hat{\bf{n}} \right]\,da.
-$$
-
-</br>
-
-## 정자기학 
-
-### 정자기 상황 {#sec-ED_ME_magnetostatics}
-
-시간에 대해 변하지 않는 자기장만 존재하는 경우의 멕스웰 방정식은 다음과 같다.
-
-$$
-\div \bf{B}=\bf{0},\qquad \curl \bf{B} = \mu_0 \bf{j}.
-$$ {#eq-ED_ME_maxwell_equations_in_magnetostatics}
-
-위 식의 두번째 식에 $\div$ 를 취하면
-
-$$
-\div \bf{j}=0.
-$$ {#eq-ED_ME_divergence_of_current_density_in_magnetostatics}
-
-### 무한한 직선 도선의 자기장 {#sec-ED_ME_magnetic_field_of_infinit_straight_wire}
-
-#### **무한한 직선 도선의 자기장**
-
-::: {.column-margin}
-![원통좌표계에서 표현된 무한히 긴 직선 도선](figures/maxwell_equations/current_along_wire/current_along_wire.png){#fig-ED_ME_infinite_straight_wire width=200}
-:::
-
-무한히 긴 직선 도선에서 전류가 $+z$ 방향으로 흐르는 상황에서의 자기장을 구해보자(@fig-ED_ME_infinite_straight_wire). $(r,\,\varphi,\,z)$ 로 표현되는 원통좌표계를 생각한다. 대칭에 의해 자기장은 $r$ 에만 의존한다. 
-
-$$
-\bf{B}(r,\,\varphi,\,z) = B_r(r)\hat{\bf{r}} + B_\varphi (r)\hat{\bf{\varphi}} + B_z (r)\hat{\bf{z}}
-$$ {#eq-ED_ME_magnetic_field_in_cynlindrical_coordinate}
-
-원통좌표계에서 $\curl \bf{B}=\bf{0}$ 와 $\div \bf{B}=0$ 을 이용하면 (@eq-ED_MT_differentials_for_cylindrical_coordinates ).
-
-$$
-\begin{aligned}
-0 = \curl \bf{B} &= -r\dfrac{\partial (rB_\varphi)}{\partial r}\hat{\bf{\varphi}} + \dfrac{\partial B_z}{\partial r}\hat{\bf{z}},\\[0.3em]
-0 = \div \bf{B} &= \dfrac{1}{r}\dfrac{\partial (r B_r)}{\partial r}.
+B_i &= \dfrac{\mu_0}{4\pi} \int \varepsilon_{ijk} \dfrac{\partial}{\partial x_j}\left(\dfrac{j_k(\rr')}{\|\rr-\rr'\|}\right)\,d\mathcal{V}' = \dfrac{\mu_0}{4\pi} \int \varepsilon_{ijk} \dfrac{j_k(\rr') (-r_j - r'_j) }{\|\rr-\rr'\|^3}\,d\mathcal{V}' \\[0.3em]
+ &=  \dfrac{\mu_0}{4\pi} \int \dfrac{[\bf{j}(\rr') \times (\rr - \rr')]_i}{\|\rr-\rr'\|^3}\,d\mathcal{V}'.
 \end{aligned}
 $$
 
-이로부터,
 
-$$
-B_r = \dfrac{a}{r},\quad B_\varphi = \dfrac{b}{r},\quad B_z = c.
-$$
-
-여기서 $a,\,b,\,c$ 는 상수이다. 그런데 $B(r \to \infty)=0$ 인 경계조건을 생각하면 $B_z=0$. 
-
-이저 도선을 중심으로 반지름이 $r$ 인 무한히 긴 실린더를 생각하자. $\div \bf{B}=0$ 으로부터
-
-$$
-0 = \int \div\bf{B}\,d\mathcal{V} \sim  \oint_\text{cylinder surface} B_r da \sim 2\pi a B_r(r)
-$$
-
-이므로 $B_r = 0$. 우리는 $\bf{B} = (b/r) \hat{\bf{\varphi}}$ 를 얻었다. 이제 @fig-ED_ME_infinite_straight_wire 의 반시계 방향 경로 $\mathcal{C}$ 를 선택하여 @eq-ED_maxwell_eq_4_1 을 적용하면
-
-$$
-\bf{B}(\bf{r})= \dfrac{\mu_0 I}{2\pi r}\hat{\bf{\varphi}}.
-$$ {#eq-ED_ME_magnetic_field_by_infinite_straight_current}
-
-#### **대칭을 통한 고찰**
-
-::: {.column-margin}
-![패리티와 그에 따른 $180^\circ$ 회전을 이용한 기하학에 기반한 논증을 위한 그림. $P'=\Pi P$, $P''= R_yP'$.](figures/maxwell_equations/field_symmetry/field_symmetry.png){#fig-ED_ME_infinite_straight_wire_1 width=200}
 :::
-
-무한한 직선 도선의 경우 $B_z$ 와 $B_r$ 가 사라지는 것은 대칭에 기반하여도 이해 할 수 있다. 우리는 앞서 $\Pi \bf{j}(\bf{r}) = −\bf{j}(\bf{r})$ 임을 보았다. 우리의 경우 $\bf{j} = j\delta^{(2)}(x,y)\hat{\bf{z}}$ 이므로 $\Pi\bf{j} = - j\delta^{(2)}(x,y)\hat{\bf{z}} = -\bf{j}$ 이다. 여기에 그러나 우리는 이를 $y$ 와 $z$ 축을 중심으로한 $180^\circ$ 회전 연산 $R_y$, $R_z$ 를 도입하면 $R_z R_y \Pi \bf{j} = \bf{j}$ 이다. 
-
-$$
-R_zR_y\Pi (x,\,y,\,z) = (-x,\,y,\,z)
-$$
-
-임을 생각하자. 이를 위해 일반성을 잃지 않고 $P=(x=0,\,y,\,z)$ 를 선택하여 $P$ 에서의 자기장이 어떻게 변환하는지 알아보자. $R_zR_y\Pi P = P$ 이지만 $\Pi \bf{B}(t,\,\bf{r}) = \bf{B}(t,\,\bf{r})$ 를 이용하고 @fig-ED_ME_infinite_straight_wire_1 을 보자. 그렇다면 원통좌표계에서
-
-
-$$
-R_zR_y \Pi\bf{B}(P) = -B_r\hat{\bf{r}} + B_\varphi \hat{\bf{\varphi}} - B_z \hat{\bf{z}}
-$$
-
-임을 알 수 있다. 이로부터 $B_r = -B_r = 0,\, B_z = - B_z = 0$ 이므로 $\bf{B}=B_\varphi \hat{\bf{\varphi}}$. 놀랍게도 앞서 방정식을 풀 때 필요했던 $B(r \to \infty) = 0$ 경계조건을 사용하지 않고도 $B_z=0$ 임을 확인 할 수 있다.
