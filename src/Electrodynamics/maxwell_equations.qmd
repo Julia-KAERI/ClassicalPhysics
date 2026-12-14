@@ -641,7 +641,7 @@ $$
  \oint_{\mathcal{S}} (\phi_3 \bf{E}_3)\bf{\cdot}d\bf{a} = \phi_3 \oint_{\mathcal{S}} \bf{E}_3\bf{\cdot}d\bf{a} = 0
 $$
 
-이며 따라서 $\bf{E}_3=\bf{0}$ 이다. 즉 전기장은 유일하게 정해진다. $\square$
+이며 따라서 $\bf{E}_3=\bf{0}$ 이다. 즉 전기장은 유일하게 정해진다. 
 
 :::
 
