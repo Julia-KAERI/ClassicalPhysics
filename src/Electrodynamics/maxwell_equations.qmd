@@ -516,7 +516,9 @@ $$ {#eq-ED_ME_transform_of_magnetic_field_of_infinite_straight_current}
 
 ### 정적 전류 밀도에 의한 자기장 {#sec-ED_ME_magnetic_field_of_a_static_current_density}
 
-공간적으러 국소화 되어 있으며 시간에 대해 독립적인 전류 밀도 $\bf{j}=\bf{j}(\bf{r})$ 을 생각하자. 그리고 전하 밀도 $\rho=0$ 으로 놓자. 그렇다면 @eq-ED_charge_conservation_law 으로부터 $\div \bf{j}=0$ 이다. 이 경우 쿨롱 게이지(@eq-ED_vector_potential_under_coulomb_gauge) 조건을 사용하는 것이 편하다. 그렇다면 
+#### **국소화된 정적 전류 밀도에 의한 벡터포텐셜과 자기장**
+
+공간적으로 국소화 되어 있으며 시간에 대해 독립적인 전류 밀도 $\bf{j}=\bf{j}(\bf{r})$ 을 생각하자. 그리고 전하 밀도 $\rho=0$ 으로 놓자. 그렇다면 @eq-ED_charge_conservation_law 으로부터 $\div \bf{j}=0$ 이다. 이 경우 쿨롱 게이지(@eq-ED_vector_potential_under_coulomb_gauge) 조건을 사용하는 것이 편하다. 그렇다면 
 
 $$
 \nabla^2 \bf{A} = -\mu_0 \bf{j}
@@ -528,12 +530,69 @@ $$
 \bf{A}(\rr) = \dfrac{\mu_0}{4\pi}\int \dfrac{\bf{j}(\rr')}{\|\rr - \rr'\|}\,d\mathcal{V}'.
 $$ {#eq-ED_ME_vector_potential_for_localized_current_density_and_coulomb_gauge}
 
-$\bf{B}=\curl \bf{A}$ 이므로, 자기장은 다음과 같다.
+$\bf{B}=\curl \bf{A}$ 이므로, 자기장은 다음과 같다(@exr-ED_ME_magnetic_field_for_localized_current_density_and_coulomb_gauge).
 
 $$
 \bf{B}(\rr) =  \dfrac{\mu_0}{4\pi}\int \dfrac{\bf{j}(\rr') \times (\rr-\rr')}{\|\rr - \rr'\|^3}\,d\mathcal{V}'.
 $${#eq-ED_ME_magnetic_field_for_localized_current_density_and_coulomb_gauge}
 
+닫힌 회로를 도는 얇은 도선을 흐르는 전류에 의한 벡터포텐셜과 자기장을 구해보자. 회로의 경로 $\mathcal{C}$ 에서 점선을 $d\bf{l}$ 라고 하자(@fig-ED_ME_closed_current). 그렇다면 @eq-ED_ME_vector_potential_for_localized_current_density_and_coulomb_gauge 의 $\bf{j}(\bf{r}')\,d\mathcal{V}' = Id\bf{l}'$ 이 되며, 이로부터 벡터포텐셜과 자기장은 다음과 같다.
+
+::: {.column-margin}
+![$d\bf{l}$ 과 $\bf{r}_\perp$ 를 설명하는 그림](figures/maxwell_equations/closed_current/closed_current.png){#fig-ED_ME_closed_current width=200}
+:::
+
+$$
+\bf{A}(\bf{r}) = \dfrac{\mu_0 I}{4\pi} \oint_C \dfrac{d\bf{l}}{\|\bf{r}-\bf{l}\|},
+$$ {#eq-ED_ME_vector_potential_for_localized_current_density_and_coulomb_gauge_1}
+
+$$
+\bf{B}(\bf{r}) = \dfrac{\mu_0 I}{4\pi} \oint_C \dfrac{d\bf{l} \times [\bf{r}-\bf{l}]}{\|\bf{r}-\bf{l}\|^3}
+$${#eq-ED_ME_magnetic_field_for_localized_current_density_and_coulomb_gauge_1}
+
+이며 특히 @eq-ED_ME_magnetic_field_for_localized_current_density_and_coulomb_gauge_1 를 **비오-사바르 법칙 (Biot-Savart law)** 라고 한다.
+
+#### **평행한 두 도선 사이의 힘**
+
+ $d$ 만큼 떨어진 평행한 두 직선 도선 사이의 힘을 계산해 보자. 두 도선은 $+z$ 방향으로 전류 $I_1,\,I_2$ 가 흐른다고 하자. 자기장에 의한 로런츠 힘은 $q\bf{v}\times \bf{B}$ 이며 2번 도선에 의해 1번 도선의 전하가 받는 힘 $\bf{F}_{1q}$ 는
+
+$$
+\bf{F}_{1q}= \dfrac{q\mu_0 I_2}{2\pi d}(\bf{v}\times \hat{\bf{\varphi}})
+$$
+
+1번 도선의 $d\bf{l}$ 만큼의 미소 길이에 포함된 총 전하의 개수는 전하의 단위 길이당 개수를 $n_q$ 라고 할 때 $d\bf{l}$ 만큼의 길이에서 받는 힘 $d\bf{F}_1$ 은
+
+$$
+d\bf{F}_1 = \dfrac{qn_qv\mu_i I_2}{2\pi d} dl(\hat{\bf{z}}\times \hat{\bf{\varphi}})
+$$
+
+이다. 여기서 $qn_q v = I_1$ 이며, $\hat{\bf{z}}\times \hat{\bf{\varphi}} = -\hat{\bf{r}}$ 이므로 1번 도선이 단위 길이당 받는 힘 $\bf{F}_1/dl$ 은 
+
+$$
+\dfrac{d\bf{F}_1}{dl} = - \dfrac{\mu_0}{2\pi} \dfrac{I_1I_2}{d}\hat{\bf{r}}. 
+$$ {#eq-ED_ME_force_per_length_by_two_long_current_wires}
+
+#### **정적인 전하 분포 사이의 힘**
+
+앞서 다룬 것을 일반화하여 두 전류 밀도 $\bf{j}_1(\rr)$ 과 $\bf{j}(\rr)$ 사이의 힘을 생각해보자. 역시 전하 분포 $\rho_1=\rho_2=0$ 이다. 로런츠 힘으로부터 전류 분포 $1$ 이 받는 힘 $\bf{F}_1$ 은 $\bf{j}_2$ 에 의한 자기장 $\bf{B}_2$ 에 대해
+
+$$
+\bf{F}_1 = \int \bf{j}_1(\rr)\times \bf{B}_2(\rr)\, d\mathcal{V}.
+$$ {#eq-ED_ME_force_between_two_current_density_1}
+
+이며
+
+$$
+\bf{B}_2(\rr) =\dfrac{\mu_0}{4\pi} \int \dfrac{\bf{j}_2(\rr') \times (\rr - \rr')}{\|\rr-\rr'\|^3}\,d\mathcal{V}'
+$${#eq-ED_ME_force_between_two_current_density_2}
+
+이다. 이로부터
+
+$$
+\bf{F}_1 = - \dfrac{\mu_0}{4\pi} \iint \bf{j}_1(\rr)\bf{\cdot}\bf{j}_2(\rr')  \dfrac{ (\rr - \rr')}{\|\rr-\rr'\|^3}\,d\mathcal{V}\,d\mathcal{V}'
+$$ {#eq-ED_ME_force_between_two_current_density_3}
+
+임을 알 수 있다(@exr-ED_ME_force_between_two_current_density).
 
 ## 연습문제 {.unnumbered}
 
@@ -666,5 +725,44 @@ B_i &= \dfrac{\mu_0}{4\pi} \int \varepsilon_{ijk} \dfrac{\partial}{\partial x_j}
 \end{aligned}
 $$
 
+:::
+
+</br><div class="border" style="background-color:#F0FFFF  ;padding:5px;">
+
+::: {#exr-ED_ME_force_between_two_current_density}
+
+#### 국소적인두 전류 밀도에 의한 힘
+
+정적이며 국소적인 두 전류 밀도 $\bf{j}_1,\, \bf{j}_2$ 에 대해 @eq-ED_ME_force_between_two_current_density_1, @eq-ED_ME_force_between_two_current_density_2 로부터 @eq-ED_ME_force_between_two_current_density_3 을 구하라. 이 때 전하 밀도는 모든 곳에서 $0$ 임을 가정한다.
+:::
+</div>
+
+::: {.solution}
+
+@eq-ED_ME_force_between_two_current_density_1, @eq-ED_ME_force_between_two_current_density_2 로부터 
+$$
+\bf{F}_1 = \dfrac{\mu_0}{4\pi}\iint \bf{j}_1(\rr)\times \dfrac{\bf{j}_2(\rr') \times (\rr - \rr')}{\|\rr-\rr'\|^3}\,d\mathcal{V}'\, d\mathcal{V}
+$${#eq-exr-ED_ME_force_between_two_current_density_1}
+
+벡터 항등식 $\bf{A}\times (\bf{B} \times \bf{C}) = \bf{B}(\bf{A\cdot C}) - \bf{C}(\bf{A\cdot B})$ 로부터
+
+$$
+\dfrac{\bf{j}_1(\rr)\times (\bf{j}_2(\rr') \times (\rr - \rr'))}{\|\rr-\rr'\|^3} = \dfrac{\bf{j}_2(\rr')[\bf{j}_1(\rr)\bf{\cdot}(\rr-\rr')] - (\rr-\rr')[\bf{j}_1(\rr)\bf{\cdot j}_2 (\rr')]}{\|\rr-\rr'\|^3}
+$$ {#eq-exr-ED_ME_force_between_two_current_density_2}
+
+여기서
+
+$$
+\begin{aligned}
+\int \dfrac{\bf{j}_1(\rr)\bf{\cdot}(\rr - \rr')}{|\rr-\rr'\|^3}\,d\mathcal{V} &= - \int \bf{j}_1(\rr)\bf{\cdot}\nabla \left(\dfrac{1}{\|\rr - \rr'\|}\right)\,d\mathcal{V} \\[0.3em]
+&= - \int\nabla \left(\dfrac{\bf{j}_1(\rr)}{\|\rr - \rr'\|}\right)\,d\mathcal{V} + \int \dfrac{\nabla \bf{\cdot j}_1(\rr)}{\|\rr-\rr'\|}\,d\mathcal{V}
+\end{aligned}
+$$
+
+전류밀도가 국소화 되어 있으므로 $\bf{j}_1$ 을 포함하는 충분히 큰 부피에 대해 첫번째 적분은 $0$, 그리고 $\div \bf{j}_1=0$ 이므로 두번째 적분도 $0$. 따라서 @eq-exr-ED_ME_force_between_two_current_density_1 은
+
+$$
+\bf{F}_1 = - \dfrac{\mu_0}{4\pi} \iint \bf{j}_1(\rr)\bf{\cdot j}_2(\rr')\dfrac{\rr-\rr'}{\|\rr-\rr'\|^3}\,d\mathcal{V}\, d\mathcal{V}'.
+$$
 
 :::
