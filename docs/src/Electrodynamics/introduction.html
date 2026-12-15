@@ -494,7 +494,7 @@ e = 1.60217657 \times 10^{−19} \text{ C}
 <p>전하의 경우와 마찬가지로 점전하가 속도 <span class="math inline">\(\boldsymbol{v}\)</span> 로 움직일 경우 전류밀도는 <span class="math inline">\(\boldsymbol{j} = \rho\,\delta(\boldsymbol{x}-\boldsymbol{r}(t))\boldsymbol{v}\)</span> 이다.</p>
 <p>많은 경우 특정 표면 <span class="math inline">\(S\)</span> 에 대해 이 표면을 통과하는 전하의 흐름이 중요하다. 이 값을 <strong>전류 (electric current)</strong> 라고 하며 관례적으로 <span class="math inline">\(I\)</span> 로 표기하고 아래와 같이 정의된다.</p>
 <p><span id="eq-ED_definition_of_electric_current"><span class="math display">\[
-I := \int_S \boldsymbol{j \cdot} d\boldsymbol{a}.
+I := \int_S \boldsymbol{j \cdot} d\boldsymbol{\mathcal{S}}.
 \tag{13.2}\]</span></span></p>
 <p><span class="math inline">\(q\)</span> 의 전하를 가진 입자가 <span class="math inline">\(S\)</span> 의 표면을 단위면적당 <span class="math inline">\(n\)</span> 개가 <span class="math inline">\(\boldsymbol{v}\)</span> 의 속도로 통과한다고 하자. 그렇다면 <span class="math inline">\(\boldsymbol{j}=nq\boldsymbol{v}\)</span> 이고 <span class="math inline">\(I = nqvS\)</span> 이다.</p>
 <p><br></p>
@@ -572,17 +572,17 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 <h4 class="anchored" data-anchor-id="멕스웰-방정식의-적분"><strong>멕스웰 방정식의 적분</strong></h4>
 <p>부피 <span class="math inline">\(V\)</span> 의 표면 <span class="math inline">\(S\)</span> 가 매끄러운 닫힌 곡면일 때 <a href="#eq-ED_maxwell_eq_1" class="quarto-xref">식&nbsp;<span>13.5</span></a> 의 적분은 다음과 같다.</p>
 <p><span id="eq-ED_maxwell_eq_1_1"><span class="math display">\[
-\boxed{\Phi_E(t) := \oint_S \boldsymbol{E}(t,\,\boldsymbol{x})\boldsymbol{\cdot }d\boldsymbol{a} = \dfrac{Q_\text{in}(t)}{\epsilon_0}.}
+\boxed{\Phi_E(t) := \oint_S \boldsymbol{E}(t,\,\boldsymbol{x})\boldsymbol{\cdot }d\boldsymbol{\mathcal{S}} = \dfrac{Q_\text{in}(t)}{\epsilon_0}.}
 \tag{13.10}\]</span></span></p>
 <p>여기서 <span class="math inline">\(Q_\text{in} = \int_V\rho(t,\,\boldsymbol{x})\,d\mathcal{V}\)</span> 은 <span class="math inline">\(\mathcal{V}\)</span> 안에 포함된 총 전하이고 <span class="math inline">\(\Phi_E(t)\)</span> 는 <strong>전기선속 (flux of electric field)</strong> 이라고 불린다.</p>
 <p><a href="#eq-ED_maxwell_eq_2" class="quarto-xref">식&nbsp;<span>13.6</span></a> 에 대해 똑같이 하면</p>
 <p><span id="eq-ED_maxwell_eq_2_1"><span class="math display">\[
-\boxed{\Phi_B(t) := \oint_S \boldsymbol{B}(t,\,\boldsymbol{x})\boldsymbol{\cdot }d\boldsymbol{a} = 0.}
+\boxed{\Phi_B(t) := \oint_S \boldsymbol{B}(t,\,\boldsymbol{x})\boldsymbol{\cdot }d\boldsymbol{\mathcal{S}} = 0.}
 \tag{13.11}\]</span></span></p>
 <p>이 대 <span class="math inline">\(\Phi_B(t)\)</span> 를 <strong>자기선속 (flux of magnetic field)</strong> 이라고 부른다.</p>
 <p>이제 공간상의 닫힌 곡선 <span class="math inline">\(\Gamma\)</span> 를 경계로 갖는 평면 <span class="math inline">\(S\)</span> 를 생각하자. <a href="#eq-ED_maxwell_eq_3" class="quarto-xref">식&nbsp;<span>13.7</span></a> 를 적분하면,</p>
 <p><span id="eq-ED_maxwell_eq_3_1"><span class="math display">\[
-\boxed{\oint_\Gamma \boldsymbol{E}(t,\,\boldsymbol{x})\boldsymbol{\cdot}d\boldsymbol{l} = -\int_S\dfrac{\partial \boldsymbol{B}(t,\,\boldsymbol{x})}{\partial t}\boldsymbol{\cdot}\,d\boldsymbol{a} = - \dfrac{d\Phi_B(t)}{dt}. }.
+\boxed{\oint_\Gamma \boldsymbol{E}(t,\,\boldsymbol{x})\boldsymbol{\cdot}d\boldsymbol{l} = -\int_S\dfrac{\partial \boldsymbol{B}(t,\,\boldsymbol{x})}{\partial t}\boldsymbol{\cdot}\,d\boldsymbol{\mathcal{S}} = - \dfrac{d\Phi_B(t)}{dt}. }.
 \tag{13.12}\]</span></span></p>
 <p><a href="#eq-ED_maxwell_eq_4" class="quarto-xref">식&nbsp;<span>13.8</span></a> 에 대해서는 <a href="#eq-ED_definition_of_electric_current" class="quarto-xref">식&nbsp;<span>13.2</span></a> 로 기술된 전류를 이용하여 다음과 같이 쓸 수 있다.</p>
 <p><span id="eq-ED_maxwell_eq_4_1"><span class="math display">\[
@@ -598,7 +598,7 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 \tag{13.14}\]</span></span></p>
 <p>이것을 적분하면</p>
 <p><span class="math display">\[
-\dfrac{dQ_\text{in}}{dt} = - \oint_S \boldsymbol{j\cdot}d\boldsymbol{a}
+\dfrac{dQ_\text{in}}{dt} = - \oint_S \boldsymbol{j\cdot}d\boldsymbol{\mathcal{S}}
 \]</span></p>
 <p>이며 어떤 부피 <span class="math inline">\(V\)</span> 안의 총 전하의 시간에 대한 변화량은 <span class="math inline">\(S\)</span> 의 표면 <span class="math inline">\(\mathcal{S}=\partial V\)</span> 을 빠져나가는 전류의 선속과 같다는 것을 알 수 있다.</p>
 <p><br></p>
@@ -641,7 +641,7 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 \tag{13.18}\]</span></span></p>
 <p>이 식을 닫힌 곡면 <span class="math inline">\(\mathcal{S}\)</span> 의 내부 부피 <span class="math inline">\(V\)</span> 에서 적분하면</p>
 <p><span id="eq-ED_energy_density_and_poynting_vector_4"><span class="math display">\[
-\dfrac{d}{dt}\int_V \left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right]\,d\mathcal{V} + \int_V \boldsymbol{E\cdot j}\,d\mathcal{V} = -\oint_S \boldsymbol{S\cdot}\,d\boldsymbol{a}.
+\dfrac{d}{dt}\int_V \left[\dfrac{\epsilon_0 E^2 + \mu_0^{-1}B^2}{2}\right]\,d\mathcal{V} + \int_V \boldsymbol{E\cdot j}\,d\mathcal{V} = -\oint_S \boldsymbol{S\cdot}\,d\boldsymbol{\mathcal{S}}.
 \tag{13.19}\]</span></span></p>
 <p>전하 보존 법칙과 비교해 보면 위 식은 일종의 보존법칙처럼 보인다. 우선 <span class="math inline">\(\boldsymbol{j}\)</span> 가 포함된 적분을 비 상대론적인 상황에서 살펴보자. 유한개의 전하가 부피 <span class="math inline">\(V\)</span> 에 있을 때 <span class="math inline">\(\boldsymbol{j}= \sum_a q_a\boldsymbol{v}_a\delta (\boldsymbol{x}-\boldsymbol{r}_a(t))\)</span> 이며</p>
 <p><span class="math display">\[
@@ -660,7 +660,7 @@ c^2 = \dfrac{1}{\epsilon_0 \mu_0}.
 \tag{13.22}\]</span></span></p>
 <p>그렇다면 <a href="#eq-ED_energy_density_and_poynting_vector_4" class="quarto-xref">식&nbsp;<span>13.19</span></a> 는 다음과 같이 쓸 수 있다.</p>
 <p><span id="eq-ED_gloval_energy_conservation_in_electromagnetic_field"><span class="math display">\[
-\dfrac{d\mathcal{E}_\text{em}}{dt} + \dfrac{d\mathcal{E}_\text{kin}}{dt} = -\oint_S \boldsymbol{S\cdot }d\boldsymbol{a}.
+\dfrac{d\mathcal{E}_\text{em}}{dt} + \dfrac{d\mathcal{E}_\text{kin}}{dt} = -\oint_S \boldsymbol{S\cdot }d\boldsymbol{\mathcal{S}}.
 \tag{13.23}\]</span></span></p>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -700,7 +700,7 @@ q_a\boldsymbol{v}_a \boldsymbol{\cdot E}(t,\,\boldsymbol{r}_a(t)) &amp;= \boldsy
 \]</span></p>
 <p>이제 부피 <span class="math inline">\(V\)</span> 안의 하전입자의 상대론적 총 에너지를 <span class="math inline">\(\mathcal{E}_\text{rel} = \sum_a \mathcal{E}_a\)</span> 라고 하자. 그렇다면,</p>
 <p><span id="eq-ED_gloval_energy_conservation_in_electromagnetic_field_in_relativity"><span class="math display">\[
-\dfrac{d}{dt}(\mathcal{E}_\text{em}+ \mathcal{E}_\text{rel}) = - \oint_{\partial V} \boldsymbol{S\cdot}d\boldsymbol{a}.
+\dfrac{d}{dt}(\mathcal{E}_\text{em}+ \mathcal{E}_\text{rel}) = - \oint_{\partial V} \boldsymbol{S\cdot}d\boldsymbol{\mathcal{S}}.
 \tag{13.25}\]</span></span></p>
 </section>
 </section>
@@ -765,7 +765,7 @@ T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{
 \tag{13.30}\]</span></span></p>
 <p>로런츠 힘과 비교해 보면 위 식의 차원이 단위 부피당 운동량이란 것을 알 수 있다. 위 식을 닫힌 표면 <span class="math inline">\(S\)</span> 에 의해 정해지는 부피 <span class="math inline">\(V\)</span> 에 대해 적분하면</p>
 <p><span id="eq-ED_momentum_and_momentum_flux_4"><span class="math display">\[
-\dfrac{d}{dt}\int_V g_i(t,\,\boldsymbol{x})\,d\mathcal{V} = - \int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})_i\,d\mathcal{V} - \oint_S T_{ij}\hat{n}_{j}\,da
+\dfrac{d}{dt}\int_V g_i(t,\,\boldsymbol{x})\,d\mathcal{V} = - \int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})_i\,d\mathcal{V} - \oint_S T_{ij}\hat{n}_{j}\,d\mathcal{S}
 \tag{13.31}\]</span></span></p>
 <p>이다. 우리는 <span class="math inline">\(\int_V (\rho \boldsymbol{E}+\boldsymbol{j}\times \boldsymbol{B})\,d\mathcal{V}\)</span> 가 전하에 가해지는 역학적 힘-로런츠 힘-이라는 것을 안다. 그렇다면 역학적 운동량의 시간에 대한 변화를 다음과 같이 쓸 수 있다.</p>
 <p><span id="eq-ED_mechanical_momentum_in_electromagnetic_field"><span class="math display">\[
@@ -777,7 +777,7 @@ T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{
 \tag{13.33}\]</span></span></p>
 <p>이며,</p>
 <p><span id="eq-ED_momentum_conservation_in_electromagnetic_field"><span class="math display">\[
-\boxed{\dfrac{d}{dt}\left(\boldsymbol{P}_\text{em}+ \boldsymbol{P}_\text{mech}\right) = -\oint_S \boldsymbol{\mathsf{T}\cdot}d\boldsymbol{a}.}
+\boxed{\dfrac{d}{dt}\left(\boldsymbol{P}_\text{em}+ \boldsymbol{P}_\text{mech}\right) = -\oint_S \boldsymbol{\mathsf{T}\cdot}d\boldsymbol{\mathcal{S}}.}
 \tag{13.34}\]</span></span></p>
 <div class="border" style="background-color:#F2F4F4  ;padding:5px;">
 <div id="exm-ED_stress_tensor_for_two_charge" class="theorem example">
@@ -792,7 +792,7 @@ T_{ij} = \epsilon_0\left(\dfrac{1}{2}E^2\delta_{ij} - E_iE_j\right) + \dfrac{1}{
 </figcaption>
 </figure>
 </div>
-<p>위의 그림과 같이 <span class="math inline">\(z&lt;0\)</span> 인 부분을 차지하는 반구를 생각하자. 그리고 반구의 반지름 <span class="math inline">\(r\)</span> 을 <span class="math inline">\(r\to \infty\)</span> 에서 생각할 것이다. <a href="#eq-ED_momentum_conservation_in_electromagnetic_field" class="quarto-xref">식&nbsp;<span>13.34</span></a> 에서 <span class="math inline">\(\boldsymbol{P}_\text{mech}\)</span> <span class="math inline">\(= \boldsymbol{F}\)</span> 반구의 휘어진 면에서의 전기장은 <span class="math inline">\(r\)</span> 이 매우 클 때 <span class="math inline">\(1/r^2\)</span> 에 비례하며, 따라서 스트레스 텐서는 대략 <span class="math inline">\(1/r^4\)</span> 에 비례한다. 그러나 반구의 휘어진 표면에서의 적분은 <span class="math inline">\(\int (1/r'^4) r'^2\,d\Omega' \sim 1/r^2 \to 0\)</span> 이므로 우리는 <span class="math inline">\(xy\)</span> 평면에 대해서만 적분하면 된다. 그렇다면 <span class="math inline">\(\boldsymbol{n}= \hat{z}\)</span> 이며 <a href="#eq-ED_momentum_conservation_in_electromagnetic_field" class="quarto-xref">식&nbsp;<span>13.34</span></a> 의 <span class="math inline">\(\boldsymbol{T\cdot}d\boldsymbol{a}\)</span> 가운데 nontrivial 한 부분은 <span class="math inline">\(T_{13},\,T_{23},\,T_{33}\)</span> 뿐이다.</p>
+<p>위의 그림과 같이 <span class="math inline">\(z&lt;0\)</span> 인 부분을 차지하는 반구를 생각하자. 그리고 반구의 반지름 <span class="math inline">\(r\)</span> 을 <span class="math inline">\(r\to \infty\)</span> 에서 생각할 것이다. <a href="#eq-ED_momentum_conservation_in_electromagnetic_field" class="quarto-xref">식&nbsp;<span>13.34</span></a> 에서 <span class="math inline">\(\boldsymbol{P}_\text{mech}\)</span> <span class="math inline">\(= \boldsymbol{F}\)</span> 반구의 휘어진 면에서의 전기장은 <span class="math inline">\(r\)</span> 이 매우 클 때 <span class="math inline">\(1/r^2\)</span> 에 비례하며, 따라서 스트레스 텐서는 대략 <span class="math inline">\(1/r^4\)</span> 에 비례한다. 그러나 반구의 휘어진 표면에서의 적분은 <span class="math inline">\(\int (1/r'^4) r'^2\,d\Omega' \sim 1/r^2 \to 0\)</span> 이므로 우리는 <span class="math inline">\(xy\)</span> 평면에 대해서만 적분하면 된다. 그렇다면 <span class="math inline">\(\boldsymbol{n}= \hat{z}\)</span> 이며 <a href="#eq-ED_momentum_conservation_in_electromagnetic_field" class="quarto-xref">식&nbsp;<span>13.34</span></a> 의 <span class="math inline">\(\boldsymbol{T\cdot}d\boldsymbol{\mathcal{S}}\)</span> 가운데 nontrivial 한 부분은 <span class="math inline">\(T_{13},\,T_{23},\,T_{33}\)</span> 뿐이다.</p>
 <p><span class="math inline">\(xy\)</span> 평면상의 점 <span class="math inline">\(P\)</span> 에서 두 전하에 의한 전기장 은 항상 <span class="math inline">\(xy\)</span> 평면상에 위치한다. 따라서 <span class="math inline">\(E_3=0\)</span> 이므로 <span class="math inline">\(T_{ij}\)</span> 가운데 <span class="math inline">\(0\)</span> 이 아닌 것은 <span class="math inline">\(T_{33}\)</span> 만 남는다. 그리고</p>
 <p><span class="math display">\[
 T_{33} = \dfrac{\epsilon_0}{2}E^2
@@ -803,12 +803,12 @@ E (P) = 2 \times \dfrac{q}{4\pi\epsilon_0 d^2}\cos^2\theta \sin\theta.
 \]</span></p>
 <p>여기서 <span class="math inline">\(r=d\sin\theta\)</span> 이므로</p>
 <p><span class="math display">\[
-da = r \,dr d\varphi = \dfrac{d^2\sin\theta}{\cos^3 \theta}d\theta d\varphi
+d\mathcal{S} = r \,dr d\varphi = \dfrac{d^2\sin\theta}{\cos^3 \theta}d\theta d\varphi
 \]</span></p>
 <p>이다. 이로부터</p>
 <p><span class="math display">\[
 \begin{aligned}
-\boldsymbol{F} &amp;= \dfrac{d\boldsymbol{P}_\text{mech}}{dt} = - \dfrac{\epsilon_0}{2}\int E^2 \,da \hat{\boldsymbol{z}}\\[0.3em]
+\boldsymbol{F} &amp;= \dfrac{d\boldsymbol{P}_\text{mech}}{dt} = - \dfrac{\epsilon_0}{2}\int E^2 \,d\mathcal{S} \hat{\boldsymbol{z}}\\[0.3em]
 &amp;= -\dfrac{q^2}{8\pi^2 \epsilon_0 d^2} \int_{0}^{2\pi} \int_{0}^{\pi/2} \left[\cos \theta \sin^3\theta \right]\,d\theta d\varphi \hat{\boldsymbol{z}}\\[0.3em]
 &amp;= - \dfrac{q^2}{4\pi  \epsilon_0 (2d^2)}\hat{\boldsymbol{z}}
 \end{aligned}
@@ -856,7 +856,7 @@ M_{ij} := \varepsilon_{ikl}x_k T_{lj}
 \]</span></p>
 <p>로 정의하면</p>
 <p><span id="eq-ED_angular_momentum_conservation_in_electromagnetic_field"><span class="math display">\[
-\dfrac{d}{dt}(\boldsymbol{L}_\text{em} + \boldsymbol{L}_\text{mech})_i = - \oint_S M_{ij}\hat{n}_j da.
+\dfrac{d}{dt}(\boldsymbol{L}_\text{em} + \boldsymbol{L}_\text{mech})_i = - \oint_S M_{ij}\hat{n}_j d\mathcal{S}.
 \tag{13.38}\]</span></span></p>
 <p><br></p>
 </section>
