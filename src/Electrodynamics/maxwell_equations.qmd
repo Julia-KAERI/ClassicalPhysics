@@ -835,3 +835,6 @@ $$
 
 ### 시간에 따라 변하는 자기장과 렌츠의 법칙 {#sec-ED_ME_lenz_law}
 
+::: {.column-margin}
+![닫힌 루프 $\mathcal{C}$ 를 통과하는 시간따라 변하는 자기장에 의한 유도 전류와 유도 자기장.](figures/maxwell_equations/induced_current/induced_current.png){#fig-ED_ME_induced_current width=300}
+:::

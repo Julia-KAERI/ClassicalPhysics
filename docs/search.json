@@ -1438,7 +1438,7 @@
     "href": "src/Electrodynamics/maxwell_equations.html#전자기-유도",
     "title": "14  멕스웰 방정식의 응용",
     "section": "14.3 전자기 유도",
-    "text": "14.3 전자기 유도\n\n14.3.1 시간에 따라 변하는 자기장과 렌츠의 법칙",
+    "text": "14.3 전자기 유도\n\n14.3.1 시간에 따라 변하는 자기장과 렌츠의 법칙\n\n\n\n\n\n\n\n\n\n\n그림 14.5: 닫힌 루프 \\(\\mathcal{C}\\) 를 통과하는 시간따라 변하는 자기장에 의한 유도 전류와 유도 자기장.",
     "crumbs": [
       "전기자기학",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>멕스웰 방정식의 응용</span>"
