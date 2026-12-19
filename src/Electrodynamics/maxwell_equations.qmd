@@ -847,4 +847,194 @@ $$
 
 ### 움직이는 루프에 대한 전자기 유도 {#sec-ED_ME_induction_on_moving_loop}
 
-이제 닫힌 루프 전선이 자기장에 대해 움직이는 경우를 생각하자. 시간이 지나면서 자기장이 변하는 가장 일반적인 경우를 고려하는 데 별다른 노력이 필요하지 않으므로, 두 효과를 모두 포함한다. 상황은 그림에 묘사되어 있습니다. 4.10에서는 닫힌 와이어를 나타내는 루프 C의 위치를 시각 t와 시각 t+ δt에 표시하고, 각각 C(t)와 C(t+ δt)를 경계로 갖는 두 개의 해당 표면 S(t)와 S(t+ δt)를 나타냅니다. 우리는 루프가 경직된다고 가정할 필요가 없습니다. 루프의 운동은 C(t)의 각 지점에 해당하는 속도 v(t)를 주어 결정됩니다. 그 점의 위치 t+ δtis에 벡터 v(t)δt를 더하여 얻은 시점이며, 그림과 같이 v(t)는 루프의 점에서 점과 점으로 변하도록 허용됩니다(그때 우리는 v[t,x(ℓ)]를 써야 하며, 여기서 ℓ는 루프를 따라 곡선 좌표이며, 식을 참조하십시오). (4.97), 하지만 표기법을 간단하게 유지하겠습니다).
+이제 닫힌 루프 전선이 자기장에 대해 움직이는 경우를 생각하자(@fig-ED_ME_moving_loop). 시간이 지나면서 자기장이 변하는 경우 역시 고려한다. 시간 $t$ 에서의 루프를 $\mathcal{C}(t)$, $t+\delta t$ 에서는 $\mathcal(C)(t+\delta t)$ 라고 하자. 여기서 루프가 소위 강체 운동을 한다고 가정할 이유는 없다. 루프의 운동은 $\mathcal{C}(t)$ 의 각 지점에서의 속도 $\bf{v}(t)$ 로 결정된다. 정확히는 $\bf{v}(t,\, \bf{l})$ 과 같이 표기해야겠지만 일단 간단한 표기법을 유지하자. 그리고 표면의 수직 성분 $\hat{\bf{n}}$ 을 @fig-ED_ME_moving_loop 와 같이 정한다.
+
+::: {.column-margin}
+![시간에 따라 진화하는 폐쇄 루프와 각각 $\mathcal{C}(t)$ 와 $\mathcal{C}(t+ \delta t)$ 를 경계로 갖는 두 표면.](figures/maxwell_equations/moving_loop/mooving_loop.png){#fig-ED_ME_moving_loop width=300}
+:::
+
+자기선속의 변화 $\delta \Phi_B(t)$ 를 $\delta t$ 에 대한 1차 근사까지 표현하면, 
+
+$$
+\begin{aligned}
+\delta \Phi_B(t) &= \int_{S(t+\delta t)} \bf{B}(t+\delta t,\, \bf{r})\bf{\cdot}\,d\bf{\mathcal{S}} -\int_{S(t)} \bf{B}(t,\, \bf{r})\bf{\cdot}\,d\bf{\mathcal{S}}  \\[0.3em]
+&= \int_{S(t+\delta t)} \left[\bf{B}(t+\delta t,\, \bf{r}) -  \bf{B}(t,\, \bf{r})\right]\bf{\cdot}\,d\bf{\mathcal{S}} + \left[\int_{S(t+\delta t)}-\int_{S(t)}\right] \bf{B}(t,\,\bf{r})\bf{\cdot}\,d\bf{S} \\[0.3em]
+&= (\delta t) \int_{S(t)} \dfrac{\partial \bf{B}(t,\,\bf{r})}{\partial t}\bf{\cdot}d\bf{\mathcal{S}} + \left[\int_{S(t+\delta t)}-\int_{S(t)}\right] \bf{B}(t,\,\bf{r})\bf{\cdot}\,d\bf{S} .
+\end{aligned}
+$$ 
+
+위 식에서 두번째 항을 살펴 보자. 우선 @fig-ED_ME_moving_loop 에서 $\mathcal{C}(t)$ 와 $\mathcal{C}(t+\delta t)$ 에 의해 결정되는 면 $S(t),\, S(t+\delta t)$ 가 있으며 두 면의 경계에 의해 결정되는 옆면이 존재한다. 이를 $S_L$ 이라고 하자. 그리고 $S(t),\,S(t+\delta t),\,S_L$ 에 의해 정해지는 부피 $V$ 를 생각하자. $\div \bf{B}=0$ 으로부터
+
+$$
+\begin{aligned}
+0 &= \int_V \div \bf{B}(t,\,\bf{r})\, d\mathcal{V} = \int_{S(t)+S(t+\delta t)+S_L} \bf{B}(t,\,\bf{r})\bf{\cdot} d\bf{S} \\[0.3em]
+&= \int_{S(t+\delta t)} \bf{B}(t,\,\bf{r})\bf{\cdot}\hat{\bf{n}}(t+\delta t)\,d\mathcal{S} - \int_{S(t)} \bf{B}(t,\,\bf{r})\bf{\cdot}\hat{\bf{n}}(t)\,d\mathcal{S} + \int_{S_L} \bf{B}(t,\,\bf{r})\bf{\cdot}d\bf{S} \\[0.3em]
+&=  \left[\int_{S(t+\delta t)}-\int_{S(t)}\right] \bf{B}(t,\,\bf{r})\bf{\cdot}\,d\bf{S} + \int_{S_L} \bf{B}(t,\,\bf{r})\bf{\cdot}d\bf{S}.
+\end{aligned}
+$$
+
+을 얻는다. 그렇다면,
+
+$$
+\delta \Phi_B(t) = (\delta t) \int_{S(t)} \dfrac{\partial \bf{B}(t,\,\bf{r})}{\partial t}\bf{\cdot}d\bf{\mathcal{S}} - \int_{S_L} \bf{B}(t,\,\bf{r})\bf{\cdot}d\bf{S}.
+$$
+
+이다. 여기서 두번째 식을 보자 $S_L$ 에 대한 면적 성분은 @fig-ED_ME_moving_loop 를 통해 $d\bf{\mathcal{S}} = (d\bf{l}\times \bf{v})\delta t$ 임을 알 수 있다. 또한 첫번째 항에 @eq-ED_maxwell_eq_3 을 이용하면
+
+$$
+\delta \Phi_B(t) = - (\delta t)\left[\oint_{\mathcal{C}(t)} \bf{E\cdot}d\bf{l} - \oint_{\mathcal{C}(t)} \bf{B}\bf{\cdot}(d\bf{l}\times \bf{v})\right]
+$$
+
+이다. 이를 통해 시간에 대한 자기 선속의 미분은 다음과 같다는 것을 알 수 있다.
+
+$$
+\dfrac{d\Phi_B(t)}{dt} = -\oint_C (\bf{E} +\bf{v}\times \bf{B})\bf{\cdot}d\bf{l}.
+$$ {#eq-ED_ME_derivative_of_magnetic_flux_to_time}
+
+역사적 이유로 자기 선속의 시간에 대한 미분에 $-1$ 을 곱한것을 **기전력 (electromotive force)** 라고 하고 $\emf$ 로 표기한다. 
+
+$$
+\boxed{\emf := \oint_C (\bf{E} +\bf{v}\times \bf{B})\bf{\cdot}d\bf{l}.}
+$$ {#eq-ED_ME_definition_of_electromotive_force}
+
+적분 안의 항은 단위 전하당 받는 로런츠 힘이므로 기전력은 단위 전하가 닫힌 경로를 한바퀴 돌면서 얻는 일 혹은 에너지를 의미한다.
+
+## 예제들 {#sec-ED_ME_examples}
+
+
+::: {.column-margin}
+![도체 구 껍질 내부의 가우스 면](figures/maxwell_equations/capacitor/capacitor_3d.png){#fig-ED_ME_capacitor_3d width=300}
+
+:::
+
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-ED_ME_parallel_capacitor}
+
+#### **평행판 축전지**
+
+@fig-ED_ME_capacitor_3d 과 같이 놓여진 면적이 $A$ 인 두 금속 판이 각각 $+Q$ 와 $-Q$ 의 전하를 포함한다고 하자. 두 판은 평행하며 거리는 $d\hat{a}$ 만큼 떨어져 있다. 각 판은 면적이 $A$ 인 정사각형이며 $d\ll A$ 임을 가정하자. 그렇다면 각 판에서의 표면전하밀도는 $\pm Q/A$ 이다. 여기서 $\sigma = Q/A$ 라고 하자. 가우스의 법칙에 의해 두 판 사이의 전기장 $\bf{E}$ 은
+
+$$
+\bf{E}= \dfrac{\sigma}{\epsilon_0}\hat{\bf{z}}
+$$
+
+로 일정하다. $E=\|\bf{E}\|$ 라고 하자. 정전포텐셜 $\phi$ 는 상수 $\phi_0$ 에 대해
+
+$$
+\phi(z) = -Ez + \phi_0
+$$
+
+이다. 두 판에서의 포텐셜의 차이를 $V$ 라고 하면 $V=Ed$ 이다. 축전지의 **용량 (capacitance)** $C$ 를 아래와 같이 정의하자.
+
+$$
+C:=\dfrac{Q}{V}
+$$
+
+그렇다면 
+
+$$
+C=\dfrac{Q}{V}= \dfrac{\sigma A}{Ed} = \dfrac{A\epsilon_0}{d}
+$$
+
+로 축전지의 기하학적인 형태에 의해 정해지는 값이다. 즉 축전지의 기하학적인 형태에 의해 $C$ 가 정해지며 이 $C$ 값에 대해 양쪽에 $V$ 의 전위차를 가하면 $Q=CV$ 의 전하가 한쪽에 $-Q$ 의 전하가 반대쪽에 모이게 된다.
+
+
+:::
+
+</div>
+
+</br>
+
+::: {.column-margin}
+![같은 중심을 가진 두 구 껍질에 의한 축전지](figures/maxwell_equations/concentric_sphere_capacitor/figure.png){#fig-ED_ME_concentric_sphere_capacitor width=150}
+
+:::
+
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-ED_ME_spherical_capacitor}
+
+#### **같은 중심을 가진 두 구 껍질에 의한 축전지**
+
+@fig-ED_ME_concentric_sphere_capacitor 과 같이 중심이 같은 두 구 껍질로 이루어진 축전지를 생각하자. 두 구 껍질 사이의 전기장은
+
+$$
+\bf{E}_\text{in} = \dfrac{Q}{4\pi\epsilon_0 r^2}\hat{\bf{r}}
+$$
+
+이므로 내부에서의 전위는 아래와 같다.
+
+$$
+\phi_\text{in} = \dfrac{Q}{4\pi\epsilon_0 r}.
+$$
+
+따라서 용량 $C = 4\pi \epsilon_0 \dfrac{r_1r_2}{r_2-r_1}$ 이다.
+
+:::
+
+</div>
+</br>
+
+::: {.column-margin}
+![솔레노이드](figures/maxwell_equations/solenoid/solenoid.png){#fig-ED_MS_solenoid width=200}
+:::
+
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-ED_ME_solenoid}
+
+#### 솔레노이드
+
+@fig-ED_MS_solenoid 와 같이 배치된 솔레노이드를 생각하자. 원통좌표계 $(r,\,\theta,\,z)$ 에서 생각하자. $\pm z$ 양쪽으로 아주 길다고 생각한다. 대칭에 의해 자기장은 $r$ 에만 의존하며 방향은 $\hat{z}$ 이다. 즉 $\bf{B}(\bf{r}) = B(r)\hat{\bf{z}}$ 이다. 초록색으로 표현된 경로 $C_1,\,C_2,\,C_3$ 를 생각하자. 이 가운데 $C_1,\,C_3$ 경로에 대한 적분으로부터
+
+$$
+\int_{C_1}\bf{B}\cdot d\bf{l} = 0,\qquad \int_{C_3} \bf{B}\cdot d\bf{l}=0
+$$
+
+이므로 내부와 외부에서 각각 자기장은 상수이다. 각각 $B_{\text{in}}(r),\, B_{\text{out}}(r)$ 이라고 하자. 
+
+
+$C_2$ 경로에 대한 적분으로부터
+
+$$
+B_\text{in}(r) - B_\text{out}(r) = N\mu_0 I
+$$
+
+을 얻는다. 그런데 $B_\text{out}(r\to\infty) = 0$ 이어야 하므로 외부 자기장은 $0$ 이며 솔레노이드 내부의 자기장은
+
+$$
+\bf{B}_{\text{in}}(r) = N\mu_0 I \hat{\bf{z}}
+$$
+
+이다.
+
+:::
+</div></br>
+
+::: {.column-margin}
+
+![움직이는 회로](figures/maxwell_equations/moving_circuit.png){#fig-ED_ME_moving_wire width=300}
+
+:::
+
+<div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+
+::: {#exm-ED_induced_current_and_lenz_law_by_moving_wire}
+
+#### 자기장속의 움직이는 도선
+
+정적인 자기장에 위의 그림과 같이 직사각형을 이루는 도선이 배치되었으며 한 도선이 위의 그림과 같이 속도 $\bf{v}=-v\hat{\bf{x}}$ 로 움직인다고 하자(@fig-ED_ME_moving_wire). 도선은 $xy$ -평면상에 베치되어 있으며 $\bf{B}=B\hat{\bf{z}}$ 이다. 도선의 $x$ 방향 폭을 $d$ 라고 하면 패러데이의 법칙에 따라
+
+$$
+\emf=vBd
+$$
+
+만큼의 기전력에 의헤 반시계 방향으로 전류가 흐르게 된다. 이것을 로렌츠 힘의 관점에서 보기로 하자. 움직이는 도선의 전하 $q$ 가 받는 로렌츠힘 $\bf{F}_q = q(-v\hat{\bf{x}}\times B\hat{\bf{z}}) = qvB\hat{\bf{y}}$ 이므로 단위 전하가 받는 에너지는 $F_q\cdot d/q = vdB = \emf$ 이다.
+
+이제 회로에 전류가 흐르는 것을 안다. 그런데 이렇게 생긴 전류에 의해 자기장이 발생하며 이 자기장은 움직이는 도선의 닫힌 경로 부분에서 $\hat{\bf{z}}$ 방향으로 $dF/dt$ 를 증가시키게 되며 이는 $-\hat{\bf{y}}$ 방향의 운동을 방해하는 방향으로, 즉 $v$ 를 감소시키도록 작용한다. (렌츠의 법칙)
+
+:::
+</div>
+
+</br>

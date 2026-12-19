@@ -442,6 +442,7 @@ window.Quarto = {
   <li><a href="#sec-ED_ME_lenz_law" id="toc-sec-ED_ME_lenz_law" class="nav-link" data-scroll-target="#sec-ED_ME_lenz_law"><span class="header-section-number">14.3.1</span> 시간에 따라 변하는 자기장과 렌츠의 법칙</a></li>
   <li><a href="#sec-ED_ME_induction_on_moving_loop" id="toc-sec-ED_ME_induction_on_moving_loop" class="nav-link" data-scroll-target="#sec-ED_ME_induction_on_moving_loop"><span class="header-section-number">14.3.2</span> 움직이는 루프에 대한 전자기 유도</a></li>
   </ul></li>
+  <li><a href="#sec-ED_ME_examples" id="toc-sec-ED_ME_examples" class="nav-link" data-scroll-target="#sec-ED_ME_examples"><span class="header-section-number">14.4</span> 예제들</a></li>
   </ul>
 </nav>
     </div>
@@ -1082,12 +1083,174 @@ B_i &amp;= \dfrac{\mu_0}{4\pi} \int \varepsilon_{ijk} \dfrac{\partial}{\partial 
 <p>렌츠의 법칙(Lenz’s law) 에 따라 유도된 자기장은 외부 자기장의 플럭스 변화에 반대되는 방향을 가진다. 이것이 <a href="introduction.html#eq-ED_maxwell_eq_3_1" class="quarto-xref">식&nbsp;<span>13.12</span></a> 에서 어떻게 나오는지 확인하려면. 플럭스 <span class="math inline">\(\Phi_B\)</span> 는 표면 <span class="math inline">\(S\)</span> 의 수직 방향에 대해 정의된다는 점을 기억하자. <a href="#fig-ED_ME_induced_current" class="quarto-xref">그림&nbsp;<span>14.5</span></a> 에서 전선을 경계로 갖는 표면에 대해 <span class="math inline">\(\hat{\boldsymbol{z}}\)</span> 방향을 수직 방향으로 선택하였다. Stokes 정리에 따르면, 이 선택은 <a href="introduction.html#eq-ED_maxwell_eq_3_1" class="quarto-xref">식&nbsp;<span>13.12</span></a> 에서 선 성분 <span class="math inline">\(d\boldsymbol{l}\)</span> 의 방향을 정한다. 즉 <span class="math inline">\(\hat{\boldsymbol{z}}\)</span> 방향을 선택하면 <span class="math inline">\(\mathcal{C}\)</span> 를 따르는 적분은 반시계 방향 적분이다. <span class="math inline">\(\boldsymbol{B}_\text{ext} = B_\text{ext}(t) \hat{\boldsymbol{z}}\)</span> 에 대해 <span class="math inline">\(dB_\text{ext}/dt &gt; 0\)</span> 이라면 <span class="math inline">\(d\Phi_B/dt &gt; 0\)</span> 이며 <a href="introduction.html#eq-ED_maxwell_eq_3_1" class="quarto-xref">식&nbsp;<span>13.12</span></a> 의 오른쪽 변의 <span class="math inline">\(-\)</span> 부호에 의해 <span class="math inline">\(\boldsymbol{E\cdot}d\boldsymbol{l}&lt;0\)</span> 이어야 한다. 즉 유도 전기장은 <a href="#fig-ED_ME_induced_current" class="quarto-xref">그림&nbsp;<span>14.5</span></a> 와 같이 시계방향이다.</p>
 <p>유도 전기장에 의해 전류 밀도 <span class="math inline">\(\boldsymbol{j}\)</span> 가 생성되는데 도체에서는 근사적으로 <span class="math inline">\(\boldsymbol{j} = \sigma \boldsymbol{E}\)</span> 의 관계를 가지며, 따라서 생성되는 <span class="math inline">\(\boldsymbol{j}\)</span> 에 의해 유도자기장 <span class="math inline">\(\boldsymbol{B}_\text{ind}\)</span> 이 발생한다. <a href="#eq-ED_ME_magnetic_field_for_localized_current_density_and_coulomb_gauge_1" class="quarto-xref">식&nbsp;<span>14.32</span></a> 를 보면 유도 자기장은 전류 주위를 회전한다는 것을 알 수 있으며 <span class="math inline">\(\mathcal{C}\)</span> 의 내부에서의 유도자기장의 방향은 <span class="math inline">\(\boldsymbol{B}\)</span> 가 증가하는 방향과 반대 방향이다. 렌츠의 법칙은 유도된 자기장이 외부 자기장의 방향이 아니라 증가 방향에 반대방향으로 생성된다고 말한다는 것을 항상 기억하라.</p>
 </section>
-<section id="sec-ED_ME_induction_on_moving_loop" class="level3" data-number="14.3.2">
+<section id="sec-ED_ME_induction_on_moving_loop" class="level3 page-columns page-full" data-number="14.3.2">
 <h3 data-number="14.3.2" class="anchored" data-anchor-id="sec-ED_ME_induction_on_moving_loop"><span class="header-section-number">14.3.2</span> 움직이는 루프에 대한 전자기 유도</h3>
-<p>이제 닫힌 루프 전선이 자기장에 대해 움직이는 경우를 생각하자. 시간이 지나면서 자기장이 변하는 가장 일반적인 경우를 고려하는 데 별다른 노력이 필요하지 않으므로, 두 효과를 모두 포함한다. 상황은 그림에 묘사되어 있습니다. 4.10에서는 닫힌 와이어를 나타내는 루프 C의 위치를 시각 t와 시각 t+ δt에 표시하고, 각각 C(t)와 C(t+ δt)를 경계로 갖는 두 개의 해당 표면 S(t)와 S(t+ δt)를 나타냅니다. 우리는 루프가 경직된다고 가정할 필요가 없습니다. 루프의 운동은 C(t)의 각 지점에 해당하는 속도 v(t)를 주어 결정됩니다. 그 점의 위치 t+ δtis에 벡터 v(t)δt를 더하여 얻은 시점이며, 그림과 같이 v(t)는 루프의 점에서 점과 점으로 변하도록 허용됩니다(그때 우리는 v[t,x(ℓ)]를 써야 하며, 여기서 ℓ는 루프를 따라 곡선 좌표이며, 식을 참조하십시오). (4.97), 하지만 표기법을 간단하게 유지하겠습니다).</p>
+<p>이제 닫힌 루프 전선이 자기장에 대해 움직이는 경우를 생각하자(<a href="#fig-ED_ME_moving_loop" class="quarto-xref">그림&nbsp;<span>14.6</span></a>). 시간이 지나면서 자기장이 변하는 경우 역시 고려한다. 시간 <span class="math inline">\(t\)</span> 에서의 루프를 <span class="math inline">\(\mathcal{C}(t)\)</span>, <span class="math inline">\(t+\delta t\)</span> 에서는 <span class="math inline">\(\mathcal(C)(t+\delta t)\)</span> 라고 하자. 여기서 루프가 소위 강체 운동을 한다고 가정할 이유는 없다. 루프의 운동은 <span class="math inline">\(\mathcal{C}(t)\)</span> 의 각 지점에서의 속도 <span class="math inline">\(\boldsymbol{v}(t)\)</span> 로 결정된다. 정확히는 <span class="math inline">\(\boldsymbol{v}(t,\, \boldsymbol{l})\)</span> 과 같이 표기해야겠지만 일단 간단한 표기법을 유지하자. 그리고 표면의 수직 성분 <span class="math inline">\(\hat{\boldsymbol{n}}\)</span> 을 <a href="#fig-ED_ME_moving_loop" class="quarto-xref">그림&nbsp;<span>14.6</span></a> 와 같이 정한다.</p>
 
-
+<div class="no-row-height column-margin column-container"><div class="">
+<div id="fig-ED_ME_moving_loop" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ED_ME_moving_loop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/maxwell_equations/moving_loop/mooving_loop.png" class="img-fluid figure-img" width="300">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ED_ME_moving_loop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;14.6: 시간에 따라 진화하는 폐쇄 루프와 각각 <span class="math inline">\(\mathcal{C}(t)\)</span> 와 <span class="math inline">\(\mathcal{C}(t+ \delta t)\)</span> 를 경계로 갖는 두 표면.
+</figcaption>
+</figure>
+</div>
+</div></div><p>자기선속의 변화 <span class="math inline">\(\delta \Phi_B(t)\)</span> 를 <span class="math inline">\(\delta t\)</span> 에 대한 1차 근사까지 표현하면,</p>
+<p><span class="math display">\[
+\begin{aligned}
+\delta \Phi_B(t) &amp;= \int_{S(t+\delta t)} \boldsymbol{B}(t+\delta t,\, \boldsymbol{r})\boldsymbol{\cdot}\,d\boldsymbol{\mathcal{S}} -\int_{S(t)} \boldsymbol{B}(t,\, \boldsymbol{r})\boldsymbol{\cdot}\,d\boldsymbol{\mathcal{S}}  \\[0.3em]
+&amp;= \int_{S(t+\delta t)} \left[\boldsymbol{B}(t+\delta t,\, \boldsymbol{r}) -  \boldsymbol{B}(t,\, \boldsymbol{r})\right]\boldsymbol{\cdot}\,d\boldsymbol{\mathcal{S}} + \left[\int_{S(t+\delta t)}-\int_{S(t)}\right] \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot}\,d\boldsymbol{S} \\[0.3em]
+&amp;= (\delta t) \int_{S(t)} \dfrac{\partial \boldsymbol{B}(t,\,\boldsymbol{r})}{\partial t}\boldsymbol{\cdot}d\boldsymbol{\mathcal{S}} + \left[\int_{S(t+\delta t)}-\int_{S(t)}\right] \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot}\,d\boldsymbol{S} .
+\end{aligned}
+\]</span></p>
+<p>위 식에서 두번째 항을 살펴 보자. 우선 <a href="#fig-ED_ME_moving_loop" class="quarto-xref">그림&nbsp;<span>14.6</span></a> 에서 <span class="math inline">\(\mathcal{C}(t)\)</span> 와 <span class="math inline">\(\mathcal{C}(t+\delta t)\)</span> 에 의해 결정되는 면 <span class="math inline">\(S(t),\, S(t+\delta t)\)</span> 가 있으며 두 면의 경계에 의해 결정되는 옆면이 존재한다. 이를 <span class="math inline">\(S_L\)</span> 이라고 하자. 그리고 <span class="math inline">\(S(t),\,S(t+\delta t),\,S_L\)</span> 에 의해 정해지는 부피 <span class="math inline">\(V\)</span> 를 생각하자. <span class="math inline">\(\nabla \boldsymbol{\cdot}\boldsymbol{B}=0\)</span> 으로부터</p>
+<p><span class="math display">\[
+\begin{aligned}
+0 &amp;= \int_V \nabla \boldsymbol{\cdot}\boldsymbol{B}(t,\,\boldsymbol{r})\, d\mathcal{V} = \int_{S(t)+S(t+\delta t)+S_L} \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot} d\boldsymbol{S} \\[0.3em]
+&amp;= \int_{S(t+\delta t)} \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot}\hat{\boldsymbol{n}}(t+\delta t)\,d\mathcal{S} - \int_{S(t)} \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot}\hat{\boldsymbol{n}}(t)\,d\mathcal{S} + \int_{S_L} \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot}d\boldsymbol{S} \\[0.3em]
+&amp;=  \left[\int_{S(t+\delta t)}-\int_{S(t)}\right] \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot}\,d\boldsymbol{S} + \int_{S_L} \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot}d\boldsymbol{S}.
+\end{aligned}
+\]</span></p>
+<p>을 얻는다. 그렇다면,</p>
+<p><span class="math display">\[
+\delta \Phi_B(t) = (\delta t) \int_{S(t)} \dfrac{\partial \boldsymbol{B}(t,\,\boldsymbol{r})}{\partial t}\boldsymbol{\cdot}d\boldsymbol{\mathcal{S}} - \int_{S_L} \boldsymbol{B}(t,\,\boldsymbol{r})\boldsymbol{\cdot}d\boldsymbol{S}.
+\]</span></p>
+<p>이다. 여기서 두번째 식을 보자 <span class="math inline">\(S_L\)</span> 에 대한 면적 성분은 <a href="#fig-ED_ME_moving_loop" class="quarto-xref">그림&nbsp;<span>14.6</span></a> 를 통해 <span class="math inline">\(d\boldsymbol{\mathcal{S}} = (d\boldsymbol{l}\times \boldsymbol{v})\delta t\)</span> 임을 알 수 있다. 또한 첫번째 항에 <a href="introduction.html#eq-ED_maxwell_eq_3" class="quarto-xref">식&nbsp;<span>13.7</span></a> 을 이용하면</p>
+<p><span class="math display">\[
+\delta \Phi_B(t) = - (\delta t)\left[\oint_{\mathcal{C}(t)} \boldsymbol{E\cdot}d\boldsymbol{l} - \oint_{\mathcal{C}(t)} \boldsymbol{B}\boldsymbol{\cdot}(d\boldsymbol{l}\times \boldsymbol{v})\right]
+\]</span></p>
+<p>이다. 이를 통해 시간에 대한 자기 선속의 미분은 다음과 같다는 것을 알 수 있다.</p>
+<p><span id="eq-ED_ME_derivative_of_magnetic_flux_to_time"><span class="math display">\[
+\dfrac{d\Phi_B(t)}{dt} = -\oint_C (\boldsymbol{E} +\boldsymbol{v}\times \boldsymbol{B})\boldsymbol{\cdot}d\boldsymbol{l}.
+\tag{14.42}\]</span></span></p>
+<p>역사적 이유로 자기 선속의 시간에 대한 미분에 <span class="math inline">\(-1\)</span> 을 곱한것을 <strong>기전력 (electromotive force)</strong> 라고 하고 <span class="math inline">\(\mathcal{E}_\text{emf}\)</span> 로 표기한다.</p>
+<p><span id="eq-ED_ME_definition_of_electromotive_force"><span class="math display">\[
+\boxed{\mathcal{E}_\text{emf}:= \oint_C (\boldsymbol{E} +\boldsymbol{v}\times \boldsymbol{B})\boldsymbol{\cdot}d\boldsymbol{l}.}
+\tag{14.43}\]</span></span></p>
+<p>적분 안의 항은 단위 전하당 받는 로런츠 힘이므로 기전력은 단위 전하가 닫힌 경로를 한바퀴 돌면서 얻는 일 혹은 에너지를 의미한다.</p>
 </section>
+</section>
+<section id="sec-ED_ME_examples" class="level2 page-columns page-full" data-number="14.4">
+<h2 data-number="14.4" class="anchored" data-anchor-id="sec-ED_ME_examples"><span class="header-section-number">14.4</span> 예제들</h2>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div id="fig-ED_ME_capacitor_3d" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ED_ME_capacitor_3d-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/maxwell_equations/capacitor/capacitor_3d.png" class="img-fluid figure-img" width="300">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ED_ME_capacitor_3d-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;14.7: 도체 구 껍질 내부의 가우스 면
+</figcaption>
+</figure>
+</div>
+</div></div><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-ED_ME_parallel_capacitor" class="theorem example">
+<p><span class="theorem-title"><strong>예제 14.1 (<strong>평행판 축전지</strong>)</strong></span> <a href="#fig-ED_ME_capacitor_3d" class="quarto-xref">그림&nbsp;<span>14.7</span></a> 과 같이 놓여진 면적이 <span class="math inline">\(A\)</span> 인 두 금속 판이 각각 <span class="math inline">\(+Q\)</span> 와 <span class="math inline">\(-Q\)</span> 의 전하를 포함한다고 하자. 두 판은 평행하며 거리는 <span class="math inline">\(d\hat{a}\)</span> 만큼 떨어져 있다. 각 판은 면적이 <span class="math inline">\(A\)</span> 인 정사각형이며 <span class="math inline">\(d\ll A\)</span> 임을 가정하자. 그렇다면 각 판에서의 표면전하밀도는 <span class="math inline">\(\pm Q/A\)</span> 이다. 여기서 <span class="math inline">\(\sigma = Q/A\)</span> 라고 하자. 가우스의 법칙에 의해 두 판 사이의 전기장 <span class="math inline">\(\boldsymbol{E}\)</span> 은</p>
+<p><span class="math display">\[
+\boldsymbol{E}= \dfrac{\sigma}{\epsilon_0}\hat{\boldsymbol{z}}
+\]</span></p>
+<p>로 일정하다. <span class="math inline">\(E=\|\boldsymbol{E}\|\)</span> 라고 하자. 정전포텐셜 <span class="math inline">\(\phi\)</span> 는 상수 <span class="math inline">\(\phi_0\)</span> 에 대해</p>
+<p><span class="math display">\[
+\phi(z) = -Ez + \phi_0
+\]</span></p>
+<p>이다. 두 판에서의 포텐셜의 차이를 <span class="math inline">\(V\)</span> 라고 하면 <span class="math inline">\(V=Ed\)</span> 이다. 축전지의 <strong>용량 (capacitance)</strong> <span class="math inline">\(C\)</span> 를 아래와 같이 정의하자.</p>
+<p><span class="math display">\[
+C:=\dfrac{Q}{V}
+\]</span></p>
+<p>그렇다면</p>
+<p><span class="math display">\[
+C=\dfrac{Q}{V}= \dfrac{\sigma A}{Ed} = \dfrac{A\epsilon_0}{d}
+\]</span></p>
+<p>로 축전지의 기하학적인 형태에 의해 정해지는 값이다. 즉 축전지의 기하학적인 형태에 의해 <span class="math inline">\(C\)</span> 가 정해지며 이 <span class="math inline">\(C\)</span> 값에 대해 양쪽에 <span class="math inline">\(V\)</span> 의 전위차를 가하면 <span class="math inline">\(Q=CV\)</span> 의 전하가 한쪽에 <span class="math inline">\(-Q\)</span> 의 전하가 반대쪽에 모이게 된다.</p>
+</div>
+</div>
+<p><br></p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div id="fig-ED_ME_concentric_sphere_capacitor" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ED_ME_concentric_sphere_capacitor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/maxwell_equations/concentric_sphere_capacitor/figure.png" class="img-fluid figure-img" width="150">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ED_ME_concentric_sphere_capacitor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;14.8: 같은 중심을 가진 두 구 껍질에 의한 축전지
+</figcaption>
+</figure>
+</div>
+</div></div><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-ED_ME_spherical_capacitor" class="theorem example">
+<p><span class="theorem-title"><strong>예제 14.2 (<strong>같은 중심을 가진 두 구 껍질에 의한 축전지</strong>)</strong></span> <a href="#fig-ED_ME_concentric_sphere_capacitor" class="quarto-xref">그림&nbsp;<span>14.8</span></a> 과 같이 중심이 같은 두 구 껍질로 이루어진 축전지를 생각하자. 두 구 껍질 사이의 전기장은</p>
+<p><span class="math display">\[
+\boldsymbol{E}_\text{in} = \dfrac{Q}{4\pi\epsilon_0 r^2}\hat{\boldsymbol{r}}
+\]</span></p>
+<p>이므로 내부에서의 전위는 아래와 같다.</p>
+<p><span class="math display">\[
+\phi_\text{in} = \dfrac{Q}{4\pi\epsilon_0 r}.
+\]</span></p>
+<p>따라서 용량 <span class="math inline">\(C = 4\pi \epsilon_0 \dfrac{r_1r_2}{r_2-r_1}\)</span> 이다.</p>
+</div>
+</div>
+<p><br></p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div id="fig-ED_MS_solenoid" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ED_MS_solenoid-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/maxwell_equations/solenoid/solenoid.png" class="img-fluid figure-img" width="200">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ED_MS_solenoid-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;14.9: 솔레노이드
+</figcaption>
+</figure>
+</div>
+</div></div><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-ED_ME_solenoid" class="theorem example">
+<p><span class="theorem-title"><strong>예제 14.3 (솔레노이드)</strong></span> <a href="03_magnetostatics.html#fig-ED_MS_solenoid" class="quarto-xref">그림&nbsp;<span>17.3</span></a> 와 같이 배치된 솔레노이드를 생각하자. 원통좌표계 <span class="math inline">\((r,\,\theta,\,z)\)</span> 에서 생각하자. <span class="math inline">\(\pm z\)</span> 양쪽으로 아주 길다고 생각한다. 대칭에 의해 자기장은 <span class="math inline">\(r\)</span> 에만 의존하며 방향은 <span class="math inline">\(\hat{z}\)</span> 이다. 즉 <span class="math inline">\(\boldsymbol{B}(\boldsymbol{r}) = B(r)\hat{\boldsymbol{z}}\)</span> 이다. 초록색으로 표현된 경로 <span class="math inline">\(C_1,\,C_2,\,C_3\)</span> 를 생각하자. 이 가운데 <span class="math inline">\(C_1,\,C_3\)</span> 경로에 대한 적분으로부터</p>
+<p><span class="math display">\[
+\int_{C_1}\boldsymbol{B}\cdot d\boldsymbol{l} = 0,\qquad \int_{C_3} \boldsymbol{B}\cdot d\boldsymbol{l}=0
+\]</span></p>
+<p>이므로 내부와 외부에서 각각 자기장은 상수이다. 각각 <span class="math inline">\(B_{\text{in}}(r),\, B_{\text{out}}(r)\)</span> 이라고 하자.</p>
+<p><span class="math inline">\(C_2\)</span> 경로에 대한 적분으로부터</p>
+<p><span class="math display">\[
+B_\text{in}(r) - B_\text{out}(r) = N\mu_0 I
+\]</span></p>
+<p>을 얻는다. 그런데 <span class="math inline">\(B_\text{out}(r\to\infty) = 0\)</span> 이어야 하므로 외부 자기장은 <span class="math inline">\(0\)</span> 이며 솔레노이드 내부의 자기장은</p>
+<p><span class="math display">\[
+\boldsymbol{B}_{\text{in}}(r) = N\mu_0 I \hat{\boldsymbol{z}}
+\]</span></p>
+<p>이다.</p>
+</div>
+</div>
+<p><br></p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div id="fig-ED_ME_moving_wire" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ED_ME_moving_wire-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/maxwell_equations/moving_circuit.png" class="img-fluid figure-img" width="300">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ED_ME_moving_wire-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+그림&nbsp;14.10: 움직이는 회로
+</figcaption>
+</figure>
+</div>
+</div></div><div class="border" style="background-color:#F2F4F4  ;padding:5px;">
+<div id="exm-ED_induced_current_and_lenz_law_by_moving_wire" class="theorem example">
+<p><span class="theorem-title"><strong>예제 14.4 (자기장속의 움직이는 도선)</strong></span> 정적인 자기장에 위의 그림과 같이 직사각형을 이루는 도선이 배치되었으며 한 도선이 위의 그림과 같이 속도 <span class="math inline">\(\boldsymbol{v}=-v\hat{\boldsymbol{x}}\)</span> 로 움직인다고 하자(<a href="#fig-ED_ME_moving_wire" class="quarto-xref">그림&nbsp;<span>14.10</span></a>). 도선은 <span class="math inline">\(xy\)</span> -평면상에 베치되어 있으며 <span class="math inline">\(\boldsymbol{B}=B\hat{\boldsymbol{z}}\)</span> 이다. 도선의 <span class="math inline">\(x\)</span> 방향 폭을 <span class="math inline">\(d\)</span> 라고 하면 패러데이의 법칙에 따라</p>
+<p><span class="math display">\[
+\mathcal{E}_\text{emf}=vBd
+\]</span></p>
+<p>만큼의 기전력에 의헤 반시계 방향으로 전류가 흐르게 된다. 이것을 로렌츠 힘의 관점에서 보기로 하자. 움직이는 도선의 전하 <span class="math inline">\(q\)</span> 가 받는 로렌츠힘 <span class="math inline">\(\boldsymbol{F}_q = q(-v\hat{\boldsymbol{x}}\times B\hat{\boldsymbol{z}}) = qvB\hat{\boldsymbol{y}}\)</span> 이므로 단위 전하가 받는 에너지는 <span class="math inline">\(F_q\cdot d/q = vdB = \mathcal{E}_\text{emf}\)</span> 이다.</p>
+<p>이제 회로에 전류가 흐르는 것을 안다. 그런데 이렇게 생긴 전류에 의해 자기장이 발생하며 이 자기장은 움직이는 도선의 닫힌 경로 부분에서 <span class="math inline">\(\hat{\boldsymbol{z}}\)</span> 방향으로 <span class="math inline">\(dF/dt\)</span> 를 증가시키게 되며 이는 <span class="math inline">\(-\hat{\boldsymbol{y}}\)</span> 방향의 운동을 방해하는 방향으로, 즉 <span class="math inline">\(v\)</span> 를 감소시키도록 작용한다. (렌츠의 법칙)</p>
+</div>
+</div>
+<p><br></p>
+
+
 </section>
 
 </main> <!-- /main -->

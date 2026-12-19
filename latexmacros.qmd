@@ -29,7 +29,7 @@ format: html
 \newcommand{\rr}{\bf{r}}
 \newcommand{\xx}{\bf{x}}
 \newcommand{\yy}{\bf{y}}
-
+\newcommand{\emf}{\mathcal{E}_\text{emf}}
 \newcommand{\div} {\nabla \bf{\cdot}}
 \newcommand{\curl} {\nabla \times }
 
